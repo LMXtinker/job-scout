@@ -1,36 +1,24 @@
-<b>🎯 Job-Update · 28.11.</b>
-5 neue passende Stellen (2 × sehr passend 🟢)
-<i>aus 11 neuen Anzeigen</i>
+<b>🎯 Job-Update · 29.11.</b>
+3 neue passende Stellen (1 × sehr passend 🟢)
+<i>aus 7 neuen Anzeigen</i>
 
-💬 <i>Ganz gleich ob 2D-Indie-Game-Art oder kreative Medienjobs direkt in Wien: Zeige in deinen Bewerbungen selbstbewusst deine Vielseitigkeit und deine visuelle Leidenschaft! 🚀</i>
+💬 <i>Ob Motion Design in der Unreal Engine oder visuelle Kreation direkt in Wien: Deine Bandbreite an Tools zahlt sich aus. Präsentiere deine Realtime-Arbeiten selbstbewusst! 🎬</i>
 
 <b>📍 Wien</b>  ·  1
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/photo-editor-%E2%80%93-the-red-bulletin-at-servus-media-4495831536">Photo Editor – The Red Bulletin</a></b>
-Servus Media · Wien
-<i>Kreative Stelle im Medienbereich direkt in Wien.</i>
-
-<b>🇦🇹 Österreich</b>  ·  1
-
-🟡 <b><a href="https://www.stepstone.at/stellenangebote--UX-UI-Designer-m-w-d-Niederndorf-bei-Kufstein-BORA-Gruppe-Oesterreich--1015740-inline.html">UX/UI Designer</a></b>
-BORA Gruppe Österreich · Niederndorf bei Kufstein
-<i>Angrenzendes Digital-Design in Österreich.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/junior-content-creator-m-w-at-schrankerl-4493884918">Junior Content Creator</a></b>
+Schrankerl · Wien
+<i>Kreativer Einstieg in Wien; Content-Erstellung und Bildgestaltung passen gut.</i>
 
 <b>🌍 Remote</b>  ·  2
 
-🟢 <b><a href="https://www.workwithindies.com/careers/papercraft-games-2d-artist">2D Artist</a></b>
-Papercraft Games · Remote
-<i>Passt ideal zu deiner Erfahrung mit 2D-Art und Indie-Games.</i>
+🟢 <b><a href="https://gamejobsremote.com/jobs/voodoo-unreal-engine-motion-designer-mob-control-df0cad">Unreal Engine Motion Designer</a></b>
+Voodoo · Remote
+<i>Perfekt passend: Unreal Engine Expertise und Motion Design für Games im Remote-Setup.</i>
 
-🟢 <b><a href="https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job">Animation Artist</a></b>
-Freemotion Studio · Remote
-<i>Remote-Vertrag im Bereich Art &amp; Animation für Spiele.</i>
-
-<b>✈️ Ausland</b>  ·  1
-
-🟡 <b><a href="https://www.workwithindies.com/careers/arc-forge-animator">Animator</a></b>
-Arc Forge · Kanada
-<i>Animation im Game-Bereich; Standort Kanada vor Ort beachten.</i>
+🟡 <b><a href="https://gamejobsremote.com/jobs/voodoo-ui-ux-artist-core-midcore-unit-ddd8c8">UI/UX Artist</a></b>
+Voodoo · Remote
+<i>2D- und Grafikdesign-Skills passen gut zur UI/UX-Gestaltung im Game-Bereich.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
