@@ -1,228 +1,116 @@
 {
- "generated": "2026-11-28T10:35:34+00:00",
- "count": 26,
+ "generated": "2026-11-29T10:36:03+00:00",
+ "count": 13,
  "jobs": [
   {
-   "title": "Internship AI Product",
-   "company": "Red Bull Media House",
-   "location": "Elsbethen, Salzburg, Österreich",
+   "title": "Junior Content Creator (m/w)",
+   "company": "Schrankerl",
+   "location": "Wien, Wien, Österreich",
    "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/internship-ai-product-at-red-bull-media-house-4495838270",
+   "url": "https://at.linkedin.com/jobs/view/junior-content-creator-m-w-at-schrankerl-4493884918",
    "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-11-28"
+   "keyword": "Illustrator",
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Softwareentwickler für Webanwendungen & KI-Bilderkennung (w/m/x)",
-   "company": "BEKO Solutions GmbH",
-   "location": "Oberweis, Oberösterreich, Österreich",
-   "posted": "2026-11-26",
-   "url": "https://at.linkedin.com/jobs/view/softwareentwickler-f%C3%BCr-webanwendungen-ki-bilderkennung-w-m-x-at-beko-solutions-gmbh-4495038375",
+   "title": "Digital Campaign & Social Media Manager",
+   "company": "Springer Medizin",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-11-28",
+   "url": "https://at.linkedin.com/jobs/view/digital-campaign-social-media-manager-at-springer-medizin-4487325168",
    "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Noir",
-   "location": "Wien, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/software-engineer-at-noir-4495810237",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Photo Editor – The Red Bulletin",
-   "company": "Servus Media",
-   "location": "Innere Stadt, Wien, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/photo-editor-%E2%80%93-the-red-bulletin-at-servus-media-4495831536",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Mid-Market Account Executive DACH",
-   "company": "n8n",
-   "location": "Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/mid-market-account-executive-dach-at-n8n-4493886900",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Senior CAD Konstrukteur (m/w/d)",
-   "company": "Employer Brand Anchor",
-   "location": "Hallein, Salzburg, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/senior-cad-konstrukteur-m-w-d-at-employer-brand-anchor-4495589899",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen",
-   "company": "Equans Österreich",
-   "location": "Lauterach, Vorarlberg, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-x-f%C3%BCr-k%C3%A4ltemaschinen-und-w%C3%A4rmpepumpen-at-equans-%C3%B6sterreich-4493885368",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen",
-   "snippet": "Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen EQUANS Kältetechnik GmbH Gestern veröffentlicht Lauterach Vollzeit Homeoffice ab 3.009,80 € monatlich Konstruktion von Kältemaschinen und Wärmepumpen, Erstellung von 3D-Konstruktionen und technischen Berechnungen. Sicherer Umgang mit CAD-Software (Inventor, AutoCAD) erforderlich. Umfassende Einarbeitung und Weiterbildungsmöglichkeiten im Ber",
-   "url": "https://www.karriere.at/jobs/7916966",
-   "source": "karriere.at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Staff Engineer Post-Silicon Validation and Characterization (f/m/dv)",
-   "snippet": "Staff Engineer Post-Silicon Validation and Characterization (f/m/dv) Infineon Technologies Austria AG Gestern veröffentlicht Graz Vollzeit Durchführung von Post-Silicon-Verifikation und Charakterisierung von Wireless-Modems, Fokus auf UWB. Mindestens 3 Jahre Erfahrung in Halbleiter-R&D, Erfahrung in Komponententest und Automatisierung von GHz-Messungen. Möglichkeit zur Mitarbeit an neuen Technolog",
-   "url": "https://www.karriere.at/jobs/7916939",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Statikerin/Bauingenieur:in (m/w/d)",
-   "snippet": "Statikerin/Bauingenieur:in (m/w/d) AFRY Infra GmbH Salzburg AFRY ist ein führendes europäisches Unternehmen für Ingenieur-, Design- und Beratungsdienstleistungen mit globaler Präsenz. Den Wandel zu einer nachhaltigeren Gesellschaft bringen wir als Unternehmen voran. Wir sind 18.000 engagierte Experten in den Bereichen Infrastruktur, Industrie, Energie und Di mehr vor 3 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Statikerin-Bauingenieur-in-m-w-d-Salzburg-AFRY-Infra-GmbH--1018266-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Marketing Manager (all genders) - The Allrounder",
-   "snippet": "Marketing Manager (all genders) - The Allrounder VIEWPOINTSYSTEM GmbH Vienna You thrive when no two days look the same, and you make things happen. We build award-winning smart glasses in Vienna: hardware, firmware, software, all under one roof. Our technology is complex, our story is worth telling, and our marketing is growing. We’re looking for someone who brings energy, c mehr vor 3 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Marketing-Manager-all-genders-The-Allrounder-Vienna-VIEWPOINTSYSTEM-GmbH--1018256-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Mitarbeiter Service in Teilzeit (m/w/d)",
-   "snippet": "Mitarbeiter Service in Teilzeit (m/w/d) McDonald's Brunn/Gebirge Schnelle Bewerbung Wir freuen uns über einschlägige Bewerbungen, aber auch über Bewerbungen von Quereinsteiger:innen oder Personen mit Vorkenntnissen in folgenden Berufen: Verkäufer:in, Kassierer:in, Kellner:in, Servierer:in, Gastronomiefachmann/-frau, Restaurantfachmann/-frau, Kundenberater:in, Schankmitarbeiter:in, mehr vor 11 Stun",
-   "url": "https://www.stepstone.at/stellenangebote--Mitarbeiter-Service-in-Teilzeit-m-w-d-Brunn-Gebirge-McDonalds--994878-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Robot Learning Research Engineer (f/m/x)",
-   "snippet": "Robot Learning Research Engineer (f/m/x) Rosendahl Nextrom GmbH Pischelsdorf in der Steiermark Building on our long-standing expertise in advanced production technologies, Rosendahl Nextrom is expanding into AI-driven robotics. Our new research and engineering team develops adaptive industrial robots that will transform automation in manufacturing, logistics, and beyond. Our mission is to bui mehr",
-   "url": "https://www.stepstone.at/stellenangebote--Robot-Learning-Research-Engineer-f-m-x-Pischelsdorf-in-der-Steiermark-Rosendahl-Nextrom-GmbH--1018272-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-28"
+   "keyword": "Illustrator",
+   "first_seen": "2026-11-29"
   },
   {
    "title": "Robotics Perception Engineer (f/m/x)",
-   "snippet": "Robotics Perception Engineer (f/m/x) Rosendahl Nextrom GmbH Pischelsdorf in der Steiermark Building on our long-standing expertise in advanced production technologies, Rosendahl Nextrom is expanding into AI-driven robotics. Our new research and engineering team develops adaptive industrial robots that will transform automation in manufacturing, logistics, and beyond. Our mission is to bui mehr vor",
-   "url": "https://www.stepstone.at/stellenangebote--Robotics-Perception-Engineer-f-m-x-Pischelsdorf-in-der-Steiermark-Rosendahl-Nextrom-GmbH--1018274-inline.html",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark, Steiermark, Österreich",
+   "posted": "2026-11-27",
+   "url": "https://at.linkedin.com/jobs/view/robotics-perception-engineer-f-m-x-at-rosendahl-nextrom-gmbh-4493898848",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d)",
+   "snippet": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d) Berndorf Band GmbH Berndorf Teilweise Home-Office Die Berndorf Band Group ist weltweit führend in der Herstellung von Stahlbändern und Bandanlagen. Mit Standorten in Asien, Europa sowie Nord- und Südamerika umfasst die Gruppe das Mutterunternehmen Berndorf Band, internationale Tochtergesellschaften und globale Partnernetzwerke. Proj",
+   "url": "https://www.stepstone.at/stellenangebote--Project-Engineer-Konstruktion-Maschinen-und-Anlagenbau-m-w-d-Berndorf-Berndorf-Band-GmbH--1015767-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Internship - Transport Management",
+   "snippet": "Internship - Transport Management Fercam Austria GmbH Kundl FERCAM Austria - the successful transport organisation with over 200 employees, specialising in full loads in Europe, can look back on a very successful history. Are you looking for an internship (minimum 4 months) and would you like to gain international work experience? Apply for an INTERNSHIP in mehr vor 20 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Internship-Transport-Management-Kundl-Fercam-Austria-GmbH--1018291-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Technical Sales Consultant - Bauwerksmonitoring (m/w/d) Monitoring und Sensorik - Presales & Product",
-   "snippet": "Technical Sales Consultant - Bauwerksmonitoring (m/w/d) Monitoring und Sensorik - Presales & Product SuessCo Sensors FlexCo Wien, Herzogenburg Teilweise Home-Office Schnelle Bewerbung Du kennst Monitoring von Bauwerken (Schwerpunkt Tunnel und Brücke) aus der Praxis und willst mit einer Technologie arbeiten, die es so bisher nicht gab? Bei SuessCo Sensors bist du die technische Instanz für den welt",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Sales-Consultant-Bauwerksmonitoring-m-w-d-Monitoring-und-Sensorik-Presales-Product-Wien-Herzogenburg-SuessCo-Sensors-FlexCo--1017316-inline.html",
+   "title": "Internship - Transport Sales Management",
+   "snippet": "Internship - Transport Sales Management Fercam Austria GmbH Kundl Would you like to gain practical experience in international transport, customer service, and sales? At FERCAM, you can expect digital processes, international contacts, and valuable insights into the transport and logistics industry. With InstaFERCAM, we use a modern platform that provides real-tim mehr vor 20 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Internship-Transport-Sales-Management-Kundl-Fercam-Austria-GmbH--1018296-inline.html",
    "source": "stepstone",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-11-28"
+   "keyword": "Environment Artist",
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Projektleitung Innovation (m/w/d)",
-   "snippet": "Projektleitung Innovation (m/w/d) Atlas-Blech-Center GmbH Mauthausen Über Atlas Blech Center GmbH Du baust, was wir morgen können — nicht, was wir heute haben Bei uns ist Betriebstechnik keine Wartewerkstatt. Sie ist der Ort, an dem aus einer Idee ein Business Case wird, aus einem Business Case eine neue Maschine — und aus einem 3D-Modell ein Bauteil, das extern gefe mehr vor 3 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Projektleitung-Innovation-m-w-d-Mauthausen-Atlas-Blech-Center-GmbH--1018255-inline.html",
+   "title": "Abwäscher",
+   "snippet": "Abwäscher TUI BLUE AT & DE Schladming TUI BLUE is the global flagship hotel brand of the TUI Group combining the best aspects of both individual and all-inclusive holidays with outstanding quality and modernity. Our hotel brand stands out from the crowd with first-class locations, regional architecture, an innovative technology concept mehr vor 16 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Abwaescher-Schladming-TUI-BLUE-AT-DE--831908-inline.html",
    "source": "stepstone",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-11-28"
+   "keyword": "Concept Artist",
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Servicetechniker Gebäudeautomation (m/w/d)",
-   "snippet": "Servicetechniker Gebäudeautomation (m/w/d) emc control GmbH St. Pölten Schnelle Bewerbung Wir sind ein erfolgreiches Unternehmen im Bereich der Gebäudeautomatisierung und suchen zur Verstärkung unseres Teams am Standort St. Pölten zum sofortigen Eintritt einen Servicetechniker Gebäudeautomation (m/w/d) mehr vor 22 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Servicetechniker-Gebaeudeautomation-m-w-d-St-Poelten-emc-control-GmbH--1018134-inline.html",
+   "title": "GSM-R / MCX/ 5G Core System Engineer (m/w/d)",
+   "snippet": "GSM-R / MCX/ 5G Core System Engineer (m/w/d) Kontron Transportation Austria AG Wien Kontron Transportation ist ein international führender Anbieter von . Unser Unternehmensfokus liegt in der zuverlässigen, effizienten und nachhaltigen Produktion, Vermittlung und Verarbeitung von Sprach-, Daten- und Videoinformationen. Wir beschäftigen über 700 Mitarbeiter*innen an 11 Standorten in mehr vor 3 Stund",
+   "url": "https://www.stepstone.at/stellenangebote--GSM-R-MCX-5G-Core-System-Engineer-m-w-d-Wien-Kontron-Transportation-Austria-AG--1018365-inline.html",
    "source": "stepstone",
-   "keyword": "3D Designer",
-   "first_seen": "2026-11-28"
+   "keyword": "Concept Artist",
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Technischer Zeichner Elektrotechnik (m/w/d)",
-   "snippet": "Technischer Zeichner Elektrotechnik (m/w/d) TRANSFER Personalmanagement Durch innovative und maßgeschneiderte Personallösungen steigern wir einerseits die Wettbewerbsfähigkeit unserer Kunden und andererseits erhöhen wir die Beschäftigungschancen von arbeitsuchenden Menschen. Wir suchen für unseren Kunden in Wien Technischer Zeichner Elektrotechnik (m/w/d) zum ehestmögli mehr vor 22 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Technischer-Zeichner-Elektrotechnik-m-w-d-TRANSFER-Personalmanagement--1018157-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Designer",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "CAD-Techniker / Aufmaßtechniker (m/w/d)",
-   "snippet": "CAD-Techniker / Aufmaßtechniker (m/w/d) TRANSFER Personalmanagement Durch innovative und maßgeschneiderte Personallösungen steigern wir einerseits die Wettbewerbsfähigkeit unserer Kunden und andererseits erhöhen wir die Beschäftigungschancen von arbeitsuchenden Menschen. Wir suchen für unseren Kunden in Wien CAD-Techniker / Aufmaßtechniker (m/w/d) zum ehestmöglichen mehr vor 22 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--CAD-Techniker-Aufmasstechniker-m-w-d-TRANSFER-Personalmanagement--1018156-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Designer",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Konstrukteur – Hydraulikanlagen für Wasserkraftgeneratoren (m/w/d)",
-   "snippet": "Konstrukteur – Hydraulikanlagen für Wasserkraftgeneratoren (m/w/d) Squadra Personalmanagement GmbH Weiz Teilweise Home-Office Arbeitsort: Weiz Gehalt: ab EUR 3.449,08 Arbeitszeit: Vollzeit Branche: Dienstleistungen Arbeitsbeginn: ab sofort Du begeisterst dich für Technik, möchtest innovative Lösungen entwickeln und mit deiner Arbeit einen nachhaltigen Beitrag zur Energiewende leisten? Dann bist du",
-   "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-Hydraulikanlagen-fuer-Wasserkraftgeneratoren-m-w-d-Weiz-Squadra-Personalmanagement-GmbH--1018133-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Designer",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Werkstattleitung (m/w/d) - Tischlerei",
-   "snippet": "Werkstattleitung (m/w/d) - Tischlerei IVM Technical Consultants Linz Land IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 19 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Werkstattleitung-m-w-d-Tischlerei-Linz-Land-IVM-Technical-Consultants--1015565-inline.html",
+   "title": "Etagenportier (m/w) Etagenportier (m/w) 80-100%",
+   "snippet": "Etagenportier (m/w) Etagenportier (m/w) 80-100% Hotel City Zürich Zürich Mitten im Herzen der Stadt Zürich, liegt unser 3* Superior „Hotel City Zürich“ unweit der legendären Bahnhofstrasse und dem Hauptbahnhof. Wir verfügen über 59 Zimmer, 1 Junior Suite, 1 Seminarraum, 1 Restaurant mit Bar und sind mit den Zusatzklassifizierungen Businesshotel sowie Design & Lifesty mehr vor 5 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Etagenportier-m-w-Etagenportier-m-w-80-100-Zuerich-Hotel-City-Zuerich--825783-inline.html",
    "source": "stepstone",
    "keyword": "Game Design",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "UX/UI Designer (m/w/d)",
-   "snippet": "UX/UI Designer (m/w/d) BORA Gruppe Österreich Niederndorf bei Kufstein In der Abteilung Digital Solutions & Consulting sind die Teams Digital Projects, IT Consulting & Requirements Engineering und Digital Development sowie Solution und Application Manager beheimatet. Der Kernauftrag umfasst die Umsetzung des BORA-Ökosystems inklusive der Entwicklung, Implementi mehr vor 1 Stunde NEU",
-   "url": "https://www.stepstone.at/stellenangebote--UX-UI-Designer-m-w-d-Niederndorf-bei-Kufstein-BORA-Gruppe-Oesterreich--1015740-inline.html",
-   "source": "stepstone",
-   "keyword": "Game Design",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Software Requirement Engineer (m/w/d) Embedded Systeme",
-   "snippet": "Software Requirement Engineer (m/w/d) Embedded Systeme BORA Gruppe Österreich Niederndorf bei Kufstein In unserer Abteilung Technology entsteht das komplette Know-How unserer Küchengeräte. Teams von Spezialisten für Konstruktion, Metall und Kunststoff, Elektronik und Software entwickeln und modifizieren unsere Produkte. Sie tüfteln täglich, wie sie Kundenwünsche und Verbesserungsvorschläge unserer",
-   "url": "https://www.stepstone.at/stellenangebote--Software-Requirement-Engineer-m-w-d-Embedded-Systeme-Niederndorf-bei-Kufstein-BORA-Gruppe-Oesterreich--1015719-inline.html",
-   "source": "stepstone",
-   "keyword": "Game Design",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Papercraft Games is hiring a 2D Artist to work from Anywhere Learn More",
-   "snippet": "Papercraft Games is hiring a 2D Artist to work from Anywhere Learn More",
-   "url": "https://www.workwithindies.com/careers/papercraft-games-2d-artist",
+   "title": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere Learn More",
+   "snippet": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/shroomychrist-game-programmer-godot",
    "source": "workwithindies",
    "keyword": "",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Arc Forge is hiring a Animator to join their team in Canada Learn More",
-   "snippet": "Arc Forge is hiring a Animator to join their team in Canada Learn More",
-   "url": "https://www.workwithindies.com/careers/arc-forge-animator",
+   "title": "Bebo's Dev House is hiring a Narrative Designer to work from Anywhere Learn More",
+   "snippet": "Bebo's Dev House is hiring a Narrative Designer to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/bebos-dev-house-narrative-designer",
    "source": "workwithindies",
    "keyword": "",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
-   "title": "Freemotion Studio hiring animation artists NEW Freemotion Studio Remote Art and Animation Contract Salary not listed",
-   "snippet": "Freemotion Studio hiring animation artists NEW Freemotion Studio Remote Art and Animation Contract Salary not listed",
-   "url": "https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job",
-   "source": "remotegamejobs",
+   "title": "Unreal Engine Motion Designer - Mob Control",
+   "snippet": "VO Voodoo REMOTE Unreal Engine Motion Designer - Mob Control Remote — Paris-listed role; eligible countries not stated Full-time Any level Today Art & Animation Salary not disclosed",
+   "url": "https://gamejobsremote.com/jobs/voodoo-unreal-engine-motion-designer-mob-control-df0cad",
+   "source": "gamejobsremote",
    "keyword": "",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "UI/UX Artist - Core - Midcore Unit",
+   "snippet": "VO Voodoo REMOTE UI/UX Artist - Core - Midcore Unit Remote — Paris-listed role; eligible countries not stated Full-time Any level Today Art & Animation Salary not disclosed",
+   "url": "https://gamejobsremote.com/jobs/voodoo-ui-ux-artist-core-midcore-unit-ddd8c8",
+   "source": "gamejobsremote",
+   "keyword": "",
+   "first_seen": "2026-11-29"
   }
  ]
 }
