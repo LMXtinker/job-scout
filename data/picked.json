@@ -1,40 +1,4 @@
 {
- "https://hitmarker.net/jobs/razer-3d-motion-designer-4995543": {
-  "date": "2026-09-30",
-  "title": "3D Motion Designer",
-  "company": "Razer",
-  "location": "Singapore",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Gute Schnittmenge mit 3D-Motion-Skills; Standort Singapur beachten."
- },
- "https://hitmarker.net/jobs/airship-interactive-concept-artist-4986299": {
-  "date": "2026-09-30",
-  "title": "Concept Artist",
-  "company": "Airship Interactive",
-  "location": "Great Malvern, UK",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Passend für Concept Art; Freelance-Status und Standort beachten."
- },
- "https://hitmarker.net/jobs/airship-interactive-environment-artist-4986283": {
-  "date": "2026-09-30",
-  "title": "Environment Artist",
-  "company": "Airship Interactive",
-  "location": "Great Malvern, UK",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Perfekter Rollen-Fit für Environment Art; Freelance-Option prüfen."
- },
- "https://hitmarker.net/jobs/virtuos-environment-artist-1-year-contract-4522645": {
-  "date": "2026-09-30",
-  "title": "Environment Artist (1-year Contract)",
-  "company": "Virtuos",
-  "location": "Malaysia",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Inhaltlich starker Fit, allerdings Standort Malaysia (ggf. Remote?)."
- },
  "https://www.workwithindies.com/careers/kaleidoscube-gameplay-polish-technical-designer-artist-f-m-d": {
   "date": "2026-10-01",
   "title": "Gameplay Polish & Technical Designer/Artist",
@@ -3985,5 +3949,77 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "2D- und Grafikdesign-Skills passen gut zur UI/UX-Gestaltung im Game-Bereich."
+ },
+ "https://www.arbeitnow.com/jobs/companies/techtive-games-gmbh/animator-gameplay-motion-matching-oberhaching-181145": {
+  "date": "2026-11-30",
+  "title": "Animator (Gameplay & Motion Matching)",
+  "company": "Techtive Games GmbH",
+  "location": "Remote",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Animation in Unreal Engine 5 für Indie-Game-Projekt remote."
+ },
+ "https://www.linkedin.com/jobs/view/game-artist-at-wirestock-4495322967": {
+  "date": "2026-11-30",
+  "title": "Game Artist",
+  "company": "Wirestock",
+  "location": "Europäische Union",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Perfekter Match für Game Art; flexibel remote aus der EU."
+ },
+ "https://es.linkedin.com/jobs/view/ai-artist-at-twentyfourseven-4492035905": {
+  "date": "2026-11-30",
+  "title": "AI Artist",
+  "company": "TwentyfourSeven",
+  "location": "Barcelona, Spanien",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Digital-Art-Rolle im Ausland; gute Ergänzung zum Artist-Profil."
+ },
+ "https://at.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-linz-%E2%80%93-vollzeit-38-5-h-at-ober%C3%B6sterreichische-versicherung-ag-4495326321": {
+  "date": "2026-11-30",
+  "title": "Content Creator",
+  "company": "Oberösterreichische Versicherung AG",
+  "location": "Linz, Oberösterreich, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Visuelle Content Creation & Medienproduktion in Österreich."
+ },
+ "https://jobs.ams.at/public/emps/jobs/1c131620-c2aa-3616-8c71-5eb65c08b88d": {
+  "date": "2026-11-30",
+  "title": "Grafiker",
+  "company": "Blochberger Eisproduktion GmbH",
+  "location": "Krumbach, Niederösterreich, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Grafikdesign-Stelle in NÖ als kreative Alternative."
+ },
+ "https://at.linkedin.com/jobs/view/mitarbeit-bei-sila-landschaftsarchitektur-zt-4494527217": {
+  "date": "2026-11-30",
+  "title": "Mitarbeiter Landschaftsarchitektur",
+  "company": "SILA landschaftsarchitektur ZT GmbH",
+  "location": "Wien, Österreich",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreative Gestaltung im Bereich Visualisierung/Landschaft in Wien."
+ },
+ "https://at.linkedin.com/jobs/view/packaging-brand-designer-in-at-neoh-4494521196": {
+  "date": "2026-11-30",
+  "title": "Packaging & Brand Designer",
+  "company": "NEOH",
+  "location": "Wien, Österreich",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreativer Brand- & Grafikdesign-Job direkt in Wien."
+ },
+ "https://at.linkedin.com/jobs/view/videograf-in-social-media-podcast-24-std-woche-at-neoh-4494520280": {
+  "date": "2026-11-30",
+  "title": "Videograf Social Media & Podcast",
+  "company": "NEOH",
+  "location": "Wien, Österreich",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Medien- und Videoproduktion für Kreative in Wien."
  }
 }
