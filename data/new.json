@@ -1,116 +1,158 @@
 {
- "generated": "2026-11-29T10:36:03+00:00",
- "count": 13,
+ "generated": "2026-11-30T11:48:49+00:00",
+ "count": 16,
  "jobs": [
   {
-   "title": "Junior Content Creator (m/w)",
-   "company": "Schrankerl",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/junior-content-creator-m-w-at-schrankerl-4493884918",
+   "title": "Mitarbeit bei SILA landschaftsarchitektur ZT",
+   "company": "SILA landschaftsarchitektur ZT GmbH",
+   "location": "Wien, Österreich",
+   "posted": "2026-11-30",
+   "url": "https://at.linkedin.com/jobs/view/mitarbeit-bei-sila-landschaftsarchitektur-zt-4494527217",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Chief Sales Officer (CSO) – Global Sales & Marketing",
+   "company": "C SEED The Unfolding TV",
+   "location": "Wiener Neudorf, Niederösterreich, Österreich",
+   "posted": "2026-11-30",
+   "url": "https://at.linkedin.com/jobs/view/chief-sales-officer-cso-%E2%80%93-global-sales-marketing-at-c-seed-the-unfolding-tv-4495911977",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Packaging & Brand Designer:in",
+   "company": "NEOH",
+   "location": "Wien, Österreich",
+   "posted": "2026-11-30",
+   "url": "https://at.linkedin.com/jobs/view/packaging-brand-designer-in-at-neoh-4494521196",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Creative Marketing Manager (m/w/d) – Social & E-Commerce",
+   "company": "Everleaf",
+   "location": "Wien, Österreich",
+   "posted": "2026-11-30",
+   "url": "https://at.linkedin.com/jobs/view/creative-marketing-manager-m-w-d-%E2%80%93-social-e-commerce-at-everleaf-4494210082",
    "source": "linkedin-at",
    "keyword": "Illustrator",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Digital Campaign & Social Media Manager",
-   "company": "Springer Medizin",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-11-28",
-   "url": "https://at.linkedin.com/jobs/view/digital-campaign-social-media-manager-at-springer-medizin-4487325168",
+   "title": "Content Creator (m/w/d) – Linz – Vollzeit (38,5 h)",
+   "company": "Oberösterreichische Versicherung AG",
+   "location": "Linz, Oberösterreich, Österreich",
+   "posted": "2026-11-27",
+   "url": "https://at.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-linz-%E2%80%93-vollzeit-38-5-h-at-ober%C3%B6sterreichische-versicherung-ag-4495326321",
    "source": "linkedin-at",
    "keyword": "Illustrator",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Robotics Perception Engineer (f/m/x)",
-   "company": "Rosendahl Nextrom GmbH",
-   "location": "Pischelsdorf in der Steiermark, Steiermark, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/robotics-perception-engineer-f-m-x-at-rosendahl-nextrom-gmbh-4493898848",
+   "title": "Videograf:in Social Media & Podcast (24 Std./Woche)",
+   "company": "NEOH",
+   "location": "Wien, Österreich",
+   "posted": "2026-11-30",
+   "url": "https://at.linkedin.com/jobs/view/videograf-in-social-media-podcast-24-std-woche-at-neoh-4494520280",
    "source": "linkedin-at",
-   "keyword": "Realtime Artist",
-   "first_seen": "2026-11-29"
+   "keyword": "Virtual Production",
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d)",
-   "snippet": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d) Berndorf Band GmbH Berndorf Teilweise Home-Office Die Berndorf Band Group ist weltweit führend in der Herstellung von Stahlbändern und Bandanlagen. Mit Standorten in Asien, Europa sowie Nord- und Südamerika umfasst die Gruppe das Mutterunternehmen Berndorf Band, internationale Tochtergesellschaften und globale Partnernetzwerke. Proj",
-   "url": "https://www.stepstone.at/stellenangebote--Project-Engineer-Konstruktion-Maschinen-und-Anlagenbau-m-w-d-Berndorf-Berndorf-Band-GmbH--1015767-inline.html",
+   "title": "AI Artist",
+   "company": "TwentyfourSeven",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-11-18",
+   "url": "https://es.linkedin.com/jobs/view/ai-artist-at-twentyfourseven-4492035905",
+   "source": "linkedin-remote-eu",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Game Artist",
+   "company": "Wirestock",
+   "location": "Europäische Union",
+   "posted": "2026-11-27",
+   "url": "https://www.linkedin.com/jobs/view/game-artist-at-wirestock-4495322967",
+   "source": "linkedin-remote-eu",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Technical CGI Lead - Fashion",
+   "company": "INDG | Grip",
+   "location": "Europäische Union",
+   "posted": "2026-11-27",
+   "url": "https://www.linkedin.com/jobs/view/technical-cgi-lead-fashion-at-indg-grip-4494213211",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Grafiker_in",
+   "snippet": "Grafiker_in bei Blochberger Eisproduktion GmbH Unternehmen: Blochberger Eisproduktion GmbH Arbeitsort: 2851, Krumbach für den Standort Krumbach in Vollzeit für 40 Wochenstunden Das erwartet Sie: -) Gestaltung von Werbemitteln, Drucksorten und sämtlichen Marketingmaterialien -) Entwicklung kreativer Social-Media-Grafiken und Kampagnen -) Gestaltung von Speisekarten, ... Berufsgruppe: GrafikerIn Die",
+   "url": "https://jobs.ams.at/public/emps/jobs/1c131620-c2aa-3616-8c71-5eb65c08b88d",
+   "source": "ams-allejobs",
+   "keyword": "Illustrator",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Badberater (m/w/d) - Schwerpunkt Beratung, Planung & Verkauf in Wien",
+   "snippet": "Badberater (m/w/d) - Schwerpunkt Beratung, Planung & Verkauf in Wien GC Gebäudetechnik KG Wien Die GC Gebäudetechnik KG ist ein Fachgroßhandel für Gebäudetechnik und arbeitet erfolgreich mit den heimischen Installateuren und Industriepartnern zusammen. Einfach persönlich, einfach verlässlich beliefern wir unsere Kunden mit Installations-, Sanitär- und Heizungsprodukten. Als Teil der euro mehr vor ",
+   "url": "https://www.stepstone.at/stellenangebote--Badberater-m-w-d-Schwerpunkt-Beratung-Planung-Verkauf-in-Wien-Wien-GC-Gebaeudetechnik-KG--1018423-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Internship - Transport Management",
-   "snippet": "Internship - Transport Management Fercam Austria GmbH Kundl FERCAM Austria - the successful transport organisation with over 200 employees, specialising in full loads in Europe, can look back on a very successful history. Are you looking for an internship (minimum 4 months) and would you like to gain international work experience? Apply for an INTERNSHIP in mehr vor 20 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Internship-Transport-Management-Kundl-Fercam-Austria-GmbH--1018291-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "Internship - Transport Sales Management",
-   "snippet": "Internship - Transport Sales Management Fercam Austria GmbH Kundl Would you like to gain practical experience in international transport, customer service, and sales? At FERCAM, you can expect digital processes, international contacts, and valuable insights into the transport and logistics industry. With InstaFERCAM, we use a modern platform that provides real-tim mehr vor 20 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Internship-Transport-Sales-Management-Kundl-Fercam-Austria-GmbH--1018296-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "Abwäscher",
-   "snippet": "Abwäscher TUI BLUE AT & DE Schladming TUI BLUE is the global flagship hotel brand of the TUI Group combining the best aspects of both individual and all-inclusive holidays with outstanding quality and modernity. Our hotel brand stands out from the crowd with first-class locations, regional architecture, an innovative technology concept mehr vor 16 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Abwaescher-Schladming-TUI-BLUE-AT-DE--831908-inline.html",
-   "source": "stepstone",
-   "keyword": "Concept Artist",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "GSM-R / MCX/ 5G Core System Engineer (m/w/d)",
-   "snippet": "GSM-R / MCX/ 5G Core System Engineer (m/w/d) Kontron Transportation Austria AG Wien Kontron Transportation ist ein international führender Anbieter von . Unser Unternehmensfokus liegt in der zuverlässigen, effizienten und nachhaltigen Produktion, Vermittlung und Verarbeitung von Sprach-, Daten- und Videoinformationen. Wir beschäftigen über 700 Mitarbeiter*innen an 11 Standorten in mehr vor 3 Stund",
-   "url": "https://www.stepstone.at/stellenangebote--GSM-R-MCX-5G-Core-System-Engineer-m-w-d-Wien-Kontron-Transportation-Austria-AG--1018365-inline.html",
-   "source": "stepstone",
-   "keyword": "Concept Artist",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "Etagenportier (m/w) Etagenportier (m/w) 80-100%",
-   "snippet": "Etagenportier (m/w) Etagenportier (m/w) 80-100% Hotel City Zürich Zürich Mitten im Herzen der Stadt Zürich, liegt unser 3* Superior „Hotel City Zürich“ unweit der legendären Bahnhofstrasse und dem Hauptbahnhof. Wir verfügen über 59 Zimmer, 1 Junior Suite, 1 Seminarraum, 1 Restaurant mit Bar und sind mit den Zusatzklassifizierungen Businesshotel sowie Design & Lifesty mehr vor 5 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Etagenportier-m-w-Etagenportier-m-w-80-100-Zuerich-Hotel-City-Zuerich--825783-inline.html",
+   "title": "Senior Specialist Lead to Cash Solutions",
+   "snippet": "Senior Specialist Lead to Cash Solutions AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 2 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-Specialist-Lead-to-Cash-Solutions-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1015996-inline.html",
    "source": "stepstone",
    "keyword": "Game Design",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere Learn More",
-   "snippet": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere Learn More",
-   "url": "https://www.workwithindies.com/careers/shroomychrist-game-programmer-godot",
-   "source": "workwithindies",
-   "keyword": "",
-   "first_seen": "2026-11-29"
+   "title": "Pizzaiolo / Hilfspizzaiolo",
+   "snippet": "Pizzaiolo / Hilfspizzaiolo Hotel Post Zermatt AG Unique Hotel Post Zermatt Zermatt Wir sind aussergewöhnlich, andersartig und vielleicht ein bisschen verrückt! Aber auch fair, kompetent, anspruchsvoll und teamfähig – eben UNIQUE! Das innovative, weit bekannte und immer wieder mit Auszeichnungen prämierte 4* Superior Design & Lifestyle Unique Hotel Post Zermatt hat Kultstatus. mehr vor 6 Stunden NE",
+   "url": "https://www.stepstone.at/stellenangebote--Pizzaiolo-Hilfspizzaiolo-Zermatt-Hotel-Post-Zermatt-AG-Unique-Hotel-Post-Zermatt--935514-inline.html",
+   "source": "stepstone",
+   "keyword": "Game Design",
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Bebo's Dev House is hiring a Narrative Designer to work from Anywhere Learn More",
-   "snippet": "Bebo's Dev House is hiring a Narrative Designer to work from Anywhere Learn More",
-   "url": "https://www.workwithindies.com/careers/bebos-dev-house-narrative-designer",
-   "source": "workwithindies",
-   "keyword": "",
-   "first_seen": "2026-11-29"
+   "title": "Abschlussarbeit zur Wertstromanalyse in der Medienbranche Analysiere die Medienbranche von morgen",
+   "company": "Qvest Group GmbH",
+   "location": "Remote – Peterborough",
+   "posted": "2026-11-29",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/qvest-group-gmbh/abschlussarbeit-zur-wertstromanalyse-in-der-medienbranche-analysiere-die-medienbranche-von-morgen-peterborough-208365",
+   "source": "arbeitnow",
+   "snippet": "Du stehst kurz vor dem Abschluss deines Studiums und möchtest nicht nur Theorie, sondern echten Praxiseinblick in die Wertströme der Medienindustrie gewinnen? Als Studierende*r eines medienfokussierten Studiengangs bekommst du bei uns die Chance, genau das zu tun: Du schreibst deine Abschlussarbeit ",
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "Unreal Engine Motion Designer - Mob Control",
-   "snippet": "VO Voodoo REMOTE Unreal Engine Motion Designer - Mob Control Remote — Paris-listed role; eligible countries not stated Full-time Any level Today Art & Animation Salary not disclosed",
-   "url": "https://gamejobsremote.com/jobs/voodoo-unreal-engine-motion-designer-mob-control-df0cad",
-   "source": "gamejobsremote",
-   "keyword": "",
-   "first_seen": "2026-11-29"
+   "title": "Animator (Gameplay & Motion Matching)",
+   "company": "Techtive Games GmbH",
+   "location": "Remote – Oberhaching",
+   "posted": "2026-11-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/techtive-games-gmbh/animator-gameplay-motion-matching-oberhaching-181145",
+   "source": "arbeitnow",
+   "snippet": "We're looking for an Animator to join our team as we move into full production on our debut game Ardem, an open world survival game developed in Unreal Engine 5. In this role, your focus is making Ardem's characters move like real people and its zombies move like something that used to be. We're goi",
+   "first_seen": "2026-11-30"
   },
   {
-   "title": "UI/UX Artist - Core - Midcore Unit",
-   "snippet": "VO Voodoo REMOTE UI/UX Artist - Core - Midcore Unit Remote — Paris-listed role; eligible countries not stated Full-time Any level Today Art & Animation Salary not disclosed",
-   "url": "https://gamejobsremote.com/jobs/voodoo-ui-ux-artist-core-midcore-unit-ddd8c8",
-   "source": "gamejobsremote",
-   "keyword": "",
-   "first_seen": "2026-11-29"
+   "title": "Praktikum CEO Assistenz / Founder's Associate (m/w/d) - 100% Remote - direkt mit dem Gründer",
+   "company": "TEACHY Education",
+   "location": "Remote – Berlin",
+   "posted": "2026-11-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/praktikum-ceo-assistenz-founders-associate-100-remote-direkt-mit-dem-grunder-berlin-153742",
+   "source": "arbeitnow",
+   "snippet": "Mehr als ein Praktikum. Dein Platz neben dem Gründer. Die meisten Praktika laufen so: Du bekommst einen Platz in einer grossen Abteilung, ein Projekt ohne echte Bedeutung und nach drei Monaten ein Zeugnis, das niemand liest. Hier ist es anders. Du arbeitest 3 bis 6 Monate jeden Tag direkt mit mir, d",
+   "first_seen": "2026-11-30"
   }
  ]
 }
