@@ -1,74 +1,64 @@
-<b>🎯 Wochenstart · Job-Update · 30.11.</b>
-8 neue passende Stellen (2 × sehr passend 🟢)
-<i>aus 11 neuen Anzeigen</i>
+<b>🎯 Job-Update · 01.12.</b>
+12 neue passende Stellen (2 × sehr passend 🟢)
+<i>aus 36 neuen Anzeigen</i>
 
-💬 <i>Ob 3D-Animation in UE5 oder visuelle Medienprojekte in Wien: Nutze deine breite Expertise, um bei deinen Wunscharbeitgebern zu punkten. Dein Portfolio überzeugt!</i>
+💬 <i>Ob Environment Art in Remote-Projekten oder Motion Design in Wien: Deine Mischung aus Realtime-Power und kreativer Vielseitigkeit ist unschlagbar. Setz deine Skills gezielt in Szene! 🎨</i>
 
-<b>📍 Wien</b>  ·  3
+<b>📍 Wien</b>  ·  5
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/mitarbeit-bei-sila-landschaftsarchitektur-zt-4494527217">Mitarbeiter Landschaftsarchitektur</a></b>
-SILA landschaftsarchitektur ZT GmbH · Wien, Österreich
-<i>Kreative Gestaltung im Bereich Visualisierung/Landschaft in Wien.</i>
+🟢 <b><a href="https://at.linkedin.com/jobs/view/intern-game-studio-at-f-m-d-at-greentube-gmbh-4496359476">Intern Game Studio AT</a></b>
+Greentube GmbH · Wien, Österreich
+<i>Einstieg im Wiener Games-Bereich, ideal passend zu deinem Game-Art-Profil.</i>
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/packaging-brand-designer-in-at-neoh-4494521196">Packaging &amp; Brand Designer</a></b>
-NEOH · Wien, Österreich
-<i>Kreativer Brand- &amp; Grafikdesign-Job direkt in Wien.</i>
+🟢 <b><a href="https://at.linkedin.com/jobs/view/motion-designer-at-fonio-ai-4496757972">Motion Designer</a></b>
+fonio.ai · Wien, Österreich
+<i>Passende Motion-Design-Rolle direkt in Wien für dein visuelles Skillset.</i>
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/videograf-in-social-media-podcast-24-std-woche-at-neoh-4494520280">Videograf Social Media &amp; Podcast</a></b>
-NEOH · Wien, Österreich
-<i>Medien- und Videoproduktion für Kreative in Wien.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/cmf-designer-f-m-d-at-woom-4496594770">CMF Designer</a></b>
+woom · Wien, Österreich
+<i>Kreative Design-Rolle in Wien rund um Farben, Materialien und Oberflächen.</i>
 
-<b>🇦🇹 Österreich</b>  ·  2
+🟡 <b><a href="https://at.linkedin.com/jobs/view/post-production-specialist-at-fonio-ai-4496774269">Post-Production Specialist</a></b>
+fonio.ai · Wien, Österreich
+<i>Kreative Post-Production-Stelle in Wien mit starkem Bezug zu Medien.</i>
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-linz-%E2%80%93-vollzeit-38-5-h-at-ober%C3%B6sterreichische-versicherung-ag-4495326321">Content Creator</a></b>
-Oberösterreichische Versicherung AG · Linz, Oberösterreich, Österreich
-<i>Visuelle Content Creation &amp; Medienproduktion in Österreich.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/website-spezialist-in-mit-schwerpunkt-digitaler-datenvisualisierung-40h-at-austrian-integration-fund-4493843960">Website-Spezialist für digitale Datenvisualisierung</a></b>
+Österreichischer Integrationsfonds · Wien, Österreich
+<i>Spannender Schwerpunkt auf digitale Visualisierung direkt in Wien.</i>
 
-🟡 <b><a href="https://jobs.ams.at/public/emps/jobs/1c131620-c2aa-3616-8c71-5eb65c08b88d">Grafiker</a></b>
-Blochberger Eisproduktion GmbH · Krumbach, Niederösterreich, Österreich
-<i>Grafikdesign-Stelle in NÖ als kreative Alternative.</i>
+<b>🇦🇹 Österreich</b>  ·  3
 
-<b>🌍 Remote</b>  ·  2
+🟡 <b><a href="https://at.linkedin.com/jobs/view/creative-designer-e-commerce-at-clipstic-4494861315">Creative Designer, E-commerce</a></b>
+CLIPSTIC · Innsbruck, Österreich
+<i>Kreatives Digital- und Grafikdesign im Raum Österreich.</i>
 
-🟢 <b><a href="https://www.arbeitnow.com/jobs/companies/techtive-games-gmbh/animator-gameplay-motion-matching-oberhaching-181145">Animator (Gameplay &amp; Motion Matching)</a></b>
-Techtive Games GmbH · Remote
-<i>Animation in Unreal Engine 5 für Indie-Game-Projekt remote.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/digital-content-creator-at-arbeiterkammer-salzburg-4495982188">Digital Content Creator</a></b>
+Arbeiterkammer Salzburg · Salzburg, Österreich
+<i>Erstellung visueller digitaler Inhalte in Österreich.</i>
 
-🟢 <b><a href="https://www.linkedin.com/jobs/view/game-artist-at-wirestock-4495322967">Game Artist</a></b>
-Wirestock · Europäische Union
-<i>Perfekter Match für Game Art; flexibel remote aus der EU.</i>
+🟡 <b><a href="https://www.karriere.at/jobs/7918040">Marketing &amp; Grafikdesign Assistenz</a></b>
+MPG GmbH · Graz, Österreich
+<i>Kreatives Grafikdesign und visuelle Medienarbeit in Österreich.</i>
+
+<b>🌍 Remote</b>  ·  3
+
+🟡 <b><a href="https://ee.linkedin.com/jobs/view/3d-environment-artist-stylized-mobile-games-at-game-companies-4494598473">3D Environment Artist (Stylized / Mobile Games)</a></b>
+Game Companies · Tallinn, Estland
+<i>Volltreffer für dein Wunschprofil als 3D Environment Artist (Remote/EU).</i>
+
+🟡 <b><a href="https://ee.linkedin.com/jobs/view/3d-generalist-artist-stylized-mobile-games-at-game-companies-4494589812">3D Generalist Artist (Stylized / Mobile Games)</a></b>
+Game Companies · Tallinn, Estland
+<i>3D-Generalist für Games mit Fokus auf Stylized Art (Remote/EU).</i>
+
+🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/kolibrim/grafikdesignerin-fur-statische-werbeanzeigen-100-remote-hamburg-209576">Grafikdesigner für statische Werbeanzeigen</a></b>
+Kolibrim · Remote
+<i>100% Remote-Grafikdesign für dein 2D- und Artwork-Portfolio.</i>
 
 <b>✈️ Ausland</b>  ·  1
 
-🟡 <b><a href="https://es.linkedin.com/jobs/view/ai-artist-at-twentyfourseven-4492035905">AI Artist</a></b>
-TwentyfourSeven · Barcelona, Spanien
-<i>Digital-Art-Rolle im Ausland; gute Ergänzung zum Artist-Profil.</i>
-
-<b>⭐ Wochenrückblick · noch offen</b>  ·  20
-<i>Die attraktivsten Funde der letzten zwei Wochen, die noch online sind</i>
-🟢 <a href="https://at.linkedin.com/jobs/view/visual-storytelling-generalist-m-f-d-at-merkur-group-4490429068">Visual Storytelling Generalist</a> – MERKUR GROUP · Wien, Wien, Österreich
-🟢 <a href="https://www.stepstone.at/stellenangebote--Digital-Content-Creator-Grafikerin-m-w-d-Fokus-KI-Visuelles-Storytelling-Teilzeit-20-30h-Wien-Time-Travel-in-Vienna-Betriebs-GmbH--1016778-inline.html">Digital Content Creator &amp; Grafiker(in) - KI &amp; Visuelles Storytelling</a> – Time Travel in Vienna Betriebs GmbH · Wien, Österreich
-🟢 <a href="https://www.stepstone.at/stellenangebote--Lecturer-Digital-Product-Design-Interactive-Narration-Dornbirn-FHV-Vorarlberg-University-of-Applied-Sciences--1017844-inline.html">Lecturer Digital Product Design &amp; Interactive Narration</a> – FHV - Vorarlberg University of Applied Sciences · Dornbirn, Österreich
-🟢 <a href="https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist">Vehicle / Hard-Surface Concept &amp; 3D Artist</a> – Mad Mabel · Remote (CET ± 4h)
-🟢 <a href="https://www.workwithindies.com/careers/eleon-co-2d-artist">2D Artist</a> – Eleon Co · Anywhere
-🟢 <a href="https://hitmarker.net/jobs/slug-disco-studios-freelance-illustrators-5640668">Freelance Illustrators</a> – Slug Disco Studios · Remote
-
-=====
-
-🟢 <a href="https://hitmarker.net/jobs/scapeworld-entertainment-ab-3d-environment-artist-level-designer-5657463">3D Environment Artist &amp; Level Designer</a> – ScapeWorld Entertainment AB · Europa (Remote)
-🟢 <a href="https://fr.linkedin.com/jobs/view/infographiste-3d-en-architecture-et-design-h-f-at-talents-commerciaux-4492985335">Infographiste 3D en architecture et design</a> – Talents Commerciaux · Cannes
-🟢 <a href="https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job">Freelance 3D Asset Artist (Unreal Engine 5)</a> – Promorte Games · Remote
-🟢 <a href="https://hitmarker.net/jobs/ilogos-2d-game-artist-stylized-5689015">2D Game Artist (Stylized)</a> – iLogos Game Studios · Tallinn, Estland
-🟢 <a href="https://www.workwithindies.com/careers/meeple-corp-ui-ux-game-artist">UI/UX Game Artist</a> – Meeple Corp · Bath, UK
-🟢 <a href="https://www.linkedin.com/jobs/view/unity-animator-beach-bum-at-voodoo-4493666229">Unity Animator - Beach Bum</a> – Voodoo · Europäische Union
-🟢 <a href="https://www.workwithindies.com/careers/seedbound-3d-environment-modeler-blender">3D Environment Modeler (Blender)</a> – Seedbound · Remote
-🟢 <a href="https://hitmarker.net/jobs/ilogos-3d-generalist-artist-stylized-mobile-games-5699136">3D Generalist Artist (Stylized / Mobile Games)</a> – iLogos Game Studios · Tallinn
-🟢 <a href="https://www.workwithindies.com/careers/no-dice-studios-2d-game-artist">2D Game Artist</a> – No Dice Studios · Remote
-🟢 <a href="https://bg.linkedin.com/jobs/view/technical-animator-at-game-companies-4493860176">Technical Animator</a> – Game Companies · Sofia, Bulgarien
-🟢 <a href="https://it.linkedin.com/jobs/view/texture-artist-ai-image-editing-at-acpv-architects-antonio-citterio-patricia-viel-4495292581">Texture Artist &amp; AI Image Editing</a> – ACPV ARCHITECTS Antonio Citterio Patricia Viel · Mailand, Italien
-🟢 <a href="https://www.workwithindies.com/careers/papercraft-games-2d-artist">2D Artist</a> – Papercraft Games · Remote
-🟢 <a href="https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job">Animation Artist</a> – Freemotion Studio · Remote
-🟢 <a href="https://gamejobsremote.com/jobs/voodoo-unreal-engine-motion-designer-mob-control-df0cad">Unreal Engine Motion Designer</a> – Voodoo · Remote
+🟡 <b><a href="https://de.linkedin.com/jobs/view/creative-technologist-xr-m-w-d-4495311217">Creative Technologist XR</a></b>
+Stiftung Staatstheater Augsburg · Augsburg, Deutschland
+<i>Schnittstelle aus XR, Kultur &amp; Theater – ideal für deinen Tech-Art-Background.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
