@@ -1,64 +1,14 @@
-<b>🎯 Job-Update · 01.12.</b>
-12 neue passende Stellen (2 × sehr passend 🟢)
-<i>aus 36 neuen Anzeigen</i>
+<b>🎯 Job-Update · 02.12.</b>
+1 neue passende Stelle (0 × sehr passend 🟢)
+<i>aus 6 neuen Anzeigen</i>
 
-💬 <i>Ob Environment Art in Remote-Projekten oder Motion Design in Wien: Deine Mischung aus Realtime-Power und kreativer Vielseitigkeit ist unschlagbar. Setz deine Skills gezielt in Szene! 🎨</i>
+💬 <i>Ob KI-gestützte CGI-Visualisierung oder klassisches Realtime-Design: Nutze dein starkes technisches und visuelles Gespür, um neue kreative Pfade zu erkunden! 🎨</i>
 
-<b>📍 Wien</b>  ·  5
+<b>🌍 Remote</b>  ·  1
 
-🟢 <b><a href="https://at.linkedin.com/jobs/view/intern-game-studio-at-f-m-d-at-greentube-gmbh-4496359476">Intern Game Studio AT</a></b>
-Greentube GmbH · Wien, Österreich
-<i>Einstieg im Wiener Games-Bereich, ideal passend zu deinem Game-Art-Profil.</i>
-
-🟢 <b><a href="https://at.linkedin.com/jobs/view/motion-designer-at-fonio-ai-4496757972">Motion Designer</a></b>
-fonio.ai · Wien, Österreich
-<i>Passende Motion-Design-Rolle direkt in Wien für dein visuelles Skillset.</i>
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/cmf-designer-f-m-d-at-woom-4496594770">CMF Designer</a></b>
-woom · Wien, Österreich
-<i>Kreative Design-Rolle in Wien rund um Farben, Materialien und Oberflächen.</i>
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/post-production-specialist-at-fonio-ai-4496774269">Post-Production Specialist</a></b>
-fonio.ai · Wien, Österreich
-<i>Kreative Post-Production-Stelle in Wien mit starkem Bezug zu Medien.</i>
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/website-spezialist-in-mit-schwerpunkt-digitaler-datenvisualisierung-40h-at-austrian-integration-fund-4493843960">Website-Spezialist für digitale Datenvisualisierung</a></b>
-Österreichischer Integrationsfonds · Wien, Österreich
-<i>Spannender Schwerpunkt auf digitale Visualisierung direkt in Wien.</i>
-
-<b>🇦🇹 Österreich</b>  ·  3
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/creative-designer-e-commerce-at-clipstic-4494861315">Creative Designer, E-commerce</a></b>
-CLIPSTIC · Innsbruck, Österreich
-<i>Kreatives Digital- und Grafikdesign im Raum Österreich.</i>
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/digital-content-creator-at-arbeiterkammer-salzburg-4495982188">Digital Content Creator</a></b>
-Arbeiterkammer Salzburg · Salzburg, Österreich
-<i>Erstellung visueller digitaler Inhalte in Österreich.</i>
-
-🟡 <b><a href="https://www.karriere.at/jobs/7918040">Marketing &amp; Grafikdesign Assistenz</a></b>
-MPG GmbH · Graz, Österreich
-<i>Kreatives Grafikdesign und visuelle Medienarbeit in Österreich.</i>
-
-<b>🌍 Remote</b>  ·  3
-
-🟡 <b><a href="https://ee.linkedin.com/jobs/view/3d-environment-artist-stylized-mobile-games-at-game-companies-4494598473">3D Environment Artist (Stylized / Mobile Games)</a></b>
-Game Companies · Tallinn, Estland
-<i>Volltreffer für dein Wunschprofil als 3D Environment Artist (Remote/EU).</i>
-
-🟡 <b><a href="https://ee.linkedin.com/jobs/view/3d-generalist-artist-stylized-mobile-games-at-game-companies-4494589812">3D Generalist Artist (Stylized / Mobile Games)</a></b>
-Game Companies · Tallinn, Estland
-<i>3D-Generalist für Games mit Fokus auf Stylized Art (Remote/EU).</i>
-
-🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/kolibrim/grafikdesignerin-fur-statische-werbeanzeigen-100-remote-hamburg-209576">Grafikdesigner für statische Werbeanzeigen</a></b>
-Kolibrim · Remote
-<i>100% Remote-Grafikdesign für dein 2D- und Artwork-Portfolio.</i>
-
-<b>✈️ Ausland</b>  ·  1
-
-🟡 <b><a href="https://de.linkedin.com/jobs/view/creative-technologist-xr-m-w-d-4495311217">Creative Technologist XR</a></b>
-Stiftung Staatstheater Augsburg · Augsburg, Deutschland
-<i>Schnittstelle aus XR, Kultur &amp; Theater – ideal für deinen Tech-Art-Background.</i>
+🟡 <b><a href="https://www.arbeitnow.nl/jobs/companies/indg/remote-generative-ai-artist-fashion-freelance-amsterdam-316131">Generative AI Artist Fashion - Freelance</a></b>
+INDG · Remote
+<i>Kreative Remote-Aufgabe im Bereich CGI und KI-gestützter visueller Content-Erstellung.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
