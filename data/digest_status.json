@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-02T07:52:30+00:00",
- "candidates": 6,
- "scheduled_day": "2026-12-02",
- "model": "gemini-3.6-flash",
- "picked": 1,
+ "generated": "2026-12-03T08:10:14+00:00",
+ "candidates": 30,
+ "scheduled_day": "2026-12-03",
+ "model": "gemini-3-flash-preview",
+ "picked": 15,
  "messages": 1,
  "tokens": {
-  "prompt": 2380,
-  "output": 124,
-  "thoughts": 1275,
-  "total": 3779
+  "prompt": 4824,
+  "output": 1334,
+  "thoughts": 2260,
+  "total": 8418
  }
 }

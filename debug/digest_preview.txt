@@ -1,14 +1,74 @@
-<b>🎯 Job-Update · 02.12.</b>
-1 neue passende Stelle (0 × sehr passend 🟢)
-<i>aus 6 neuen Anzeigen</i>
+<b>🎯 Job-Update · 03.12.</b>
+15 neue passende Stellen (2 × sehr passend 🟢)
+<i>aus 30 neuen Anzeigen</i>
 
-💬 <i>Ob KI-gestützte CGI-Visualisierung oder klassisches Realtime-Design: Nutze dein starkes technisches und visuelles Gespür, um neue kreative Pfade zu erkunden! 🎨</i>
+💬 <i>Ob 3D-Modellierung für internationale Studios oder kreative Design-Rollen direkt in Wien: Dein Profil deckt eine beeindruckende Bandbreite ab. Nutze deine Erfahrung in Serious Games, um dich abzuheben! 🎨</i>
 
-<b>🌍 Remote</b>  ·  1
+<b>📍 Wien</b>  ·  3
 
-🟡 <b><a href="https://www.arbeitnow.nl/jobs/companies/indg/remote-generative-ai-artist-fashion-freelance-amsterdam-316131">Generative AI Artist Fashion - Freelance</a></b>
-INDG · Remote
-<i>Kreative Remote-Aufgabe im Bereich CGI und KI-gestützter visueller Content-Erstellung.</i>
+🟡 <b><a href="https://www.karriere.at/jobs/10040916">CMF Designer</a></b>
+woom GmbH · Wien
+<i>In Wien; deine Substance-Skills für Materialien sind hier ein starkes Argument.</i>
+
+🟡 <b><a href="https://www.karriere.at/jobs/7918529">Intern Game Studio AT</a></b>
+Greentube GmbH · Wien
+<i>Praktikum in Wien; gut zum Netzwerken in der lokalen Game-Szene.</i>
+
+🟡 <b><a href="https://www.stepstone.at/stellenangebote--Social-Media-and-Communications-Officer-m-f-x-1010-Wien-CIRSE-Congress-Research-Education-GmbH--1017678-inline.html">Social Media and Communications Officer</a></b>
+CIRSE · Wien
+<i>Kreative Kommunikationsrolle in Wien; nutzt dein Grafikdesign-Wissen.</i>
+
+<b>🇦🇹 Österreich</b>  ·  1
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/junior-designer-m-f-d-at-brp-rotax-4496382364">Junior Designer</a></b>
+BRP-Rotax · Gunskirchen
+<i>Junior-Rolle in Österreich; gestalterischer Fokus passt zu deinem BA.</i>
+
+<b>🌍 Remote</b>  ·  11
+
+🟢 <b><a href="https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator">2D Character Animator</a></b>
+Nacho Media Games · Anywhere
+<i>Remote-Rolle; passt perfekt zu deiner Erfahrung im 2D-Charakterdesign.</i>
+
+🟢 <b><a href="https://www.workwithindies.com/careers/hooked-pixel-artist">Pixel Artist</a></b>
+Hooked · Anywhere
+<i>Remote-Chance für 2D-Art; ideal für dein Portfolio als Game Artist.</i>
+
+🟡 <b><a href="https://hitmarker.net/jobs/voodoo-2d-game-artist-puzzle-games-5749056">2D Game Artist - Puzzle Games</a></b>
+Voodoo · Istanbul
+<i>2D-Fokus; passt zu deiner Erfahrung im Charakterdesign.</i>
+
+🟡 <b><a href="https://ro.linkedin.com/jobs/view/3d-artist-at-ovilex-soft-4495188790">3D Artist</a></b>
+Ovilex Soft · Bukarest
+<i>3D-Artist Rolle im EU-Ausland; Fokus auf Assets passt zu deinen Skills.</i>
+
+🟡 <b><a href="https://pl.linkedin.com/jobs/view/3d-artist-at-tripledot-studios-4497840531">3D Artist</a></b>
+Tripledot Studios · Warschau
+<i>Spannendes Studio; deine 3D-Generalist-Skills sind hier gefragt.</i>
+
+🟡 <b><a href="https://it.linkedin.com/jobs/view/addetto-modellazione-3d-at-safas-group-4494931444">Addetto Modellazione 3D</a></b>
+SAFAS GROUP · Altavilla Vicentina
+<i>3D-Modellierung im EU-Raum; gute Ergänzung zu deinem Hintergrund.</i>
+
+🟡 <b><a href="https://se.linkedin.com/jobs/view/game-designer-at-hacksaw-studios-4493029547">Game Designer</a></b>
+Hacksaw Studios · Stockholm
+<i>Game Design Fokus; deine Erfahrung mit Indie-Games hilft hier.</i>
+
+🟡 <b><a href="https://fr.linkedin.com/jobs/view/game-designer-at-blexity-4496905956">Game Designer</a></b>
+Blexity · Paris
+<i>Kreative Rolle; passt zu deinem Hintergrund in Computeranimation.</i>
+
+🟡 <b><a href="https://pl.linkedin.com/jobs/view/game-designer-ai-game-prototyper-at-tripledot-studios-4493637006">Game Designer / AI Game Prototyper</a></b>
+Tripledot Studios · Warschau
+<i>Innovative Rolle; dein technisches Verständnis (Tech Art) ist wertvoll.</i>
+
+🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/angelgym-gmbh/graphic-designer-gym-sportswear-berlin-299868">Graphic Designer</a></b>
+Angelgym GmbH · Remote – Berlin
+<i>Grafikdesign-Rolle; nutzt deine Skills in Adobe Suite und Illustration.</i>
+
+🟡 <b><a href="https://nl.linkedin.com/jobs/view/roblox-game-designer-producer-at-xolbor-roblox-branded-games-4496767061">Roblox Game Designer &amp; Producer</a></b>
+XOLBOR · Utrecht
+<i>Interessante Nische; deine Realtime-Engine-Erfahrung ist ein Plus.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
