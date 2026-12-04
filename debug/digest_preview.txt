@@ -1,74 +1,66 @@
-<b>🎯 Job-Update · 03.12.</b>
-15 neue passende Stellen (2 × sehr passend 🟢)
-<i>aus 30 neuen Anzeigen</i>
+<b>🎯 Job-Update · 04.12.</b>
+13 neue passende Stellen (0 × sehr passend 🟢)
+<i>aus 36 neuen Anzeigen</i>
 
-💬 <i>Ob 3D-Modellierung für internationale Studios oder kreative Design-Rollen direkt in Wien: Dein Profil deckt eine beeindruckende Bandbreite ab. Nutze deine Erfahrung in Serious Games, um dich abzuheben! 🎨</i>
+💬 <i>Dein Mix aus Unreal-Engine-Exzellenz und akademischem Background eröffnet dir heute spannende Wege von Serious Games bis zur Lehre. Zeige dein Gespür für technische Ästhetik! 🎨</i>
 
-<b>📍 Wien</b>  ·  3
+<b>📍 Wien</b>  ·  1
 
-🟡 <b><a href="https://www.karriere.at/jobs/10040916">CMF Designer</a></b>
-woom GmbH · Wien
-<i>In Wien; deine Substance-Skills für Materialien sind hier ein starkes Argument.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-prae-doc-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4497374298">Universitätsassistent Prae-Doc</a></b>
+dib, deutscher ingenieurinnenbund · Wien, Österreich
+<i>Akademische Rolle in Wien – passt gut zu deinem Interesse an Lehre und Forschung.</i>
 
-🟡 <b><a href="https://www.karriere.at/jobs/7918529">Intern Game Studio AT</a></b>
-Greentube GmbH · Wien
-<i>Praktikum in Wien; gut zum Netzwerken in der lokalen Game-Szene.</i>
+<b>🇦🇹 Österreich</b>  ·  3
 
-🟡 <b><a href="https://www.stepstone.at/stellenangebote--Social-Media-and-Communications-Officer-m-f-x-1010-Wien-CIRSE-Congress-Research-Education-GmbH--1017678-inline.html">Social Media and Communications Officer</a></b>
-CIRSE · Wien
-<i>Kreative Kommunikationsrolle in Wien; nutzt dein Grafikdesign-Wissen.</i>
+🟡 <b><a href="https://www.stepstone.at/stellenangebote--Grafikerin-Teilzeit-oder-Vollzeit-Firma-nicht-bekannt-gegeben--1019208-inline.html">Grafiker in Teilzeit oder Vollzeit</a></b>
+Firma nicht bekannt gegeben · Wiener Neudorf, Österreich
+<i>Grafikdesign nahe Wien, sehr gut erreichbar für breite visuelle Gestaltungsaufgaben.</i>
 
-<b>🇦🇹 Österreich</b>  ·  1
+🟡 <b><a href="https://jobs.ams.at/public/emps/jobs/8bd1bb5e-e8b1-3f70-85d9-242eebbb84db">Mitarbeiter Grafik / Druckvorstufe</a></b>
+Fahnen-Gärtner GmbH · Mittersill, Österreich
+<i>Grafikstelle in Österreich, passend für deine breite Design-Erfahrung.</i>
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/junior-designer-m-f-d-at-brp-rotax-4496382364">Junior Designer</a></b>
-BRP-Rotax · Gunskirchen
-<i>Junior-Rolle in Österreich; gestalterischer Fokus passt zu deinem BA.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/web-und-grafikdesigner-4494896114">Web- und Grafikdesigner</a></b>
+rockymedia · Litzelsdorf, Österreich
+<i>Kreative Grafik-Rolle in Österreich, die deine 2D-Design-Skills nutzt.</i>
 
-<b>🌍 Remote</b>  ·  11
+<b>🌍 Remote</b>  ·  9
 
-🟢 <b><a href="https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator">2D Character Animator</a></b>
-Nacho Media Games · Anywhere
-<i>Remote-Rolle; passt perfekt zu deiner Erfahrung im 2D-Charakterdesign.</i>
+🟡 <b><a href="https://it.linkedin.com/jobs/view/3-pixel-artists-at-kumi-souls-games-4498237699">3 Pixel Artists</a></b>
+Kumi Souls Games · Italien
+<i>2D-Pixel-Art in Remote – ideal für deine Erfahrung mit Indie-Game-Art.</i>
 
-🟢 <b><a href="https://www.workwithindies.com/careers/hooked-pixel-artist">Pixel Artist</a></b>
-Hooked · Anywhere
-<i>Remote-Chance für 2D-Art; ideal für dein Portfolio als Game Artist.</i>
+🟡 <b><a href="https://ro.linkedin.com/jobs/view/3d-environment-artist-talent-pool-mea-at-side-4495341600">3D Environment Artist - Talent Pool (MEA)</a></b>
+Side · Bukarest, Rumänien
+<i>3D Environment Art passt exakt zu deiner Ausbildung und deinen UE-Skills.</i>
 
-🟡 <b><a href="https://hitmarker.net/jobs/voodoo-2d-game-artist-puzzle-games-5749056">2D Game Artist - Puzzle Games</a></b>
-Voodoo · Istanbul
-<i>2D-Fokus; passt zu deiner Erfahrung im Charakterdesign.</i>
+🟡 <b><a href="https://pt.linkedin.com/jobs/view/designer-3d-eventos-sintra-at-europalco-4495708100">Designer 3D | Eventos</a></b>
+Europalco · Sintra, Portugal
+<i>3D-Visualisierung für Events verbindet Raumgestaltung und 3D-Art.</i>
 
-🟡 <b><a href="https://ro.linkedin.com/jobs/view/3d-artist-at-ovilex-soft-4495188790">3D Artist</a></b>
-Ovilex Soft · Bukarest
-<i>3D-Artist Rolle im EU-Ausland; Fokus auf Assets passt zu deinen Skills.</i>
+🟡 <b><a href="https://hitmarker.net/jobs/fingersoft-game-artist-5758488">Game Artist</a></b>
+Fingersoft · Helsinki, Finnland
+<i>3D Game Artist Stelle bei einem bekannten internationalen Studio.</i>
 
-🟡 <b><a href="https://pl.linkedin.com/jobs/view/3d-artist-at-tripledot-studios-4497840531">3D Artist</a></b>
-Tripledot Studios · Warschau
-<i>Spannendes Studio; deine 3D-Generalist-Skills sind hier gefragt.</i>
+🟡 <b><a href="https://cz.linkedin.com/jobs/view/game-designer-at-playrix-4496353642">Game Designer</a></b>
+Playrix · Tschechien
+<i>Spannendes Game-Studio mit Remote-Optionen im Spieledesign.</i>
 
-🟡 <b><a href="https://it.linkedin.com/jobs/view/addetto-modellazione-3d-at-safas-group-4494931444">Addetto Modellazione 3D</a></b>
-SAFAS GROUP · Altavilla Vicentina
-<i>3D-Modellierung im EU-Raum; gute Ergänzung zu deinem Hintergrund.</i>
+🟡 <b><a href="https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4494834021">Technical Artist / Animator</a></b>
+HOLOGATE · München
+<i>Starke Schnittmenge mit deiner Tech-Art- und XR/Serious-Games-Praxis.</i>
 
-🟡 <b><a href="https://se.linkedin.com/jobs/view/game-designer-at-hacksaw-studios-4493029547">Game Designer</a></b>
-Hacksaw Studios · Stockholm
-<i>Game Design Fokus; deine Erfahrung mit Indie-Games hilft hier.</i>
+🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-engine-expert-all-gender-at-alten-4494828790">Unreal Engine Expert</a></b>
+ALTEN · Ulm
+<i>Nutzt dein vertieftes Know-how rund um Realtime-Pipelines in Unreal.</i>
 
-🟡 <b><a href="https://fr.linkedin.com/jobs/view/game-designer-at-blexity-4496905956">Game Designer</a></b>
-Blexity · Paris
-<i>Kreative Rolle; passt zu deinem Hintergrund in Computeranimation.</i>
+🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-engine-%E2%80%93-environment-artist-m-w-d-at-rheinmetall-4498118793">Unreal Engine – Environment Artist</a></b>
+Rheinmetall · Bremen
+<i>Perfekter Match für deine UE5- und Environment-Art-Kenntnisse im Sim-Bereich.</i>
 
-🟡 <b><a href="https://pl.linkedin.com/jobs/view/game-designer-ai-game-prototyper-at-tripledot-studios-4493637006">Game Designer / AI Game Prototyper</a></b>
-Tripledot Studios · Warschau
-<i>Innovative Rolle; dein technisches Verständnis (Tech Art) ist wertvoll.</i>
-
-🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/angelgym-gmbh/graphic-designer-gym-sportswear-berlin-299868">Graphic Designer</a></b>
-Angelgym GmbH · Remote – Berlin
-<i>Grafikdesign-Rolle; nutzt deine Skills in Adobe Suite und Illustration.</i>
-
-🟡 <b><a href="https://nl.linkedin.com/jobs/view/roblox-game-designer-producer-at-xolbor-roblox-branded-games-4496767061">Roblox Game Designer &amp; Producer</a></b>
-XOLBOR · Utrecht
-<i>Interessante Nische; deine Realtime-Engine-Erfahrung ist ein Plus.</i>
+🟡 <b><a href="https://cz.linkedin.com/jobs/view/visual-effects-specialist-at-magic-lab-4493821593">Visual Effects Specialist</a></b>
+MAGIC LAB · Prag, Tschechien
+<i>Passt hervorragend zu deinem Master-Abschluss in Visual Effects.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
