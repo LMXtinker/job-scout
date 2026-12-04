@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-03T00:40:25+00:00",
- "jobs": 680,
- "new": 54,
- "recent": 358,
+ "generated": "2026-12-04T03:18:42+00:00",
+ "jobs": 652,
+ "new": 61,
+ "recent": 384,
  "sources": {
   "linkedin-at": {
-   "jobs": 137,
-   "errors": 6
+   "jobs": 88,
+   "errors": 21
   },
   "linkedin-remote-eu": {
-   "jobs": 30,
-   "errors": 33
+   "jobs": 57,
+   "errors": 29
   },
   "karriere.at": {
-   "jobs": 51,
+   "jobs": 52,
    "errors": 0
   },
   "ams-allejobs": {
@@ -21,7 +21,7 @@
    "errors": 0
   },
   "stepstone": {
-   "jobs": 223,
+   "jobs": 217,
    "errors": 0
   },
   "hitmarker": {
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 69,
+   "jobs": 67,
    "errors": 0
   },
   "remotegamejobs": {
@@ -41,7 +41,7 @@
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 3,
+   "jobs": 2,
    "errors": 0
   },
   "remotive": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 5,
+   "jobs": 8,
    "errors": 0
   },
   "moon-studios": {
@@ -97,7 +97,7 @@
    "errors": 0
   },
   "technikum-wien": {
-   "jobs": 5,
+   "jobs": 4,
    "errors": 0
   },
   "fh-ooe": {
