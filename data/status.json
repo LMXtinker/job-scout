@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-04T03:18:42+00:00",
- "jobs": 652,
- "new": 61,
- "recent": 384,
+ "generated": "2026-12-05T10:52:43+00:00",
+ "jobs": 587,
+ "new": 38,
+ "recent": 394,
  "sources": {
   "linkedin-at": {
-   "jobs": 88,
-   "errors": 21
+   "jobs": 84,
+   "errors": 19
   },
   "linkedin-remote-eu": {
-   "jobs": 57,
-   "errors": 29
+   "jobs": 0,
+   "errors": 36
   },
   "karriere.at": {
-   "jobs": 52,
+   "jobs": 51,
    "errors": 0
   },
   "ams-allejobs": {
@@ -33,11 +33,11 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 67,
+   "jobs": 68,
    "errors": 0
   },
   "remotegamejobs": {
-   "jobs": 15,
+   "jobs": 14,
    "errors": 0
   },
   "gamejobsremote": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 8,
+   "jobs": 7,
    "errors": 0
   },
   "moon-studios": {
@@ -109,7 +109,7 @@
    "errors": 0
   },
   "kunstuni-linz": {
-   "jobs": 2,
+   "jobs": 0,
    "errors": 0
   }
  }
