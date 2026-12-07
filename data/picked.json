@@ -1,103 +1,4 @@
 {
- "https://www.workwithindies.com/careers/ambedo-studios-3d-character-animator": {
-  "date": "2026-10-07",
-  "title": "3D Character Animator",
-  "company": "ambedo studios",
-  "location": "Vancouver, BC",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Inhaltlich passend im Game-Bereich, erfordert Fokus auf Animation."
- },
- "https://www.workwithindies.com/careers/ambedo-studios-3d-game-artist": {
-  "date": "2026-10-07",
-  "title": "3D Game Artist",
-  "company": "ambedo studios",
-  "location": "Vancouver, BC",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Perfekter inhaltlicher Fit als 3D Game Artist, jedoch Standort im Ausland."
- },
- "https://at.linkedin.com/jobs/view/fh-uni-berufspraktikant-in-w-m-d-grafik-und-social-media-at-austrian-federal-computing-centre-4469687252": {
-  "date": "2026-10-07",
-  "title": "Berufspraktikant Grafik und Social Media",
-  "company": "Bundesrechenzentrum",
-  "location": "Wien",
-  "region": "wien",
-  "fit": "mittel",
-  "reason": "Grafik-Rolle in Wien; als Einstieg oder zur Überbrückung im öffentlichen Sektor."
- },
- "https://at.linkedin.com/jobs/view/brand-designer-at-parliament-4476569802": {
-  "date": "2026-10-07",
-  "title": "Brand Designer",
-  "company": "Parliament",
-  "location": "Brand, Vorarlberg",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Grafikdesign-Fokus; deine visuelle Expertise aus dem Studium ist hier gefragt."
- },
- "https://at.linkedin.com/jobs/view/editor-content-creative-mygroove-at-red-bull-media-house-4437739991": {
-  "date": "2026-10-07",
-  "title": "Editor & Content Creative - MyGroove",
-  "company": "Red Bull Media House",
-  "location": "Elsbethen, Salzburg",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Kreative Content-Erstellung passt zu deinem Background in Computeranimation."
- },
- "https://www.karriere.at/jobs/10034957": {
-  "date": "2026-10-07",
-  "title": "Expert Trends & Collections",
-  "company": "MAM Baby",
-  "location": "Wien",
-  "region": "wien",
-  "fit": "mittel",
-  "reason": "Trend- und Designentwicklung in Wien; nutzt dein Auge für Ästhetik."
- },
- "https://at.linkedin.com/jobs/view/fintech-visual-communications-specialist-at-tylt-4476549398": {
-  "date": "2026-10-07",
-  "title": "Fintech Visual Communications Specialist",
-  "company": "Tylt",
-  "location": "Österreich",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Visual Communications passt zu deinen Skills in Illustration und Grafikdesign."
- },
- "https://www.karriere.at/jobs/10034970": {
-  "date": "2026-10-07",
-  "title": "Grafikdesigner | Mediendesigner",
-  "company": "Messezentrum Salzburg",
-  "location": "Salzburg",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Mediendesign mit Fokus auf Markenauftritte passt zu deinem Grafik-Portfolio."
- },
- "https://at.linkedin.com/jobs/view/graphic-designer-m-w-d-at-gauder-gmbh-4474053415": {
-  "date": "2026-10-07",
-  "title": "Graphic Designer",
-  "company": "Gauder GmbH",
-  "location": "Wien",
-  "region": "wien",
-  "fit": "mittel",
-  "reason": "Klassische Grafik-Rolle direkt in Wien, die deine Adobe-Skills nutzt."
- },
- "https://at.linkedin.com/jobs/view/projektleitung-projektassistenz-m-w-d-at-studio12-gmbh-4474078079": {
-  "date": "2026-10-07",
-  "title": "Projektleitung / Projektassistenz",
-  "company": "studio12 gmbh",
-  "location": "Innsbruck, Tirol",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Dein Hintergrund in Projektmanagement und Kultur ist hier ein großer Vorteil."
- },
- "https://www.arbeitnow.com/jobs/companies/cannaleo-digital-gmbh/ux-ui-designer-saas-digitale-produkte-saarbrucken-2207": {
-  "date": "2026-10-07",
-  "title": "UX/UI Designer SaaS & digitale Produkte",
-  "company": "Cannaleo Digital GmbH",
-  "location": "Remote",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Remote-Option für Design; deine Grafik-Skills bilden eine gute Basis."
- },
  "https://hitmarker.net/jobs/hyperlab-game-artist-5125155": {
   "date": "2026-10-08",
   "title": "Game Artist",
@@ -3958,5 +3859,59 @@
   "region": "wien",
   "fit": "mittel",
   "reason": "Kreative Design-Rolle direkt in Wien – passt gut zu deinen 2D- und Layout-Skills."
+ },
+ "https://www.linkedin.com/jobs/view/3d-artist-at-wirestock-4497164166": {
+  "date": "2026-12-07",
+  "title": "3D Artist",
+  "company": "Wirestock",
+  "location": "Europäische Union",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "3D Generalist im Remote-Setup passt genau zu deinen Software-Skills."
+ },
+ "https://www.karriere.at/jobs/10041363": {
+  "date": "2026-12-07",
+  "title": "Video & Motion Designer",
+  "company": "AD Consult GmbH",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "hoch",
+  "reason": "Kreativer Motion-Design-Job direkt in Wien – passt zu deinen Wünschen."
+ },
+ "https://pt.linkedin.com/jobs/view/archviz-at-masslab-4496143584": {
+  "date": "2026-12-07",
+  "title": "ARCHVIZ",
+  "company": "MASSLAB",
+  "location": "Porto, Portugal",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Architektur-Visualisierung passt zu deinen 3D- & Realtime-Kenntnissen."
+ },
+ "https://fr.linkedin.com/jobs/view/cgi-artist-h-f-at-somfy-group-4496133269": {
+  "date": "2026-12-07",
+  "title": "CGI Artist",
+  "company": "SOMFY Group",
+  "location": "Annecy, Auvergne-Rhône-Alpes, Frankreich",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "3D/CGI-Visualisierung in Frankreich; Klärung bezüglich Remote erforderlich."
+ },
+ "https://at.linkedin.com/jobs/view/researcher-w-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4497399813": {
+  "date": "2026-12-07",
+  "title": "Researcher",
+  "company": "USTP – University of Applied Sciences St. Pölten",
+  "location": "St. Pölten, Niederösterreich, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Forschung/Lehre im Medienbereich in NÖ – Anknüpfung an deinen MA prüfen."
+ },
+ "https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0": {
+  "date": "2026-12-07",
+  "title": "Unity VFX Artist",
+  "company": "Midow Studios",
+  "location": "Remote",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Realtime-VFX im Games-Bereich; Unity-Kenntnisse sind hier gefragt."
  }
 }
