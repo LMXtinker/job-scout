@@ -1,66 +1,40 @@
-<b>🎯 Wochenstart · Job-Update · 07.12.</b>
-6 neue passende Stellen (2 × sehr passend 🟢)
-<i>aus 9 neuen Anzeigen</i>
+<b>🎯 Job-Update · 08.12.</b>
+7 neue passende Stellen (3 × sehr passend 🟢)
+<i>aus 11 neuen Anzeigen</i>
 
-💬 <i>Ob Motion Design in Wien oder 3D-Art im Remote-Team: Achte darauf, bei Archviz und Realtime-Projekten kurze Breakdown-Videos beizufügen. Das hebt deine technische Präzision perfekt hervor! 🎬</i>
-
-<b>📍 Wien</b>  ·  1
-
-🟢 <b><a href="https://www.karriere.at/jobs/10041363">Video &amp; Motion Designer</a></b>
-AD Consult GmbH · Wien
-<i>Kreativer Motion-Design-Job direkt in Wien – passt zu deinen Wünschen.</i>
-
-<b>🇦🇹 Österreich</b>  ·  1
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/researcher-w-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4497399813">Researcher</a></b>
-USTP – University of Applied Sciences St. Pölten · St. Pölten, Niederösterreich, Österreich
-<i>Forschung/Lehre im Medienbereich in NÖ – Anknüpfung an deinen MA prüfen.</i>
+💬 <i>Von Environment Art bis Concept Design sind heute starke Remote-Chancen am Start! Hebe in deinen Unterlagen deine Indie-Erfahrung und UE-Expertise hervor, um direkt zu überzeugen. 🚀</i>
 
 <b>🌍 Remote</b>  ·  3
 
-🟢 <b><a href="https://www.linkedin.com/jobs/view/3d-artist-at-wirestock-4497164166">3D Artist</a></b>
-Wirestock · Europäische Union
-<i>3D Generalist im Remote-Setup passt genau zu deinen Software-Skills.</i>
+🟢 <b><a href="https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments">3D Artist (Characters &amp; Environments)</a></b>
+TakaHouse · Riad / Remote
+<i>Starke Kombination aus Environment &amp; Character Art; Remote-Option.</i>
 
-🟡 <b><a href="https://pt.linkedin.com/jobs/view/archviz-at-masslab-4496143584">ARCHVIZ</a></b>
-MASSLAB · Porto, Portugal
-<i>Architektur-Visualisierung passt zu deinen 3D- &amp; Realtime-Kenntnissen.</i>
+🟢 <b><a href="https://www.workwithindies.com/careers/takahouse-concept-artist">Concept Artist</a></b>
+TakaHouse · Riad / Remote
+<i>Passt sehr gut zu deinen Skills in Concept Art &amp; 2D-Design; Remote-Option.</i>
 
-🟡 <b><a href="https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0">Unity VFX Artist</a></b>
-Midow Studios · Remote
-<i>Realtime-VFX im Games-Bereich; Unity-Kenntnisse sind hier gefragt.</i>
+🟢 <b><a href="https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds">Game Artist (UI, Assets &amp; Backgrounds)</a></b>
+Marula Games · Remote
+<i>Exzellenter Fit für deine Bandbreite an 2D/3D-Assets &amp; Environments; Remote.</i>
 
-<b>✈️ Ausland</b>  ·  1
+<b>✈️ Ausland</b>  ·  4
 
-🟡 <b><a href="https://fr.linkedin.com/jobs/view/cgi-artist-h-f-at-somfy-group-4496133269">CGI Artist</a></b>
-SOMFY Group · Annecy, Auvergne-Rhône-Alpes, Frankreich
-<i>3D/CGI-Visualisierung in Frankreich; Klärung bezüglich Remote erforderlich.</i>
+🟡 <b><a href="https://fr.linkedin.com/jobs/view/artiste-fx-f-h-at-ankama-4499488732">Artiste FX</a></b>
+Ankama · Roubaix, Frankreich
+<i>Passt zu deinem Realtime- &amp; VFX-Masterabschluss; Standort Frankreich.</i>
 
-<b>⭐ Wochenrückblick · noch offen</b>  ·  20
-<i>Die attraktivsten Funde der letzten zwei Wochen, die noch online sind</i>
-🟢 <a href="https://at.linkedin.com/jobs/view/intern-game-studio-at-f-m-d-at-greentube-gmbh-4496359476">Intern Game Studio AT</a> – Greentube GmbH · Wien, Österreich
-🟢 <a href="https://at.linkedin.com/jobs/view/motion-designer-at-fonio-ai-4496757972">Motion Designer</a> – fonio.ai · Wien, Österreich
-🟢 <a href="https://www.stepstone.at/stellenangebote--Lecturer-Digital-Product-Design-Interactive-Narration-Dornbirn-FHV-Vorarlberg-University-of-Applied-Sciences--1017844-inline.html">Lecturer Digital Product Design &amp; Interactive Narration</a> – FHV - Vorarlberg University of Applied Sciences · Dornbirn, Österreich
-🟢 <a href="https://www.karriere.at/jobs/7916447">Lectureship Information Visualisation &amp; Visual Analytics</a> – FH Salzburg · Salzburg, Österreich
-🟢 <a href="https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job">Freelance 3D Asset Artist (Unreal Engine 5)</a> – Promorte Games · Remote
-🟢 <a href="https://www.workwithindies.com/careers/meeple-corp-ui-ux-game-artist">UI/UX Game Artist</a> – Meeple Corp · Bath, UK
-🟢 <a href="https://www.workwithindies.com/careers/papercraft-games-2d-artist">2D Artist</a> – Papercraft Games · Remote
-🟢 <a href="https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job">Animation Artist</a> – Freemotion Studio · Remote
-🟢 <a href="https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator">2D Character Animator</a> – Nacho Media Games · Anywhere
-🟢 <a href="https://www.workwithindies.com/careers/hooked-pixel-artist">Pixel Artist</a> – Hooked · Anywhere
-🟡 <a href="https://at.linkedin.com/jobs/view/designassistenz-innenarchitektur-m-w-d-at-architektur-aktuell-4494642316">Designassistenz Innenarchitektur</a> – architektur.aktuell · Wien
+🟡 <b><a href="https://fi.linkedin.com/jobs/view/camera-artist-at-remedy-entertainment-plc-4488234948">Camera Artist</a></b>
+Remedy Entertainment Plc · Helsinki, Finnland
+<i>Spannende Realtime-/Cinematics-Rolle im Games-Bereich; Standort Finnland.</i>
 
-=====
+🟡 <b><a href="https://de.linkedin.com/jobs/view/creative-technologist-m-w-d-at-wiethe-content-gmbh-4498874338">Creative Technologist</a></b>
+Wiethe Content GmbH · Bremen, Deutschland
+<i>Schnittstellenrolle zwischen Art und Technik; Standort Bremen.</i>
 
-🟡 <a href="https://at.linkedin.com/jobs/view/photo-editor-%E2%80%93-the-red-bulletin-at-servus-media-4495831536">Photo Editor – The Red Bulletin</a> – Servus Media · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/post-production-specialist-at-fonio-ai-4496774269">Post-Production Specialist</a> – fonio.ai · Wien, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/website-spezialist-in-mit-schwerpunkt-digitaler-datenvisualisierung-40h-at-austrian-integration-fund-4493843960">Website-Spezialist für digitale Datenvisualisierung</a> – Österreichischer Integrationsfonds · Wien, Österreich
-🟡 <a href="https://www.karriere.at/jobs/10040916">CMF Designer</a> – woom GmbH · Wien
-🟡 <a href="https://www.karriere.at/jobs/7918529">Intern Game Studio AT</a> – Greentube GmbH · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-prae-doc-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4497374298">Universitätsassistent Prae-Doc</a> – dib, deutscher ingenieurinnenbund · Wien, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/graphic-designer-m-w-d-at-gauder-gmbh-4498908056">Graphic Designer</a> – Gauder GmbH · Wien, Wien, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/grafik-und-verpackungsdesigner-in-at-balmung-medical-handel-gmbh-4493995911">Grafik- und Verpackungsdesigner:in</a> – Balmung Medical Handel GmbH · Langkampfen, Tirol, Österreich
-🟡 <a href="https://www.karriere.at/jobs/7914035">Grafikdesigner Digitale Medien</a> – XXXLutz KG · Wels, Österreich
+🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-engine-environment-artist-m-w-d-at-rheinmetall-4495445212">Unreal Engine - Environment Artist</a></b>
+Rheinmetall · Bremen, Deutschland
+<i>Perfekter Match für UE Environment Art; Standort Bremen (ggf. Remote klären).</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 

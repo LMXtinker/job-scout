@@ -24,11 +24,11 @@
   "model": "gemini-3.6-flash"
  },
  "2026-12": {
-  "runs": 7,
-  "prompt": 28125,
-  "output": 3806,
-  "thoughts": 14197,
-  "total": 46128,
+  "runs": 8,
+  "prompt": 30996,
+  "output": 4238,
+  "thoughts": 16959,
+  "total": 52193,
   "model": "gemini-3.6-flash"
  }
 }

@@ -1,58 +1,4 @@
 {
- "https://hitmarker.net/jobs/hyperlab-game-artist-5125155": {
-  "date": "2026-10-08",
-  "title": "Game Artist",
-  "company": "Hyperlab",
-  "location": "Remote",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "3D-Game-Artist im Indie-Bereich; remote und ideal für dein Profil."
- },
- "https://www.workwithindies.com/careers/febucci-general-artist-3d": {
-  "date": "2026-10-08",
-  "title": "General Artist (3D)",
-  "company": "Febucci",
-  "location": "Remote",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Passende 3D-Generalist-Rolle bei einem Indie-Entwickler, komplett remote."
- },
- "https://hitmarker.net/jobs/sega-3d-artist-5142110": {
-  "date": "2026-10-08",
-  "title": "3D Artist",
-  "company": "SEGA",
-  "location": "UK",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Solider Match für 3D-Art bei SEGA; Vor-Ort-Rolle in Großbritannien."
- },
- "https://pl.linkedin.com/jobs/view/character-artist-at-qloc-4475559251": {
-  "date": "2026-10-08",
-  "title": "Character Artist",
-  "company": "QLOC",
-  "location": "Warschau, Polen",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Spannend für Character-Art; prüfen, ob Remote aus DACH machbar ist."
- },
- "https://at.linkedin.com/jobs/view/marketing-management-schwerpunkt-veranstaltungen-und-grafik-m-w-d-at-ecoplus-nieder%C3%B6sterreichs-wirtschaftsagentur-gmbh-4474052890": {
-  "date": "2026-10-08",
-  "title": "Marketing Management – Veranstaltungen & Grafik",
-  "company": "ecoplus",
-  "location": "St. Pölten, Niederösterreich",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Verbindet Kulturmanagement und Grafikdesign in Pendeldistanz zu Wien."
- },
- "https://hitmarker.net/jobs/sega-technical-artist-5142108": {
-  "date": "2026-10-08",
-  "title": "Technical Artist",
-  "company": "SEGA",
-  "location": "Farnham, UK",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Tech-Art bei SEGA; fachlich top, bedingt allerdings Arbeitsort in UK."
- },
  "https://hitmarker.net/jobs/embark-studios-3d-artist-5163045": {
   "date": "2026-10-09",
   "title": "3D Artist",
@@ -3913,5 +3859,68 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "Realtime-VFX im Games-Bereich; Unity-Kenntnisse sind hier gefragt."
+ },
+ "https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments": {
+  "date": "2026-12-08",
+  "title": "3D Artist (Characters & Environments)",
+  "company": "TakaHouse",
+  "location": "Riad / Remote",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Starke Kombination aus Environment & Character Art; Remote-Option."
+ },
+ "https://www.workwithindies.com/careers/takahouse-concept-artist": {
+  "date": "2026-12-08",
+  "title": "Concept Artist",
+  "company": "TakaHouse",
+  "location": "Riad / Remote",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Passt sehr gut zu deinen Skills in Concept Art & 2D-Design; Remote-Option."
+ },
+ "https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds": {
+  "date": "2026-12-08",
+  "title": "Game Artist (UI, Assets & Backgrounds)",
+  "company": "Marula Games",
+  "location": "Remote",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Exzellenter Fit für deine Bandbreite an 2D/3D-Assets & Environments; Remote."
+ },
+ "https://fr.linkedin.com/jobs/view/artiste-fx-f-h-at-ankama-4499488732": {
+  "date": "2026-12-08",
+  "title": "Artiste FX",
+  "company": "Ankama",
+  "location": "Roubaix, Frankreich",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Passt zu deinem Realtime- & VFX-Masterabschluss; Standort Frankreich."
+ },
+ "https://fi.linkedin.com/jobs/view/camera-artist-at-remedy-entertainment-plc-4488234948": {
+  "date": "2026-12-08",
+  "title": "Camera Artist",
+  "company": "Remedy Entertainment Plc",
+  "location": "Helsinki, Finnland",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Spannende Realtime-/Cinematics-Rolle im Games-Bereich; Standort Finnland."
+ },
+ "https://de.linkedin.com/jobs/view/creative-technologist-m-w-d-at-wiethe-content-gmbh-4498874338": {
+  "date": "2026-12-08",
+  "title": "Creative Technologist",
+  "company": "Wiethe Content GmbH",
+  "location": "Bremen, Deutschland",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Schnittstellenrolle zwischen Art und Technik; Standort Bremen."
+ },
+ "https://de.linkedin.com/jobs/view/unreal-engine-environment-artist-m-w-d-at-rheinmetall-4495445212": {
+  "date": "2026-12-08",
+  "title": "Unreal Engine - Environment Artist",
+  "company": "Rheinmetall",
+  "location": "Bremen, Deutschland",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Perfekter Match für UE Environment Art; Standort Bremen (ggf. Remote klären)."
  }
 }
