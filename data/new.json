@@ -1,180 +1,236 @@
 {
- "generated": "2026-12-07T11:44:18+00:00",
- "count": 19,
+ "generated": "2026-12-08T13:24:30+00:00",
+ "count": 24,
  "jobs": [
   {
-   "title": "Researcher (w/m/d)",
-   "company": "USTP – University of Applied Sciences St. Pölten",
-   "location": "St. Pölten, Niederösterreich, Österreich",
-   "posted": "2026-12-04",
-   "url": "https://at.linkedin.com/jobs/view/researcher-w-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4497399813",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "2 positions as (Senior) Lecturer with extended research tasks (m/f/d)",
-   "company": "Universität Graz",
-   "location": "Graz, Steiermark, Österreich",
-   "posted": "2026-12-07",
-   "url": "https://at.linkedin.com/jobs/view/2-positions-as-senior-lecturer-with-extended-research-tasks-m-f-d-at-university-of-graz-4499228149",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "PhD position on Carabid Food Web Dynamics in Arable Land",
-   "company": "Universität Innsbruck",
-   "location": "Innsbruck, Tirol, Österreich",
-   "posted": "2026-12-05",
-   "url": "https://at.linkedin.com/jobs/view/phd-position-on-carabid-food-web-dynamics-in-arable-land-at-universit%C3%A4t-innsbruck-4495794239",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Captcha Solver Engineer",
-   "company": "SearchApi",
-   "location": "Österreich",
-   "posted": "2026-12-05",
-   "url": "https://at.linkedin.com/jobs/view/captcha-solver-engineer-at-searchapi-4498923576",
-   "source": "linkedin-at",
-   "keyword": "Realtime Artist",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Konstrukteur (m/w(d)",
-   "company": "Kelvion",
-   "location": "Gaspoltshofen, Oberösterreich, Österreich",
-   "posted": "2026-11-27",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-d-at-kelvion-4488703059",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Entwicklungsingenieur:in oder Konstrukteur:in - Mechanik – Wien",
-   "company": "Stadler",
+   "title": "Juniorarchitekt/in für die kreative Ausarbeitung von Studien und Wettbewerben",
+   "company": "architektur.aktuell",
    "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-04",
-   "url": "https://at.linkedin.com/jobs/view/entwicklungsingenieur-in-oder-konstrukteur-in-mechanik-%E2%80%93-wien-at-stadler-4497506683",
+   "posted": "2026-12-07",
+   "url": "https://at.linkedin.com/jobs/view/juniorarchitekt-in-f%C3%BCr-die-kreative-ausarbeitung-von-studien-und-wettbewerben-at-architektur-aktuell-4499263485",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Konstrukteur:in - Line Equipment",
-   "company": "CWA Constructions SA",
-   "location": "Wolfurt, Vorarlberg, Österreich",
-   "posted": "2026-12-03",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-in-line-equipment-at-cwa-constructions-sa-4498205036",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "CGI Artist (H/F)",
-   "company": "SOMFY Group",
-   "location": "Annecy, Auvergne-Rhône-Alpes, Frankreich",
-   "posted": "2026-12-04",
-   "url": "https://fr.linkedin.com/jobs/view/cgi-artist-h-f-at-somfy-group-4496133269",
-   "source": "linkedin-remote-eu",
    "keyword": "3D Artist",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "3D Artist",
-   "company": "Wirestock",
+   "title": "Software Architect - High-Performance Image Visualization",
+   "company": "AGFA HealthCare",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-08",
+   "url": "https://at.linkedin.com/jobs/view/software-architect-high-performance-image-visualization-at-agfa-healthcare-4497408135",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Unreal Engine - Environment Artist (m/w/d)",
+   "company": "Rheinmetall",
+   "location": "Bremen",
+   "posted": "2026-12-02",
+   "url": "https://de.linkedin.com/jobs/view/unreal-engine-environment-artist-m-w-d-at-rheinmetall-4495445212",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Artiste FX (F/H)",
+   "company": "Ankama",
+   "location": "Roubaix, Hauts-de-France, Frankreich",
+   "posted": "2026-12-08",
+   "url": "https://fr.linkedin.com/jobs/view/artiste-fx-f-h-at-ankama-4499488732",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Immersive Soution Developer",
+   "company": "ATEXIS",
+   "location": "Sevilla, Andalusien, Spanien",
+   "posted": "2026-12-03",
+   "url": "https://es.linkedin.com/jobs/view/immersive-soution-developer-at-atexis-4498124584",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Lead Lighting Artist",
+   "company": "Sony Interactive Entertainment",
+   "location": "Helsinki, Uusimaa, Finnland",
+   "posted": "2026-12-05",
+   "url": "https://fi.linkedin.com/jobs/view/lead-lighting-artist-at-sony-interactive-entertainment-4463049295",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Creative Technologist (m|w|d)",
+   "company": "Wiethe Content GmbH",
+   "location": "Bremen",
+   "posted": "2026-12-05",
+   "url": "https://de.linkedin.com/jobs/view/creative-technologist-m-w-d-at-wiethe-content-gmbh-4498874338",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Manager, Visual Design - Synthetic Reality Development",
+   "company": "Shield",
+   "location": "Madrid, Autonome Gemeinschaft Madrid, Spanien",
+   "posted": "2026-12-06",
+   "url": "https://es.linkedin.com/jobs/view/manager-visual-design-synthetic-reality-development-at-shield-4491097712",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Lead VFX Artist",
+   "company": "Gameloft Barcelona",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-02",
+   "url": "https://es.linkedin.com/jobs/view/lead-vfx-artist-at-gameloft-barcelona-4497651204",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Senior Creative (Hybrid) - Design Studios (German speaking)",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "Madrid, Autonome Gemeinschaft Madrid, Spanien",
+   "posted": "2026-11-26",
+   "url": "https://es.linkedin.com/jobs/view/senior-creative-hybrid-design-studios-german-speaking-at-boston-consulting-group-bcg-4494978180",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Engineer Advanced Visualization, Simulation & Vehicle Packaging",
+   "company": "Volvo Group",
+   "location": "Göteborg, Provinz Västra Götaland, Schweden",
+   "posted": "2026-12-03",
+   "url": "https://se.linkedin.com/jobs/view/engineer-advanced-visualization-simulation-vehicle-packaging-at-volvo-group-4498208815",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Camera Artist",
+   "company": "Remedy Entertainment Plc",
+   "location": "Helsinki, Uusimaa, Finnland",
+   "posted": "2026-12-03",
+   "url": "https://fi.linkedin.com/jobs/view/camera-artist-at-remedy-entertainment-plc-4488234948",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Senior C++ Software Engineer - Simulation & Tools",
+   "company": "Ubisoft",
+   "location": "Bukarest, Bukarest, Rumänien",
+   "posted": "2026-12-05",
+   "url": "https://ro.linkedin.com/jobs/view/senior-c%2B%2B-software-engineer-simulation-tools-at-ubisoft-4480052615",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Data Engineer [The Division 2]",
+   "company": "Ubisoft Romania",
+   "location": "Bukarest, Bukarest, Rumänien",
+   "posted": "2026-12-07",
+   "url": "https://ro.linkedin.com/jobs/view/data-engineer-the-division-2-at-ubisoft-romania-4489757119",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Senior Retoucher:in (m/w/d)",
+   "company": "RETUSH GmbH",
+   "location": "München",
+   "posted": "2026-11-30",
+   "url": "https://de.linkedin.com/jobs/view/senior-retoucher-in-m-w-d-at-retush-gmbh-4496088351",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Director of Engineering",
+   "company": "Zynga",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-01",
+   "url": "https://es.linkedin.com/jobs/view/director-of-engineering-at-zynga-4481579531",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Lead Narrative Designer - H/F/NB",
+   "company": "Ubisoft Paris Studio",
+   "location": "Paris, Île-de-France, Frankreich",
+   "posted": "2026-11-25",
+   "url": "https://fr.linkedin.com/jobs/view/lead-narrative-designer-h-f-nb-at-ubisoft-paris-studio-4493414329",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "C++ Software Engineer II - Maps SDKs",
+   "company": "Esri",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-03",
+   "url": "https://es.linkedin.com/jobs/view/c%2B%2B-software-engineer-ii-maps-sdks-at-esri-4497857818",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Senior Automotive Modeller",
+   "company": "INDG | Grip",
    "location": "Europäische Union",
-   "posted": "2026-12-03",
-   "url": "https://www.linkedin.com/jobs/view/3d-artist-at-wirestock-4497164166",
+   "posted": "2026-11-30",
+   "url": "https://www.linkedin.com/jobs/view/senior-automotive-modeller-at-indg-grip-4494511932",
    "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-07"
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "ARCHVIZ",
-   "company": "MASSLAB",
-   "location": "Porto, Portugal",
-   "posted": "2026-12-04",
-   "url": "https://pt.linkedin.com/jobs/view/archviz-at-masslab-4496143584",
-   "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Video & Motion Designer - mit KI Kompetenz (m/w/d)",
-   "snippet": "Einblicke Video & Motion Designer - mit KI Kompetenz (m/w/d) AD Consult GmbH Heute veröffentlicht Wien 1. Bezirk (Innere Stadt) Vollzeit ab 55.000 € jährlich Erstellung von Videos für verschiedene Kanäle, inklusive KI-Tools. Mindestens 3 Jahre Erfahrung in Videoproduktion und sicherer Umgang mit Adobe Premiere Pro und After Effects sind erforderlich. Eigenverantwortliche Position mit kreativem Spi",
-   "url": "https://www.karriere.at/jobs/10041363",
-   "source": "karriere.at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "BSP Engineer",
-   "snippet": "BSP Engineer StreamUnlimited Engineering GmbH Vienna You probably have never heard of us – but we’re sure you’ve listened through us. StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For over mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--BSP-Engineer-Vienna-StreamUnlimited-Engineering-GmbH--1019545-inline.html",
+   "title": "Kinder- & Jugendanimateur (m/w/d)",
+   "snippet": "Kinder- & Jugendanimateur (m/w/d) Hotel Gartnerkofel Hermagor Start: 01.12.2026 Du liebst die Berge, bist gerne draußen unterwegs und kannst andere dafür begeistern? Dann bist du bei uns genau richtig. Anstellungsart: Vollzeit mehr vor 18 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Kinder-Jugendanimateur-m-w-d-Hermagor-Hotel-Gartnerkofel--1019723-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Montagemitarbeiter_in für die Produktion| 3-Schicht | Standort: Weiz",
-   "snippet": "Montagemitarbeiter_in für die Produktion| 3-Schicht | Standort: Weiz APS Group Weiz APS Group festigt mit zahlreichen Standorten in ganz Österreich unsere Nähe zu Kunden und Bewerbern. Wir sind dort, wo Sie uns persönlich brauchen und kennen die Eigenheiten des jeweiligen regionalen Arbeitsmarkts. Für uns zählt der Mensch, der gute Arbeit leistet. Und damit hat er sich auch einen g mehr vor 2 Stun",
-   "url": "https://www.stepstone.at/stellenangebote--Montagemitarbeiter-in-fuer-die-Produktion-3-Schicht-Standort-Weiz-Weiz-APS-Group--1019646-inline.html",
-   "source": "stepstone",
-   "keyword": "Virtual Production",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "ronasystems: Senior .net Developer (m/w/d) < Karriere < Über uns",
-   "snippet": "ronasystems: Senior .net Developer (m/w/d) < Karriere < Über uns rona:systems gmbh Götzis Teilweise Home-Office Konzeption, Entwicklung und Wartung von Schnittstellen (REST APIs, Web Services) mit .NET / C# Design und Umsetzung skalierbarer Backend-Architekturen Mitarbeit an Webapplikationen – von der API-Schicht bis gelegentlich ins Frontend Aktive Mitgestaltung von Architekturentscheidungen und ",
-   "url": "https://www.stepstone.at/stellenangebote--ronasystems-Senior-net-Developer-m-w-d-%3C-Karriere-%3C-Ueber-uns-Goetzis-rona-systems-gmbh--989052-inline.html",
-   "source": "stepstone",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "(Senior) Consultant SAP FI/CO (m/w/d)",
-   "snippet": "(Senior) Consultant SAP FI/CO (m/w/d) cbs Corporate Business Solutions Unternehmensberatung GmbH Wien Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scie",
-   "url": "https://www.stepstone.at/stellenangebote--Senior-Consultant-SAP-FI-CO-m-w-d-Wien-cbs-Corporate-Business-Solutions-Unternehmensberatung-GmbH--1014438-inline.html",
-   "source": "stepstone",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Lead Art Generalist",
-   "snippet": "Zynga Lead Art Generalist Bengaluru, KA, India · Game Development Full Time 5 hours ago",
-   "url": "https://hitmarker.net/jobs/zynga-lead-art-generalist-5779004",
-   "source": "hitmarker",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Principal Unity Developer",
-   "snippet": "Principal Unity Developer 7 Dec 2026, Friday Sundae Remote Programming | English | Unity Bookmark job",
-   "url": "https://jobs.gamesindustry.biz/job/principal-unity-developer-44464",
-   "source": "gamesindustry.biz",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Unity VFX Artist NEW Midow Studios CEST +- 3hrs Art and Animation Contract Mid-Level €20,000 – €30,000",
-   "snippet": "Unity VFX Artist NEW Midow Studios CEST +- 3hrs Art and Animation Contract Mid-Level €20,000 – €30,000",
-   "url": "https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0",
-   "source": "remotegamejobs",
+   "title": "TakaHouse is hiring a 3D Artist (Characters & Environments) to join their team in Riyadh or remote Learn More",
+   "snippet": "TakaHouse is hiring a 3D Artist (Characters & Environments) to join their team in Riyadh or remote Learn More",
+   "url": "https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments",
+   "source": "workwithindies",
    "keyword": "",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Content Creator & Backoffice-Assistenz (m/w/d) - Teilzeit, 100 % remote",
-   "company": "Healthucate GmbH",
-   "location": "Remote – Berlin",
-   "posted": "2026-12-07",
-   "url": "https://www.arbeitnow.com/jobs/companies/healthucate-gmbh/content-creator-backoffice-assistenz-teilzeit-100-remote-berlin-489920",
-   "source": "arbeitnow",
-   "snippet": "Stellenbeschreibung: healthucate ist eine Online-Plattform für Gesundheitsprogramme und Therapeutenausbildungen, gegründet von Iwonna Riesenfeld und Kira Bandmann. Wir bilden Therapeut:innen aus, begleiten Frauen im Mentoring und erreichen über Newsletter, Instagram und Podcast eine wachsende Commun",
-   "first_seen": "2026-12-07"
+   "title": "TakaHouse is hiring a Concept Artist to join their team in Riyadh or remote Learn More",
+   "snippet": "TakaHouse is hiring a Concept Artist to join their team in Riyadh or remote Learn More",
+   "url": "https://www.workwithindies.com/careers/takahouse-concept-artist",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Marula Games is hiring a Game Artist (UI, Assets & Backgrounds) to work from Anywhere Learn More",
+   "snippet": "Marula Games is hiring a Game Artist (UI, Assets & Backgrounds) to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Wien Neu (Junior) Lecturer/Researcher für Medical Engineering and Integrated Healthcare (m/w/d; befristet bis 31.01.2029) Fakultät Life Science Engineering",
+   "snippet": "Wien Neu (Junior) Lecturer/Researcher für Medical Engineering and Integrated Healthcare (m/w/d; befristet bis 31.01.2029) Fakultät Life Science Engineering",
+   "url": "https://technikum-wien.softgarden.io/job/68610058/-Junior-Lecturer-Researcher-f-r-Medical-Engineering-and-Integrated-Healthcare-m-w-d-befristet-bis-31-01-2029-?jobDbPVId=292815652",
+   "source": "technikum-wien",
+   "keyword": "",
+   "first_seen": "2026-12-08"
   }
  ]
 }

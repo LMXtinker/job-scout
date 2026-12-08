@@ -2,13 +2,11 @@
  "errors": [
   "3D Artist: HTTP Error 429: Too Many Requests",
   "3D Artist: HTTP Error 429: Too Many Requests",
+  "3D Artist: HTTP Error 429: Too Many Requests",
   "Environment Artist: HTTP Error 429: Too Many Requests",
   "Environment Artist: HTTP Error 429: Too Many Requests",
   "Environment Artist: HTTP Error 429: Too Many Requests",
   "Technical Artist: HTTP Error 429: Too Many Requests",
-  "Technical Artist: HTTP Error 429: Too Many Requests",
-  "Technical Artist: HTTP Error 429: Too Many Requests",
-  "Unreal Engine: HTTP Error 429: Too Many Requests",
   "Unreal Engine: HTTP Error 429: Too Many Requests",
   "Unreal Engine: HTTP Error 429: Too Many Requests",
   "Game Artist: HTTP Error 429: Too Many Requests",
@@ -37,6 +35,8 @@
   "Game Design: HTTP Error 429: Too Many Requests"
  ],
  "per_url": {
-  "3D Artist@10": 10
+  "Technical Artist@10": 10,
+  "Technical Artist@20": 10,
+  "Unreal Engine@20": 10
  }
 }
