@@ -1,67 +1,4 @@
 {
- "https://hitmarker.net/jobs/embark-studios-3d-artist-5163045": {
-  "date": "2026-10-09",
-  "title": "3D Artist",
-  "company": "Embark Studios",
-  "location": "Stockholm, Schweden",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Embark nutzt topaktuelle Realtime-Pipelines – ideal für 3D- & Tech-Art."
- },
- "https://hitmarker.net/jobs/paradox-interactive-3d-artist-5155304": {
-  "date": "2026-10-09",
-  "title": "3D Artist",
-  "company": "Paradox Interactive",
-  "location": "Tampere, Finnland",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Renommierte Game-3D-Rolle; deine Modelling- und Asset-Skills passen top."
- },
- "https://at.linkedin.com/jobs/view/grafiker-in-m-w-d-at-wineworlds-4477612381": {
-  "date": "2026-10-09",
-  "title": "Grafiker:in",
-  "company": "Wineworlds",
-  "location": "Eisenstadt-Umgebung, Burgenland, Österreich",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Kreative Grafik- und Gestaltungsrolle in Reichweite von Wien."
- },
- "https://www.karriere.at/jobs/7891690": {
-  "date": "2026-10-09",
-  "title": "Graphic Designer",
-  "company": "XAL",
-  "location": "Graz, Österreich",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Grafik- und Visuelle Gestaltung mit Homeoffice-Option in Österreich."
- },
- "https://hitmarker.net/jobs/studio-wildcard-jr-prop-artist-5160712": {
-  "date": "2026-10-09",
-  "title": "Jr Prop Artist",
-  "company": "Studio Wildcard",
-  "location": "Bellevue, USA",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Junior-Level für Prop- und Asset-Creation – ideal für Unreal-Engine-Art."
- },
- "https://www.karriere.at/jobs/10035225": {
-  "date": "2026-10-09",
-  "title": "Specialist Graphic Design & Artwork Management",
-  "company": "MAM Baby",
-  "location": "Wien, Österreich",
-  "region": "wien",
-  "fit": "mittel",
-  "reason": "Grafik- und Layout-Rolle in Wien; nutzt deine 2D- und Design-Kompetenzen."
- },
- "https://www.workwithindies.com/careers/torpor-games-ui-ux-designer-m-f-d": {
-  "date": "2026-10-09",
-  "title": "UI/UX Designer",
-  "company": "Torpor Games",
-  "location": "Berlin, Deutschland",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Spannendes Indie-Studio; verknüpft 2D-Design mit Game-Entwicklung."
- },
  "https://remotegamejobs.com/jobs/half-mermaid-productions-environment-artist-remote-job": {
   "date": "2026-10-10",
   "title": "Environment Artist",
@@ -3922,5 +3859,113 @@
   "region": "ausland",
   "fit": "mittel",
   "reason": "Perfekter Match für UE Environment Art; Standort Bremen (ggf. Remote klären)."
+ },
+ "https://gamejobsremote.com/jobs/half-mermaid-environment-artist-20261209": {
+  "date": "2026-12-09",
+  "title": "Environment Artist",
+  "company": "Half Mermaid",
+  "location": "Remote (CET)",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Zielrolle #1 in passender Zeitzone bei renommiertem Indie-Studio."
+ },
+ "https://fr.linkedin.com/jobs/view/generalist-environment-artist-at-jobgether-4496840365": {
+  "date": "2026-12-09",
+  "title": "Generalist Environment Artist",
+  "company": "Jobgether",
+  "location": "Remote (Frankreich)",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Top-Match für deine Kernkompetenzen in 3D- und Environment-Art."
+ },
+ "https://www.karriere.at/jobs/10041590": {
+  "date": "2026-12-09",
+  "title": "Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung",
+  "company": "HPS Play Company GmbH",
+  "location": "Laakirchen (Homeoffice)",
+  "region": "oesterreich",
+  "fit": "hoch",
+  "reason": "Konzeptzeichnung und Grafikdesign in Teilzeit mit Homeoffice in AT."
+ },
+ "https://at.linkedin.com/jobs/view/junior-digital-designer-m-w-d-at-petco-gmbh-dog-s-love-cat-s-love-wow-pure-nature-4497946622": {
+  "date": "2026-12-09",
+  "title": "Junior Digital Designer",
+  "company": "PetCo GmbH",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "hoch",
+  "reason": "Kreative Junior-Designstelle direkt vor Ort in Wien."
+ },
+ "https://se.linkedin.com/jobs/view/3d-animation-designer-creative-motion-ai-studio-marcom-lund-at-axis-communications-4500067388": {
+  "date": "2026-12-09",
+  "title": "3D & Animation Designer - Creative Motion Studio",
+  "company": "Axis Communications",
+  "location": "Lund (Remote)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "3D-Animation und Motion Design in einem kreativen Medienumfeld."
+ },
+ "https://de.linkedin.com/jobs/view/3d-artist-m-w-d-at-magnolia-home-gmbh-4496477899": {
+  "date": "2026-12-09",
+  "title": "3D Artist",
+  "company": "Magnolia Home GmbH",
+  "location": "Bremen (Remote)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Klassische 3D-Artist-Rolle mit Modellierungs- und Texturierungsfokus."
+ },
+ "https://mt.linkedin.com/jobs/view/3d-motion-graphic-artist-at-evolution-4497984018": {
+  "date": "2026-12-09",
+  "title": "3D Motion Graphic Artist",
+  "company": "Evolution",
+  "location": "San Giljan (Remote)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Motion Graphics mit 3D-Bezug; nutzt deine Animationserfahrung."
+ },
+ "https://it.linkedin.com/jobs/view/3d-visualization-artist-ai-at-poliedrostudio-4496477531": {
+  "date": "2026-12-09",
+  "title": "3D Visualization Artist & AI",
+  "company": "PoliedroStudio",
+  "location": "Telgate (Remote)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Spannende Kombination aus 3D-Visualisierung und Echtzeit-/KI-Workflows."
+ },
+ "https://de.linkedin.com/jobs/view/3d-artist-m-w-d-f%C3%BCr-produkt-und-interieur-visualisierungen-at-reuter-gruppe-4498517108": {
+  "date": "2026-12-09",
+  "title": "3D-Artist für Produkt- und Interieur-Visualisierungen",
+  "company": "REUTER Gruppe",
+  "location": "Mönchengladbach (Remote)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Fokus auf 3D-Visualisierung, gut passend zu deinen 3D-Generalist-Skills."
+ },
+ "https://at.linkedin.com/jobs/view/ai-native-game-dev-or-artist-at-jobgether-4499336606": {
+  "date": "2026-12-09",
+  "title": "AI-Native Game Dev or Artist",
+  "company": "Jobgether",
+  "location": "Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Schnittstelle Game Art und innovative Tools mit Bezug zu Österreich."
+ },
+ "https://at.linkedin.com/jobs/view/content-creator-video-visual-m-w-d-at-axess-4499342991": {
+  "date": "2026-12-09",
+  "title": "Content Creator Video & Visual",
+  "company": "Axess",
+  "location": "Anif, Salzburg",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Visuelle Content-Kreation in Österreich; nutzt deine Multimediaskills."
+ },
+ "https://gamejobsremote.com/jobs/hooked-pixel-artist-20261209": {
+  "date": "2026-12-09",
+  "title": "Pixel Artist",
+  "company": "Hooked",
+  "location": "Remote",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "2D-Art-Rolle für Games; spannend dank deines Indie-Game-Backgrounds."
  }
 }

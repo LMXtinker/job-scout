@@ -1,40 +1,62 @@
-<b>🎯 Job-Update · 08.12.</b>
-7 neue passende Stellen (3 × sehr passend 🟢)
-<i>aus 11 neuen Anzeigen</i>
+<b>🎯 Job-Update · 09.12.</b>
+12 neue passende Stellen (4 × sehr passend 🟢)
+<i>aus 24 neuen Anzeigen</i>
 
-💬 <i>Von Environment Art bis Concept Design sind heute starke Remote-Chancen am Start! Hebe in deinen Unterlagen deine Indie-Erfahrung und UE-Expertise hervor, um direkt zu überzeugen. 🚀</i>
+💬 <i>Halte für Studio-Bewerbungen kurze Video-Turnarounds deiner 3D-Assets parat – nichts überzeugt Art Leads schneller als sauber lesbare Topologie und Materialität. Viel Erfolg! ✨</i>
 
-<b>🌍 Remote</b>  ·  3
+<b>📍 Wien</b>  ·  1
 
-🟢 <b><a href="https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments">3D Artist (Characters &amp; Environments)</a></b>
-TakaHouse · Riad / Remote
-<i>Starke Kombination aus Environment &amp; Character Art; Remote-Option.</i>
+🟢 <b><a href="https://at.linkedin.com/jobs/view/junior-digital-designer-m-w-d-at-petco-gmbh-dog-s-love-cat-s-love-wow-pure-nature-4497946622">Junior Digital Designer</a></b>
+PetCo GmbH · Wien
+<i>Kreative Junior-Designstelle direkt vor Ort in Wien.</i>
 
-🟢 <b><a href="https://www.workwithindies.com/careers/takahouse-concept-artist">Concept Artist</a></b>
-TakaHouse · Riad / Remote
-<i>Passt sehr gut zu deinen Skills in Concept Art &amp; 2D-Design; Remote-Option.</i>
+<b>🇦🇹 Österreich</b>  ·  3
 
-🟢 <b><a href="https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds">Game Artist (UI, Assets &amp; Backgrounds)</a></b>
-Marula Games · Remote
-<i>Exzellenter Fit für deine Bandbreite an 2D/3D-Assets &amp; Environments; Remote.</i>
+🟢 <b><a href="https://www.karriere.at/jobs/10041590">Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung</a></b>
+HPS Play Company GmbH · Laakirchen (Homeoffice)
+<i>Konzeptzeichnung und Grafikdesign in Teilzeit mit Homeoffice in AT.</i>
 
-<b>✈️ Ausland</b>  ·  4
+🟡 <b><a href="https://at.linkedin.com/jobs/view/ai-native-game-dev-or-artist-at-jobgether-4499336606">AI-Native Game Dev or Artist</a></b>
+Jobgether · Österreich
+<i>Schnittstelle Game Art und innovative Tools mit Bezug zu Österreich.</i>
 
-🟡 <b><a href="https://fr.linkedin.com/jobs/view/artiste-fx-f-h-at-ankama-4499488732">Artiste FX</a></b>
-Ankama · Roubaix, Frankreich
-<i>Passt zu deinem Realtime- &amp; VFX-Masterabschluss; Standort Frankreich.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/content-creator-video-visual-m-w-d-at-axess-4499342991">Content Creator Video &amp; Visual</a></b>
+Axess · Anif, Salzburg
+<i>Visuelle Content-Kreation in Österreich; nutzt deine Multimediaskills.</i>
 
-🟡 <b><a href="https://fi.linkedin.com/jobs/view/camera-artist-at-remedy-entertainment-plc-4488234948">Camera Artist</a></b>
-Remedy Entertainment Plc · Helsinki, Finnland
-<i>Spannende Realtime-/Cinematics-Rolle im Games-Bereich; Standort Finnland.</i>
+<b>🌍 Remote</b>  ·  8
 
-🟡 <b><a href="https://de.linkedin.com/jobs/view/creative-technologist-m-w-d-at-wiethe-content-gmbh-4498874338">Creative Technologist</a></b>
-Wiethe Content GmbH · Bremen, Deutschland
-<i>Schnittstellenrolle zwischen Art und Technik; Standort Bremen.</i>
+🟢 <b><a href="https://gamejobsremote.com/jobs/half-mermaid-environment-artist-20261209">Environment Artist</a></b>
+Half Mermaid · Remote (CET)
+<i>Zielrolle #1 in passender Zeitzone bei renommiertem Indie-Studio.</i>
 
-🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-engine-environment-artist-m-w-d-at-rheinmetall-4495445212">Unreal Engine - Environment Artist</a></b>
-Rheinmetall · Bremen, Deutschland
-<i>Perfekter Match für UE Environment Art; Standort Bremen (ggf. Remote klären).</i>
+🟢 <b><a href="https://fr.linkedin.com/jobs/view/generalist-environment-artist-at-jobgether-4496840365">Generalist Environment Artist</a></b>
+Jobgether · Remote (Frankreich)
+<i>Top-Match für deine Kernkompetenzen in 3D- und Environment-Art.</i>
+
+🟡 <b><a href="https://se.linkedin.com/jobs/view/3d-animation-designer-creative-motion-ai-studio-marcom-lund-at-axis-communications-4500067388">3D &amp; Animation Designer - Creative Motion Studio</a></b>
+Axis Communications · Lund (Remote)
+<i>3D-Animation und Motion Design in einem kreativen Medienumfeld.</i>
+
+🟡 <b><a href="https://de.linkedin.com/jobs/view/3d-artist-m-w-d-at-magnolia-home-gmbh-4496477899">3D Artist</a></b>
+Magnolia Home GmbH · Bremen (Remote)
+<i>Klassische 3D-Artist-Rolle mit Modellierungs- und Texturierungsfokus.</i>
+
+🟡 <b><a href="https://mt.linkedin.com/jobs/view/3d-motion-graphic-artist-at-evolution-4497984018">3D Motion Graphic Artist</a></b>
+Evolution · San Giljan (Remote)
+<i>Motion Graphics mit 3D-Bezug; nutzt deine Animationserfahrung.</i>
+
+🟡 <b><a href="https://it.linkedin.com/jobs/view/3d-visualization-artist-ai-at-poliedrostudio-4496477531">3D Visualization Artist &amp; AI</a></b>
+PoliedroStudio · Telgate (Remote)
+<i>Spannende Kombination aus 3D-Visualisierung und Echtzeit-/KI-Workflows.</i>
+
+🟡 <b><a href="https://de.linkedin.com/jobs/view/3d-artist-m-w-d-f%C3%BCr-produkt-und-interieur-visualisierungen-at-reuter-gruppe-4498517108">3D-Artist für Produkt- und Interieur-Visualisierungen</a></b>
+REUTER Gruppe · Mönchengladbach (Remote)
+<i>Fokus auf 3D-Visualisierung, gut passend zu deinen 3D-Generalist-Skills.</i>
+
+🟡 <b><a href="https://gamejobsremote.com/jobs/hooked-pixel-artist-20261209">Pixel Artist</a></b>
+Hooked · Remote
+<i>2D-Art-Rolle für Games; spannend dank deines Indie-Game-Backgrounds.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
