@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-09T15:01:55+00:00",
- "jobs": 364,
- "new": 35,
- "recent": 326,
+ "generated": "2026-12-10T16:57:19+00:00",
+ "jobs": 632,
+ "new": 108,
+ "recent": 357,
  "sources": {
   "linkedin-at": {
-   "jobs": 53,
-   "errors": 25
+   "jobs": 68,
+   "errors": 21
   },
   "linkedin-remote-eu": {
-   "jobs": 42,
-   "errors": 31
+   "jobs": 145,
+   "errors": 19
   },
   "karriere.at": {
-   "jobs": 50,
+   "jobs": 51,
    "errors": 0
   },
   "ams-allejobs": {
-   "jobs": 28,
+   "jobs": 29,
    "errors": 0
   },
   "stepstone": {
-   "jobs": 70,
+   "jobs": 217,
    "errors": 0
   },
   "hitmarker": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 2,
+   "jobs": 3,
    "errors": 0
   },
   "moon-studios": {
