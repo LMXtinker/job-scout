@@ -64,9 +64,9 @@
     "https://www.karriere.at/c/a/fenstertage",
     "https://www.karriere.at/blog/",
     "https://www.karriere.at/",
-    "https://www.karriere.at/jobs/lagermitarbeiter/m%C3%B6dling-bezirk",
-    "https://www.karriere.at/jobs/hewlett-packard-enterprise",
-    "https://www.karriere.at/jobs/data-analyst/seekirchen-am-wallersee"
+    "https://www.karriere.at/jobs/controlling/seekirchen-am-wallersee",
+    "https://www.karriere.at/jobs/biologie/liezen-bezirk",
+    "https://www.karriere.at/jobs/lidl/ober%C3%B6sterreich-zentralraum"
    ]
   },
   "https://www.karriere.at/jobs?keywords=Environment+Artist": {
@@ -129,11 +129,11 @@
     "https://www.karriere.at/c/a/fenstertage",
     "https://www.karriere.at/blog/",
     "https://www.karriere.at/",
-    "https://www.karriere.at/jobs/ferial/grieskirchen",
-    "https://www.karriere.at/jobs/sicherheitsfachkraft/linz",
-    "https://www.karriere.at/jobs/psychologie/amstetten",
-    "https://www.karriere.at/jobs/projektleiter-gew%C3%A4hrleistung/wien",
-    "https://www.karriere.at/jobs/qualit%C3%A4tsmanagement/eisenstadt",
+    "https://www.karriere.at/jobs/konstruktion/graz",
+    "https://www.karriere.at/jobs/trainer/neunkirchen-bezirk",
+    "https://www.karriere.at/jobs/kundendienst-techniker",
+    "https://www.karriere.at/jobs/head-logistik",
+    "https://www.karriere.at/jobs/cisco",
     "https://www.karriere.at/lp/faqs"
    ]
   },
@@ -256,11 +256,11 @@
     "https://www.karriere.at/c/a/fenstertage",
     "https://www.karriere.at/blog/",
     "https://www.karriere.at/",
-    "https://www.karriere.at/jobs/schachinger",
-    "https://www.karriere.at/jobs/liegenschaftsbewertung",
-    "https://www.karriere.at/jobs/llm/wien",
-    "https://www.karriere.at/jobs/personalentwicklung/bad-ischl",
-    "https://www.karriere.at/jobs/immobilienrecht/wien",
+    "https://www.karriere.at/jobs/arzthelferin/ober%C3%B6sterreich",
+    "https://www.karriere.at/jobs/marketing/waidhofen-an-der-ybbs",
+    "https://www.karriere.at/jobs/automobilzulieferer/burgenland",
+    "https://www.karriere.at/jobs/verkauf-innendienst/nieder%C3%B6sterreich",
+    "https://www.karriere.at/jobs/verkaufsleiter/nieder%C3%B6sterreich",
     "https://www.karriere.at/lp/faqs",
     "https://www.karriere.at/impressum"
    ]
@@ -331,11 +331,11 @@
     "https://www.karriere.at/c/a/fenstertage",
     "https://www.karriere.at/blog/",
     "https://www.karriere.at/",
-    "https://www.karriere.at/jobs/mikrobiologie/ober%C3%B6sterreich",
-    "https://www.karriere.at/jobs/consulter",
-    "https://www.karriere.at/jobs/vertrieb-aussendienst",
-    "https://www.karriere.at/jobs/shop-manager/linz-land-bezirk",
-    "https://www.karriere.at/jobs/schichtarbeit/gro%C3%9Fraum-innsbruck",
+    "https://www.karriere.at/jobs/leiter-supply-chain-management/wien",
+    "https://www.karriere.at/jobs/nachhaltigkeit/wolkersdorf-im-weinviertel",
+    "https://www.karriere.at/jobs/biologie/burgenland",
+    "https://www.karriere.at/jobs/sommerpraktikum/tirol",
+    "https://www.karriere.at/jobs/werkstudent/bruck-an-der-leitha",
     "https://www.karriere.at/lp/faqs"
    ]
   },
@@ -410,8 +410,8 @@
    "title": "Virtual Production Jobs | aktuell 4 offen | karriere.at"
   },
   "https://www.karriere.at/jobs?keywords=3D+Designer": {
-   "links": 16,
-   "jobs": 16,
+   "links": 15,
+   "jobs": 15,
    "final_url": "https://www.karriere.at/jobs?keywords=3D+Designer",
    "title": "3D Designer Jobs | aktuell 20+ offen | karriere.at"
   },
