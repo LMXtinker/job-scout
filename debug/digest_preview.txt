@@ -1,36 +1,14 @@
-<b>🎯 Job-Update · 10.12.</b>
-6 neue passende Stellen (1 × sehr passend 🟢)
-<i>aus 66 neuen Anzeigen</i>
+<b>🎯 Job-Update · 11.12.</b>
+1 neue passende Stelle (0 × sehr passend 🟢)
+<i>aus 12 neuen Anzeigen</i>
 
-💬 <i>Der Mix aus UE5-Expertise, 3D-Art und pädagogischem Hintergrund öffnet dir in Wien und Umgebung fantastische Türen. Bleib am Ball und zeige dein Können! 🎨</i>
+💬 <i>Indie-Studios schätzen Artists, die Formgefühl und Storytelling verbinden. Zeige bei Charakter- und Asset-Bewerbungen gerne deinen Entwicklungsprozess von der Skizze zum Modell! 💡</i>
 
-<b>📍 Wien</b>  ·  2
+<b>🌍 Remote</b>  ·  1
 
-🟢 <b><a href="https://jobs.ams.at/public/emps/jobs/29186514-8e2b-332c-bcff-ac95f7cecb11">3D Game Artist</a></b>
-Stranded Beast FlexCo · Wien, Österreich
-<i>Perfekter Match für Charakter- und Environment-Art in Wien.</i>
-
-🟡 <b><a href="https://at.linkedin.com/jobs/view/werkstudent-in-customer-experience-%E2%80%93-mit-schwerpunkt-onboard-services-und-train-interior-design-at-%C3%B6bb-4495990308">Werkstudent:in Customer Experience &amp; Train Interior Design</a></b>
-ÖBB · Wien, Österreich
-<i>Kreativer 3D-/Design-Bezog in Wien, passend zu Visualisierung.</i>
-
-<b>🌍 Remote</b>  ·  4
-
-🟡 <b><a href="https://de.linkedin.com/jobs/view/intern-artist-3d-environment-art-m-f-d-at-envision-entertainment-gmbh-4499845746">Intern Artist 3D Environment Art</a></b>
-Envision Entertainment GmbH · Ingelheim am Rhein, Deutschland
-<i>Spannende Environment-Art-Rolle, ideal zum Einstieg.</i>
-
-🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-engine-%E2%80%93-environment-artist-m-w-d-at-rheinmetall-4498741408">Unreal Engine – Environment Artist</a></b>
-Rheinmetall · Bremen, Deutschland
-<i>Starke UE-Environment-Rolle, allerdings in Deutschland.</i>
-
-🟡 <b><a href="https://de.linkedin.com/jobs/view/unreal-expert-m-w-d-x-at-tempsearch-gmbh-4497148340">Unreal Expert</a></b>
-TempSearch GmbH · Stuttgart, Deutschland
-<i>Passt zu deinen Unreal Engine Schwerpunkten (Remote/DACH).</i>
-
-🟡 <b><a href="https://de.linkedin.com/jobs/view/visualisation-unreal-vred-expert-at-technicon-design-4497033587">Visualisation UNREAL/VRED expert</a></b>
-Technicon Design · Frankfurt, Deutschland
-<i>Unreal-Visualisierung deckt sich mit deinen Realtime-Skills.</i>
+🟡 <b><a href="https://www.workwithindies.com/careers/blank-house-character-artist">Character Artist</a></b>
+(BLANK) HOUSE · Remote
+<i>Spannende Indie-Rolle; passt zu deiner Charakterdesign- und Game-Art-Erfahrung.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
