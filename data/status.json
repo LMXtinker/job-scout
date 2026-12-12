@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-11T00:25:05+00:00",
- "jobs": 362,
- "new": 17,
- "recent": 374,
+ "generated": "2026-12-12T00:39:33+00:00",
+ "jobs": 524,
+ "new": 41,
+ "recent": 361,
  "sources": {
   "linkedin-at": {
-   "jobs": 68,
-   "errors": 22
+   "jobs": 92,
+   "errors": 21
   },
   "linkedin-remote-eu": {
-   "jobs": 20,
-   "errors": 34
+   "jobs": 10,
+   "errors": 35
   },
   "karriere.at": {
-   "jobs": 50,
+   "jobs": 48,
    "errors": 0
   },
   "ams-allejobs": {
-   "jobs": 29,
+   "jobs": 30,
    "errors": 0
   },
   "stepstone": {
-   "jobs": 70,
+   "jobs": 216,
    "errors": 0
   },
   "hitmarker": {
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 68,
+   "jobs": 70,
    "errors": 0
   },
   "remotegamejobs": {
@@ -41,7 +41,7 @@
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 3,
+   "jobs": 2,
    "errors": 0
   },
   "remotive": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 4,
+   "jobs": 6,
    "errors": 0
   },
   "moon-studios": {
@@ -69,7 +69,7 @@
    "errors": 0
   },
   "rabcat": {
-   "jobs": 1,
+   "jobs": 0,
    "errors": 0
   },
   "bongfish": {
