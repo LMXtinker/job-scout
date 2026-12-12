@@ -1,22 +1,4 @@
 {
- "https://hitmarker.net/jobs/lakshya-digital-3d-generalist-5185764": {
-  "date": "2026-10-12",
-  "title": "3D Generalist",
-  "company": "Lakshya Digital",
-  "location": "Gurugram",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Passende 3D-Generalist-Rolle im Game-Art-Bereich; Standort Indien beachten."
- },
- "https://www.stepstone.at/stellenangebote--Marketing-Graphic-Design-Allrounder-m-w-d-Gumpoldskirchen-job-point--1007171-inline.html": {
-  "date": "2026-10-12",
-  "title": "Marketing & Graphic Design Allrounder",
-  "company": "job-point",
-  "location": "Gumpoldskirchen",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Grafik-Allrounder nahe Wien; deine 3D-Skills können dich hier abheben."
- },
  "https://www.stepstone.at/stellenangebote--AR-Specialist-w-m-d-Oberoesterreich-greatgate-gmbh--1008039-inline.html": {
   "date": "2026-10-13",
   "title": "AR-Specialist",
@@ -3895,5 +3877,41 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "Spannende Indie-Rolle; passt zu deiner Charakterdesign- und Game-Art-Erfahrung."
+ },
+ "https://www.workwithindies.com/careers/games-with-dna-2d-character-cutscene-artist": {
+  "date": "2026-12-12",
+  "title": "2D Character & Cutscene Artist",
+  "company": "Games with DNA",
+  "location": "United Kingdom",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Passt perfekt zu deiner Erfahrung in Charakterdesign und Indie-Game-Art."
+ },
+ "https://de.linkedin.com/jobs/view/3d-artist-m-w-d-f%C3%BCr-produkt-und-interieur-visualisierungen-at-reuter-gruppe-4501329450": {
+  "date": "2026-12-12",
+  "title": "3D-Artist für Produkt- und Interieur-Visualisierungen",
+  "company": "REUTER Gruppe",
+  "location": "Mönchengladbach",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Guter Match für deine 3D-Modellierungs- und Visualisierungs-Expertise."
+ },
+ "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/grafikdesigner-in-remote-frankfurt-am-main-12198": {
+  "date": "2026-12-12",
+  "title": "Grafikdesigner – Remote",
+  "company": "Roman Mayer GmbH Frankfurt",
+  "location": "Remote",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Kreative Remote-Rolle für Mediengestaltung und visuelle Kommunikation."
+ },
+ "https://at.linkedin.com/jobs/view/junior-designer-m-f-d-at-brp-rotax-4499100940": {
+  "date": "2026-12-12",
+  "title": "Junior Designer",
+  "company": "BRP-Rotax",
+  "location": "Gunskirchen, Oberösterreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Kreative Junior-Designstelle in OÖ; genaue Design-Ausrichtung im Detail prüfen."
  }
 }
