@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-12T00:39:33+00:00",
+ "generated": "2026-12-12T23:14:19+00:00",
  "days": 8,
- "count": 361,
+ "count": 364,
  "jobs": [
   {
    "title": "Software Engineer",
@@ -70,7 +70,7 @@
    "posted": "2026-12-11",
    "url": "https://at.linkedin.com/jobs/view/art-director-product-and-performance-m-f-d-at-amer-sports-4501337920",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "Technical Artist",
    "first_seen": "2026-12-12"
   },
   {
@@ -80,7 +80,7 @@
    "posted": "2026-12-11",
    "url": "https://at.linkedin.com/jobs/view/industrial-design-intern-at-do-co-ag-4501318774",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-12"
   },
   {
@@ -160,7 +160,7 @@
    "posted": "2026-12-11",
    "url": "https://at.linkedin.com/jobs/view/konstrukteur-in-m-w-d-at-ivm-technical-consultants-4499150426",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-12"
   },
   {
@@ -190,7 +190,7 @@
    "posted": "2026-12-11",
    "url": "https://at.linkedin.com/jobs/view/senior-cad-konstrukteur-m-w-d-at-hirelight-eb-consulting-4499146259",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-12"
   },
   {
@@ -221,7 +221,7 @@
   },
   {
    "title": "Mechanischer Konstrukteur (m/w/d)",
-   "snippet": "Mechanischer Konstrukteur (m/w/d) WITTMANN Technology GmbH Vienna Teilweise Home-Office Selbstständige Entwicklung und Konstruktion mechanischer Komponenten und Baugruppen Erstellung und Pflege von 3D-CAD-Modellen, Zeichnungen und technischen Spezifikationen Definition und Pflege von Stücklisten (BOMs) Betreuung von Prototypenaufbauten sowie Unterstützung des Serienanlaufs Zusammen mehr vor 17 Stu",
+   "snippet": "Mechanischer Konstrukteur (m/w/d) WITTMANN Technology GmbH Vienna Teilweise Home-Office Selbstständige Entwicklung und Konstruktion mechanischer Komponenten und Baugruppen Erstellung und Pflege von 3D-CAD-Modellen, Zeichnungen und technischen Spezifikationen Definition und Pflege von Stücklisten (BOMs) Betreuung von Prototypenaufbauten sowie Unterstützung des Serienanlaufs Zusammen mehr vor 1 Tag",
    "url": "https://www.stepstone.at/stellenangebote--Mechanischer-Konstrukteur-m-w-d-Vienna-WITTMANN-Technology-GmbH--1020214-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -229,7 +229,7 @@
   },
   {
    "title": "Konstrukteur*in (m/w/d)",
-   "snippet": "Konstrukteur*in (m/w/d) IVM Technical Consultants Oststeiermark IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 16 Stunden NEU",
+   "snippet": "Konstrukteur*in (m/w/d) IVM Technical Consultants Oststeiermark IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 1 Tag",
    "url": "https://www.stepstone.at/stellenangebote--Konstrukteurin-m-w-d-Oststeiermark-IVM-Technical-Consultants--1020241-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -380,6 +380,34 @@
    "first_seen": "2026-12-12"
   },
   {
+   "title": "Innenarchitekt",
+   "company": "co.werkstatt",
+   "location": "Bad Schallerbach, Oberösterreich, Österreich",
+   "posted": "2026-12-11",
+   "url": "https://at.linkedin.com/jobs/view/innenarchitekt-at-co-werkstatt-4499115669",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "University Assistant Postdoctoral in the Research Area of Sanskrit Philosophy",
+   "company": "Universität Wien",
+   "location": "Innere Stadt, Wien, Österreich",
+   "posted": "2026-12-12",
+   "url": "https://at.linkedin.com/jobs/view/university-assistant-postdoctoral-in-the-research-area-of-sanskrit-philosophy-at-university-of-vienna-4501563874",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "UI Artist for Games",
+   "snippet": "PL Playson EUROPE UI Artist for Games Remote — European Union Full-time Any level 3 days ago Art & Animation Salary not disclosed",
+   "url": "https://gamejobsremote.com/jobs/playson-ui-artist-for-games-e4788c01",
+   "source": "gamejobsremote",
+   "keyword": "",
+   "first_seen": "2026-12-12"
+  },
+  {
    "title": "Praktikum im Bereich Landschaftsarchitektur",
    "company": "AmbientConsult",
    "location": "Aschbach-Markt, Niederösterreich, Österreich",
@@ -486,7 +514,7 @@
    "posted": "2026-12-07",
    "url": "https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-post-doc-at-research-unit-water-quality-management-4498361677",
    "source": "linkedin-at",
-   "keyword": "Realtime Artist",
+   "keyword": "Unreal Engine",
    "first_seen": "2026-12-11"
   },
   {
@@ -572,7 +600,7 @@
    "posted": "2026-12-09",
    "url": "https://at.linkedin.com/jobs/view/unreal-engine-developer-%40-simuverse-gmbh-at-devjobs-4499363707",
    "source": "linkedin-at",
-   "keyword": "Unreal Engine",
+   "keyword": "Game Artist",
    "first_seen": "2026-12-10"
   },
   {
@@ -1431,7 +1459,7 @@
   },
   {
    "title": "Divisional Expert Strategy (all genders)",
-   "snippet": "Divisional Expert Strategy (all genders) Greiner AG Sattledt Schnelle Bewerbung As a leading manufacturer of plastic packaging, we are always looking for employees who will shape the future of the plastics industry with us and courageously promote sustainable solutions. We value a communication at eye level and long-term employment relationships. We are currently looking for a mehr vor 1 Tag",
+   "snippet": "Divisional Expert Strategy (all genders) Greiner AG Sattledt Schnelle Bewerbung As a leading manufacturer of plastic packaging, we are always looking for employees who will shape the future of the plastics industry with us and courageously promote sustainable solutions. We value a communication at eye level and long-term employment relationships. We are currently looking for a mehr vor 2 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Divisional-Expert-Strategy-all-genders-Sattledt-Greiner-AG--1020100-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
@@ -1439,7 +1467,7 @@
   },
   {
    "title": "Specialist Internal Control & Insurance",
-   "snippet": "Specialist Internal Control & Insurance AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 1 Tag",
+   "snippet": "Specialist Internal Control & Insurance AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 2 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Specialist-Internal-Control-Insurance-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1020046-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
@@ -1543,7 +1571,7 @@
   },
   {
    "title": "Senior Product Designer / Manager - 1099 Contract",
-   "snippet": "RO Rocket Science Group REMOTE Senior Product Designer / Manager - 1099 Contract Remote — Schenectady, NY Contract Senior 2 days ago Game Design Salary not disclosed",
+   "snippet": "RO Rocket Science Group REMOTE Senior Product Designer / Manager - 1099 Contract Remote — Schenectady, NY Contract Senior 3 days ago Game Design Salary not disclosed",
    "url": "https://gamejobsremote.com/jobs/rocketsciencegg-senior-product-designer-manager-1099-contract-c64ba79d",
    "source": "gamejobsremote",
    "keyword": "",
@@ -1827,7 +1855,7 @@
   },
   {
    "title": "Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung (Teilzeit, 20 h)",
-   "snippet": "Einblicke Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung (Teilzeit, 20 h) HPS Play Company GmbH vor 2 Tagen veröffentlicht Laakirchen Teilzeit Homeoffice ab 1.227 € monatlich Erstellung von Skizzen und Konzeptzeichnungen für Spielplätze. Gestaltung von Produktkatalogen und Werbeanzeigen. Grafische Unterstützung des Projektteams. Fundierte Kenntnisse in Adobe InDesign, Illustrator und Photoshop",
+   "snippet": "Einblicke Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung (Teilzeit, 20 h) HPS Play Company GmbH vor 3 Tagen veröffentlicht Laakirchen Teilzeit Homeoffice ab 1.227 € monatlich Erstellung von Skizzen und Konzeptzeichnungen für Spielplätze. Gestaltung von Produktkatalogen und Werbeanzeigen. Grafische Unterstützung des Projektteams. Fundierte Kenntnisse in Adobe InDesign, Illustrator und Photoshop",
    "url": "https://www.karriere.at/jobs/10041590",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1835,7 +1863,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 2 Tagen veröffentlicht Zams Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software und Kundenberatung. Erwerb von Fachkenntnissen über Möbel, Materialien, Farben und Trends. Bietet spannende Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 3 Tagen veröffentlicht Zams Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software und Kundenberatung. Erwerb von Fachkenntnissen über Möbel, Materialien, Farben und Trends. Bietet spannende Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7922354",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1922,7 +1950,7 @@
    "posted": "2026-12-07",
    "url": "https://at.linkedin.com/jobs/view/juniorarchitekt-in-f%C3%BCr-die-kreative-ausarbeitung-von-studien-und-wettbewerben-at-architektur-aktuell-4499263485",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-08"
   },
   {
@@ -2107,7 +2135,7 @@
   },
   {
    "title": "Kinder- & Jugendanimateur (m/w/d)",
-   "snippet": "Kinder- & Jugendanimateur (m/w/d) Hotel Gartnerkofel Hermagor Start: 01.12.2026 Du liebst die Berge, bist gerne draußen unterwegs und kannst andere dafür begeistern? Dann bist du bei uns genau richtig. Anstellungsart: Vollzeit mehr vor 4 Tagen",
+   "snippet": "Kinder- & Jugendanimateur (m/w/d) Hotel Gartnerkofel Hermagor Start: 01.12.2026 Du liebst die Berge, bist gerne draußen unterwegs und kannst andere dafür begeistern? Dann bist du bei uns genau richtig. Anstellungsart: Vollzeit mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Kinder-Jugendanimateur-m-w-d-Hermagor-Hotel-Gartnerkofel--1019723-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
@@ -2247,7 +2275,7 @@
   },
   {
    "title": "Video & Motion Designer - mit KI Kompetenz (m/w/d)",
-   "snippet": "Einblicke Video & Motion Designer - mit KI Kompetenz (m/w/d) AD Consult GmbH vor 4 Tagen veröffentlicht Wien 1. Bezirk (Innere Stadt) Vollzeit ab 55.000 € jährlich Erstellung von Videos für verschiedene Kanäle, inklusive KI-Tools. Mindestens 3 Jahre Erfahrung in Videoproduktion und sicherer Umgang mit Adobe Premiere Pro und After Effects sind erforderlich. Eigenverantwortliche Position mit kreativ",
+   "snippet": "Einblicke Video & Motion Designer - mit KI Kompetenz (m/w/d) AD Consult GmbH vor 5 Tagen veröffentlicht Wien 1. Bezirk (Innere Stadt) Vollzeit ab 55.000 € jährlich Erstellung von Videos für verschiedene Kanäle, inklusive KI-Tools. Mindestens 3 Jahre Erfahrung in Videoproduktion und sicherer Umgang mit Adobe Premiere Pro und After Effects sind erforderlich. Eigenverantwortliche Position mit kreativ",
    "url": "https://www.karriere.at/jobs/10041363",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -2255,7 +2283,7 @@
   },
   {
    "title": "BSP Engineer",
-   "snippet": "BSP Engineer StreamUnlimited Engineering GmbH Vienna You probably have never heard of us – but we’re sure you’ve listened through us. StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For over mehr vor 6 Tagen",
+   "snippet": "BSP Engineer StreamUnlimited Engineering GmbH Vienna You probably have never heard of us – but we’re sure you’ve listened through us. StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For over mehr vor 1 Woche",
    "url": "https://www.stepstone.at/stellenangebote--BSP-Engineer-Vienna-StreamUnlimited-Engineering-GmbH--1019545-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
@@ -2486,8 +2514,8 @@
    "first_seen": "2026-12-06"
   },
   {
-   "title": "Wien Neu Junior Lecturer/Researcher im Bereich Elektrotechnik/Elektronik und AIoT (m/w/d) Fakultät Electronic Engineering & Entrepreneurship",
-   "snippet": "Wien Neu Junior Lecturer/Researcher im Bereich Elektrotechnik/Elektronik und AIoT (m/w/d) Fakultät Electronic Engineering & Entrepreneurship",
+   "title": "Wien Junior Lecturer/Researcher im Bereich Elektrotechnik/Elektronik und AIoT (m/w/d) Fakultät Electronic Engineering & Entrepreneurship",
+   "snippet": "Wien Junior Lecturer/Researcher im Bereich Elektrotechnik/Elektronik und AIoT (m/w/d) Fakultät Electronic Engineering & Entrepreneurship",
    "url": "https://technikum-wien.softgarden.io/job/68573762/Junior-Lecturer-Researcher-im-Bereich-Elektrotechnik-Elektronik-und-AIoT-m-w-d-?jobDbPVId=292698402",
    "source": "technikum-wien",
    "keyword": "",
@@ -2500,7 +2528,7 @@
    "posted": "2026-12-04",
    "url": "https://at.linkedin.com/jobs/view/digital-content-creator-m-w-d-%E2%80%93-trainings-e-learnings-im-plm-umfeld-at-fronius-%C3%B6sterreich-4497543551",
    "source": "linkedin-at",
-   "keyword": "Illustrator",
+   "keyword": "Technical Artist",
    "first_seen": "2026-12-05"
   },
   {
@@ -2550,7 +2578,7 @@
    "posted": "2026-12-04",
    "url": "https://at.linkedin.com/jobs/view/campaign-manager-m-f-x-at-interactive-paper-4495785325",
    "source": "linkedin-at",
-   "keyword": "Illustrator",
+   "keyword": "Concept Artist",
    "first_seen": "2026-12-05"
   },
   {
@@ -3193,7 +3221,7 @@
   },
   {
    "title": "Lehre - Maschinenbautechnik (m/w/d)",
-   "snippet": "Lehre - Maschinenbautechnik (m/w/d) Andritz AG Linz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 1 Tag",
+   "snippet": "Lehre - Maschinenbautechnik (m/w/d) Andritz AG Linz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 2 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Lehre-Maschinenbautechnik-m-w-d-Linz-Andritz-AG--1017903-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -3217,7 +3245,7 @@
   },
   {
    "title": "Grafiker*in - Teilzeit oder Vollzeit",
-   "snippet": "Grafiker*in - Teilzeit oder Vollzeit Schnelle Bewerbung Für unsere Firmenzentrale in Wiener Neudorf suchen wir eine engagierte Persönlichkeit im Bereich Grafik zur Verstärkung unseres Teams. GRAFIKER*IN TEILZEIT ODER VOLLZEIT mehr vor 1 Tag",
+   "snippet": "Grafiker*in - Teilzeit oder Vollzeit Schnelle Bewerbung Für unsere Firmenzentrale in Wiener Neudorf suchen wir eine engagierte Persönlichkeit im Bereich Grafik zur Verstärkung unseres Teams. GRAFIKER*IN TEILZEIT ODER VOLLZEIT mehr vor 2 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Grafikerin-Teilzeit-oder-Vollzeit-Firma-nicht-bekannt-gegeben--1019208-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
