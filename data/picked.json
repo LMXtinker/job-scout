@@ -1,31 +1,4 @@
 {
- "https://www.stepstone.at/stellenangebote--AR-Specialist-w-m-d-Oberoesterreich-greatgate-gmbh--1008039-inline.html": {
-  "date": "2026-10-13",
-  "title": "AR-Specialist",
-  "company": "greatgate gmbh",
-  "location": "Oberösterreich",
-  "region": "oesterreich",
-  "fit": "hoch",
-  "reason": "Spannende AR-Rolle in OÖ; knüpft ideal an deine XR- und Realtime-Erfahrung an."
- },
- "https://www.workwithindies.com/careers/fallen-tree-games-mid-level-3d-artist-environment-generalist": {
-  "date": "2026-10-13",
-  "title": "Mid-Level 3D Artist (Environment Generalist)",
-  "company": "Fallen Tree Games",
-  "location": "United Kingdom",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Perfekter Match für Environment-Art im Indie-Bereich; UK-Standort beachten."
- },
- "https://at.linkedin.com/jobs/view/multimedia-designer-%E2%80%93-e-commerce-at-jobgether-4477976292": {
-  "date": "2026-10-13",
-  "title": "Multimedia Designer – E-commerce",
-  "company": "Jobgether",
-  "location": "Österreich",
-  "region": "oesterreich",
-  "fit": "mittel",
-  "reason": "Teilweise passend; prüfe den konkreten 3D- und Motion-Design-Anteil im Profil."
- },
  "https://de.linkedin.com/jobs/view/environment-artist-at-techtive-games-4476023670": {
   "date": "2026-10-14",
   "title": "Environment Artist",
@@ -3913,5 +3886,14 @@
   "region": "oesterreich",
   "fit": "mittel",
   "reason": "Kreative Junior-Designstelle in OÖ; genaue Design-Ausrichtung im Detail prüfen."
+ },
+ "https://gamejobsremote.com/jobs/playson-ui-artist-for-games-e4788c01": {
+  "date": "2026-12-13",
+  "title": "UI Artist for Games",
+  "company": "Playson",
+  "location": "Remote (EU)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Remote UI-Art im Games-Bereich passt gut zu deinen 2D- und Grafikdesign-Skills."
  }
 }
