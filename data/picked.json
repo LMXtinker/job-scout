@@ -1,76 +1,4 @@
 {
- "https://de.linkedin.com/jobs/view/environment-artist-at-techtive-games-4476023670": {
-  "date": "2026-10-14",
-  "title": "Environment Artist",
-  "company": "Techtive Games",
-  "location": "Deutschland",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Perfekter Match für dein UE- und Environment-Profil im Games-Bereich."
- },
- "https://hitmarker.net/jobs/keywords-studios-mid-level-game-capture-artist-unity-unreal-5212814": {
-  "date": "2026-10-14",
-  "title": "Mid-Level Game Capture Artist (Unity / Unreal)",
-  "company": "Keywords Studios",
-  "location": "Europa (Remote)",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Game Capture in Unreal Engine bei Keywords Studios; passt ideal."
- },
- "https://cy.linkedin.com/jobs/view/3d-character-artist-world-of-tanks-heat-at-wargaming-4476002874": {
-  "date": "2026-10-14",
-  "title": "3D Character Artist",
-  "company": "Wargaming",
-  "location": "Bezirk Nikosia, Zypern",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "3D-Character-Art für bekannten Titel; Standort Zypern vor Ort."
- },
- "https://de.linkedin.com/jobs/view/3d-creative-artist-%E2%80%93-design-visualization-at-xiaomi-deutschland-4477511282": {
-  "date": "2026-10-14",
-  "title": "3D Creative Artist – Design Visualization",
-  "company": "Xiaomi Deutschland",
-  "location": "München",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Spannende 3D-Design-Visualisierung, Standort München (Remote klären)."
- },
- "https://pt.linkedin.com/jobs/view/archviz-at-masslab-4473683723": {
-  "date": "2026-10-14",
-  "title": "ArchViz Artist",
-  "company": "MASSLAB",
-  "location": "Porto, Portugal",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "ArchViz passt gut zu deinen 3D- und Echtzeit-Visualisierungs-Skills."
- },
- "https://ro.linkedin.com/jobs/view/technical-artist-at-superplay-4478579017": {
-  "date": "2026-10-14",
-  "title": "Technical Artist",
-  "company": "SuperPlay",
-  "location": "Bukarest, Rumänien",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Technical Artist im Games-Studio; Standort Bukarest beachten."
- },
- "https://ro.linkedin.com/jobs/view/technical-artist-%40-ea-sports-fc-at-ea-sports-4453896892": {
-  "date": "2026-10-14",
-  "title": "Technical Artist",
-  "company": "EA SPORTS",
-  "location": "Bukarest, Rumänien",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "AAA-Tech-Art bei EA Sports; erfordert wohl Vor-Ort-Präsenz."
- },
- "https://ro.linkedin.com/jobs/view/technical-artist-ai-video-pipeline-at-pixaera-4474706443": {
-  "date": "2026-10-14",
-  "title": "Technical Artist (AI Video Pipeline)",
-  "company": "Pixaera",
-  "location": "Rumänien",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Tech-Art im Games-/XR-Umfeld; Pipeline-Fokus beachten."
- },
  "https://www.workwithindies.com/careers/veelpoot-2d-character-concept-artist": {
   "date": "2026-10-15",
   "title": "2D Character Concept Artist",
@@ -3895,5 +3823,50 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "Remote UI-Art im Games-Bereich passt gut zu deinen 2D- und Grafikdesign-Skills."
+ },
+ "https://cy.linkedin.com/jobs/view/3d-environment-prop-artist-at-crosstalent-4501717838": {
+  "date": "2026-12-14",
+  "title": "3D Environment & Prop Artist",
+  "company": "CrossTalent",
+  "location": "Zypern",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Perfekter Match für deine 3D-Environment- und Prop-Art-Erfahrung."
+ },
+ "https://at.linkedin.com/jobs/view/digital-designer%C2%B7in-m-w-x-at-solid-bold-4499911214": {
+  "date": "2026-12-14",
+  "title": "Digital Designer·in",
+  "company": "Solid & Bold",
+  "location": "Salzburg",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Digital-Design-Position mit kreativem Gestaltungsspielraum."
+ },
+ "https://www.karriere.at/jobs/7906085": {
+  "date": "2026-12-14",
+  "title": "Graphic Designer",
+  "company": "Red Bull",
+  "location": "Salzburg",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Spannende Grafikdesign-Rolle bei bekannter Marke in Österreich."
+ },
+ "https://at.linkedin.com/jobs/view/projektmitarbeiterin-teilzeit-studentin-18-24-wochenstunden-at-architektur-aktuell-4501956843": {
+  "date": "2026-12-14",
+  "title": "ProjektmitarbeiterIn (Teilzeit)",
+  "company": "architektur.aktuell",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreatives Projektumfeld im Architekturbereich direkt in Wien."
+ },
+ "https://bg.linkedin.com/jobs/view/technical-character-artist-at-ubisoft-sofia-4498749979": {
+  "date": "2026-12-14",
+  "title": "Technical Character Artist",
+  "company": "Ubisoft Sofia",
+  "location": "Sofia, Bulgarien",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Großes Game-Studio; passt zu deinem Background als Technical Artist."
  }
 }

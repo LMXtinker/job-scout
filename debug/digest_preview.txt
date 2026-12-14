@@ -1,14 +1,62 @@
-<b>🎯 Job-Update · 13.12.</b>
-1 neue passende Stelle (0 × sehr passend 🟢)
-<i>aus 3 neuen Anzeigen</i>
+<b>🎯 Wochenstart · Job-Update · 14.12.</b>
+5 neue passende Stellen (1 × sehr passend 🟢)
+<i>aus 15 neuen Anzeigen</i>
 
-💬 <i>Achte bei Bewerbungen auf UI- und 2D-Rollen darauf, klare Icons und strukturierte Layouts hervorzuheben. Dein Auge für Ästhetik und Lesbarkeit zahlt sich auch remote aus! 🎮</i>
+💬 <i>Ob Environment Art oder kreative Projekte in Wien: Zeige mutig, wie vielseitig dein Portfolio ist. Auch Initiativbewerbungen bei lokalen Kultur- und Designstudios lohnen sich oft! ✨</i>
+
+<b>📍 Wien</b>  ·  1
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/projektmitarbeiterin-teilzeit-studentin-18-24-wochenstunden-at-architektur-aktuell-4501956843">ProjektmitarbeiterIn (Teilzeit)</a></b>
+architektur.aktuell · Wien
+<i>Kreatives Projektumfeld im Architekturbereich direkt in Wien.</i>
+
+<b>🇦🇹 Österreich</b>  ·  2
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/digital-designer%C2%B7in-m-w-x-at-solid-bold-4499911214">Digital Designer·in</a></b>
+Solid &amp; Bold · Salzburg
+<i>Digital-Design-Position mit kreativem Gestaltungsspielraum.</i>
+
+🟡 <b><a href="https://www.karriere.at/jobs/7906085">Graphic Designer</a></b>
+Red Bull · Salzburg
+<i>Spannende Grafikdesign-Rolle bei bekannter Marke in Österreich.</i>
 
 <b>🌍 Remote</b>  ·  1
 
-🟡 <b><a href="https://gamejobsremote.com/jobs/playson-ui-artist-for-games-e4788c01">UI Artist for Games</a></b>
-Playson · Remote (EU)
-<i>Remote UI-Art im Games-Bereich passt gut zu deinen 2D- und Grafikdesign-Skills.</i>
+🟢 <b><a href="https://cy.linkedin.com/jobs/view/3d-environment-prop-artist-at-crosstalent-4501717838">3D Environment &amp; Prop Artist</a></b>
+CrossTalent · Zypern
+<i>Perfekter Match für deine 3D-Environment- und Prop-Art-Erfahrung.</i>
+
+<b>✈️ Ausland</b>  ·  1
+
+🟡 <b><a href="https://bg.linkedin.com/jobs/view/technical-character-artist-at-ubisoft-sofia-4498749979">Technical Character Artist</a></b>
+Ubisoft Sofia · Sofia, Bulgarien
+<i>Großes Game-Studio; passt zu deinem Background als Technical Artist.</i>
+
+<b>⭐ Wochenrückblick · noch offen</b>  ·  20
+<i>Die attraktivsten Funde der letzten zwei Wochen, die noch online sind</i>
+🟢 <a href="https://at.linkedin.com/jobs/view/motion-designer-at-fonio-ai-4496757972">Motion Designer</a> – fonio.ai · Wien, Österreich
+🟢 <a href="https://www.karriere.at/jobs/10041363">Video &amp; Motion Designer</a> – AD Consult GmbH · Wien
+🟢 <a href="https://jobs.ams.at/public/emps/jobs/29186514-8e2b-332c-bcff-ac95f7cecb11">3D Game Artist</a> – Stranded Beast FlexCo · Wien, Österreich
+🟢 <a href="https://www.karriere.at/jobs/10041590">Grafikdesigner:in mit Schwerpunkt Konzeptzeichnung</a> – HPS Play Company GmbH · Laakirchen (Homeoffice)
+🟢 <a href="https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator">2D Character Animator</a> – Nacho Media Games · Anywhere
+🟢 <a href="https://www.workwithindies.com/careers/hooked-pixel-artist">Pixel Artist</a> – Hooked · Anywhere
+🟢 <a href="https://www.linkedin.com/jobs/view/3d-artist-at-wirestock-4497164166">3D Artist</a> – Wirestock · Europäische Union
+🟢 <a href="https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments">3D Artist (Characters &amp; Environments)</a> – TakaHouse · Riad / Remote
+🟢 <a href="https://www.workwithindies.com/careers/takahouse-concept-artist">Concept Artist</a> – TakaHouse · Riad / Remote
+🟢 <a href="https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds">Game Artist (UI, Assets &amp; Backgrounds)</a> – Marula Games · Remote
+🟡 <a href="https://at.linkedin.com/jobs/view/cmf-designer-f-m-d-at-woom-4496594770">CMF Designer</a> – woom · Wien, Österreich
+🟡 <a href="https://www.karriere.at/jobs/10040916">CMF Designer</a> – woom GmbH · Wien
+🟡 <a href="https://www.karriere.at/jobs/7918529">Intern Game Studio AT</a> – Greentube GmbH · Wien
+🟡 <a href="https://at.linkedin.com/jobs/view/graphic-designer-m-w-d-at-gauder-gmbh-4498908056">Graphic Designer</a> – Gauder GmbH · Wien, Wien, Österreich
+🟡 <a href="https://at.linkedin.com/jobs/view/creative-designer-e-commerce-at-clipstic-4494861315">Creative Designer, E-commerce</a> – CLIPSTIC · Innsbruck, Österreich
+🟡 <a href="https://www.karriere.at/jobs/7918040">Marketing &amp; Grafikdesign Assistenz</a> – MPG GmbH · Graz, Österreich
+
+=====
+
+🟡 <a href="https://www.stepstone.at/stellenangebote--Grafikerin-Teilzeit-oder-Vollzeit-Firma-nicht-bekannt-gegeben--1019208-inline.html">Grafiker in Teilzeit oder Vollzeit</a> – Firma nicht bekannt gegeben · Wiener Neudorf, Österreich
+🟡 <a href="https://jobs.ams.at/public/emps/jobs/8bd1bb5e-e8b1-3f70-85d9-242eebbb84db">Mitarbeiter Grafik / Druckvorstufe</a> – Fahnen-Gärtner GmbH · Mittersill, Österreich
+🟡 <a href="https://at.linkedin.com/jobs/view/digital-content-creator-m-w-d-%E2%80%93-trainings-e-learnings-im-plm-umfeld-at-fronius-%C3%B6sterreich-4497543551">Digital Content Creator – Trainings &amp; E-Learnings</a> – Fronius Österreich · Thalheim bei Wels, Oberösterreich, Österreich
+🟡 <a href="https://at.linkedin.com/jobs/view/ai-native-game-dev-or-artist-at-jobgether-4499336606">AI-Native Game Dev or Artist</a> – Jobgether · Österreich
 
 🟢 sehr passend · 🟡 teilweise passend
 
