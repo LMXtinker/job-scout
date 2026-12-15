@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-15T03:53:26+00:00",
- "jobs": 333,
- "new": 11,
- "recent": 282,
+ "generated": "2026-12-15T23:32:58+00:00",
+ "jobs": 327,
+ "new": 26,
+ "recent": 308,
  "sources": {
   "linkedin-at": {
-   "jobs": 74,
-   "errors": 23
+   "jobs": 71,
+   "errors": 21
   },
   "linkedin-remote-eu": {
    "jobs": 0,
@@ -17,7 +17,7 @@
    "errors": 0
   },
   "ams-allejobs": {
-   "jobs": 30,
+   "jobs": 29,
    "errors": 0
   },
   "stepstone": {
@@ -33,11 +33,11 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 63,
+   "jobs": 61,
    "errors": 0
   },
   "remotegamejobs": {
-   "jobs": 11,
+   "jobs": 12,
    "errors": 0
   },
   "gamejobsremote": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 1,
+   "jobs": 0,
    "errors": 0
   },
   "moon-studios": {
