@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-14T17:38:21+00:00",
- "jobs": 324,
- "new": 24,
- "recent": 289,
+ "generated": "2026-12-15T03:53:26+00:00",
+ "jobs": 333,
+ "new": 11,
+ "recent": 282,
  "sources": {
   "linkedin-at": {
-   "jobs": 42,
-   "errors": 28
+   "jobs": 74,
+   "errors": 23
   },
   "linkedin-remote-eu": {
-   "jobs": 20,
-   "errors": 34
+   "jobs": 0,
+   "errors": 36
   },
   "karriere.at": {
    "jobs": 48,
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 62,
+   "jobs": 63,
    "errors": 0
   },
   "remotegamejobs": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 5,
+   "jobs": 1,
    "errors": 0
   },
   "moon-studios": {

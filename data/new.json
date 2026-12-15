@@ -1,226 +1,112 @@
 {
- "generated": "2026-12-14T17:38:21+00:00",
- "count": 24,
+ "generated": "2026-12-15T03:53:26+00:00",
+ "count": 11,
  "jobs": [
   {
-   "title": "ProjektmitarbeiterIn (Teilzeit / StudentIn / 18-24 Wochenstunden)",
-   "company": "architektur.aktuell",
+   "title": "Senior SharePoint Online Developer, Power Apps & UX/UI – Hybrid Vienna",
+   "company": "All European Careers",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/senior-sharepoint-online-developer-power-apps-ux-ui-%E2%80%93-hybrid-vienna-at-all-european-careers-4500980496",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Senior IT-Projektmanager:in mit Scrum-Master-Erfahrung (w/m/d)",
+   "company": "UNIQA Insurance Group",
    "location": "Wien, Wien, Österreich",
    "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/projektmitarbeiterin-teilzeit-studentin-18-24-wochenstunden-at-architektur-aktuell-4501956843",
+   "url": "https://at.linkedin.com/jobs/view/senior-it-projektmanager-in-mit-scrum-master-erfahrung-w-m-d-at-uniqa-insurance-group-4501974948",
    "source": "linkedin-at",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-14"
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Art Director Product and Performance (m/f/d)",
-   "company": "Atomic",
-   "location": "Altenmarkt im Pongau, Salzburg, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/art-director-product-and-performance-m-f-d-at-atomic-4499981289",
-   "source": "linkedin-at",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Digital Designer·in (m/w/x)",
-   "company": "Solid & Bold",
-   "location": "Salzburg, Salzburg, Österreich",
-   "posted": "2026-12-13",
-   "url": "https://at.linkedin.com/jobs/view/digital-designer%C2%B7in-m-w-x-at-solid-bold-4499911214",
-   "source": "linkedin-at",
-   "keyword": "Game Artist",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Technical Data Illustrations Engineer 2D/3D (d/f/m)",
-   "company": "Airbus Aircraft",
-   "location": "Hamburg",
-   "posted": "2026-12-12",
-   "url": "https://de.linkedin.com/jobs/view/technical-data-illustrations-engineer-2d-3d-d-f-m-at-airbus-aircraft-4499514544",
-   "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Graphic Designer Junior – Design di prodotto & oggettistica",
-   "company": "SalesValley",
-   "location": "Biella, Piemont, Italien",
+   "title": "CTO",
+   "company": "Journi",
+   "location": "Wien, Wien, Österreich",
    "posted": "2026-12-11",
-   "url": "https://it.linkedin.com/jobs/view/graphic-designer-junior-%E2%80%93-design-di-prodotto-oggettistica-at-salesvalley-4499169900",
-   "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
+   "url": "https://at.linkedin.com/jobs/view/cto-at-journi-4501388190",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Grafikdesigner – Print, Digital & Motion (m/w/d)",
-   "company": "Verband der Automobilindustrie (VDA) e.V.",
-   "location": "Berlin",
-   "posted": "2026-12-01",
-   "url": "https://de.linkedin.com/jobs/view/grafikdesigner-%E2%80%93-print-digital-motion-m-w-d-at-german-association-of-the-automotive-industry-vda-4496586017",
-   "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
+   "title": "Marketing Manager:in Domestic & International (m/w/d) in Karenzvertretung",
+   "company": "Warner Music Group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/marketing-manager-in-domestic-international-m-w-d-in-karenzvertretung-at-warner-music-group-4501277769",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Grafisch vormgever & projectondersteuner",
-   "company": "Charlies Candles BV",
-   "location": "Wingene, Flämische Region, Belgien",
-   "posted": "2026-12-10",
-   "url": "https://be.linkedin.com/jobs/view/grafisch-vormgever-projectondersteuner-at-charlies-candles-bv-4499716390",
-   "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
+   "title": "AI Robotics Developer (m/w/d)",
+   "company": "KNAPP",
+   "location": "Hart bei Graz, Steiermark, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/ai-robotics-developer-m-w-d-at-knapp-4500990280",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Surface Designer (Print Designer)",
-   "company": "Sostrene Grene",
-   "location": "Aarhus, Region Mitteljütland, Dänemark",
-   "posted": "2026-12-03",
-   "url": "https://dk.linkedin.com/jobs/view/surface-designer-print-designer-at-sostrene-grene-4497635596",
-   "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Koordynator BIM / BIM Modeler – infrastruktura (drogi/koleje)",
-   "company": "Digital Twin Infrastructure Sp. z o.o.",
-   "location": "Breslau, Dolnoslaskie, Polen",
-   "posted": "2026-12-10",
-   "url": "https://pl.linkedin.com/jobs/view/koordynator-bim-bim-modeler-%E2%80%93-infrastruktura-drogi-koleje-at-digital-twin-infrastructure-sp-z-o-o-4498773690",
-   "source": "linkedin-remote-eu",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "3D Environment & Prop Artist",
-   "company": "CrossTalent",
-   "location": "Zypern",
-   "posted": "2026-12-12",
-   "url": "https://cy.linkedin.com/jobs/view/3d-environment-prop-artist-at-crosstalent-4501717838",
-   "source": "linkedin-remote-eu",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Technical Character Artist",
-   "company": "Ubisoft Sofia",
-   "location": "Sofia, Sofia, Bulgarien",
-   "posted": "2026-12-10",
-   "url": "https://bg.linkedin.com/jobs/view/technical-character-artist-at-ubisoft-sofia-4498749979",
-   "source": "linkedin-remote-eu",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Graphic Designer",
-   "snippet": "Einblicke Graphic Designer Red Bull Gestern veröffentlicht Salzburg (Stadt) Vollzeit ab 2.334 € monatlich Merken",
-   "url": "https://www.karriere.at/jobs/7906085",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Team Assistant - Global Motorsports",
-   "snippet": "Einblicke Team Assistant - Global Motorsports Red Bull vor 2 Tagen veröffentlicht Fuschl Vollzeit Homeoffice ab 2.334 € monatlich Merken",
-   "url": "https://www.karriere.at/jobs/7912133",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Software Entwickler:in (w/m/d)",
-   "snippet": "Software Entwickler:in (w/m/d) PREFA Aluminiumprodukte Gesellschaft m.b.H. Heute veröffentlicht Lilienfeld Vollzeit ab 3.010 € monatlich Entwicklung von Rhinoceros-3D-Plugins in C# und Webentwicklung mit Angular. Vorausgesetzt werden gute Kenntnisse in C#, Python oder JavaScript sowie eine abgeschlossene Ausbildung im IT-Bereich. Geboten werden flexible Arbeitszeiten, Weiterbildungen und ein Essen",
-   "url": "https://www.karriere.at/jobs/10041935",
-   "source": "karriere.at",
+   "title": "Konstrukteur (m/f/d)",
+   "company": "BRP-Rotax",
+   "location": "Gunskirchen, Oberösterreich, Österreich",
+   "posted": "2026-12-11",
+   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-f-d-at-brp-rotax-4499100940",
+   "source": "linkedin-at",
    "keyword": "3D Designer",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Software Engineer - Mathematics (f/m/d)",
-   "snippet": "Einblicke Software Engineer - Mathematics (f/m/d) Greentube GmbH Heute veröffentlicht Wien Vollzeit Homeoffice ab 46.000 € jährlich Reviewen Sie mathematische Implementierungen und entwickeln Sie Server-Side SDKs für Automatenspiele. Vorausgesetzt werden 3+ Jahre Erfahrung in der Softwareentwicklung mit C#. Profitieren Sie von flexiblen Arbeitszeiten, einem Weiterbildungsbudget und gesundheitsförd",
-   "url": "https://www.karriere.at/jobs/7924001",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)",
-   "snippet": "Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div) Infineon Technologies Austria AG Heute veröffentlicht Villach Diplomarbeit, Dissertation Designen, entwickeln und validieren Sie einen High-Power-Hybrid-Switched-Capacitor-Konverter und entwickeln Sie Leiterplatten mit Cadence. Voraussetzung ist ein laufendes Masterstudium der Elektrotechnik.",
-   "url": "https://www.karriere.at/jobs/7924442",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Senior Mechanical Engineer for AI Data Center Power Electronics (f/m/div)",
-   "snippet": "Senior Mechanical Engineer for AI Data Center Power Electronics (f/m/div) Infineon Technologies Austria AG Heute veröffentlicht Villach Vollzeit Entwickeln Sie mechanische Systeme und Leistungsmodule für KI-Rechenzentren, validieren Sie Konzepte und optimieren Sie das Design. Vorausgesetzt wird ein abgeschlossenes Studium des Maschinenbaus sowie Erfahrung in der mechanischen Entwicklung von Leistu",
-   "url": "https://www.karriere.at/jobs/7924433",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Senior Module Layout Engineer (f/m/div)",
-   "snippet": "Senior Module Layout Engineer (f/m/div) Infineon Technologies Austria AG Heute veröffentlicht Villach Vollzeit Verantwortlich für Floor Planning, Analog Layout, Schematic Entry und PCB Orders von Power Modulen. Vorausgesetzt wird ein technischer Hochschulabschluss in Elektrotechnik sowie fundierte Kenntnisse in CAD Tools wie ALTIUM. Geboten wird eine internationale Arbeitsumgebung in einem Design ",
-   "url": "https://www.karriere.at/jobs/7924430",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "title": "Lead Principal Engineer Module Design (f/m/div)",
-   "snippet": "Lead Principal Engineer Module Design (f/m/div) Infineon Technologies Austria AG Heute veröffentlicht Villach, Shanghai Vollzeit Entwurf, Analyse und Optimierung von Magnetik, Thermik sowie analogen und digitalen Schaltungen für Stromversorgungssysteme. Vorausgesetzt wird ein Abschluss in Elektrotechnik und 15+ Jahre Produkterfahrung. Geboten wird anspruchsvolle Entwicklungsarbeit in der Leistungs",
-   "url": "https://www.karriere.at/jobs/7924043",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-15"
   },
   {
    "title": "Konstrukteur m/w/d",
-   "snippet": "Konstrukteur m/w/d ISG Personalmanagement GmbH Kufstein Konstrukteur m/w/d Sondermaschinenbau Unser Kunde ist ein etabliertes, familiengeführtes Maschinenbauunternehmen mit Sitz im Tiroler Unterland. Die Entwicklung und Fertigung eigener Maschinen sowie die Umsetzung kundenspezifischer Lösungen prägen das Tätigkeitsfeld. Zur Verst&au mehr vor 3 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-m-w-d-Kufstein-ISG-Personalmanagement-GmbH--1020638-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-14"
+   "company": "ISG Personalmanagement GmbH",
+   "location": "Kufstein, Tirol, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-d-at-isg-international-service-group-4502206895",
+   "source": "linkedin-at",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "MITARBEITER LABOR (w/m/d)",
-   "snippet": "MITARBEITER LABOR (w/m/d) TCG UNITECH GmbH Kirchdorf an der Krems Mit unserer Expertise für komplexe und qualitativ hochwertige Druck-, Spritzgussteile und Motorpumpensysteme sind wir Partner vieler renommierter Unternehmen in der internationalen Automobilindustrie und immer auf der Suche nach Kolleginnen und Kollegen, die mit uns die Leidenschaft teilen, die Zuku mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--MITARBEITER-LABOR-w-m-d-Kirchdorf-an-der-Krems-TCG-UNITECH-GmbH--1020525-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-14"
+   "title": "Senior Engineer, Game Mathematician (m/f/d)",
+   "company": "Sportradar",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/senior-engineer-game-mathematician-m-f-d-at-sportradar-4501994621",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
-   "company": "Sectionheroes",
-   "location": "Remote – Berlin",
-   "posted": "2026-12-13",
-   "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
-   "source": "arbeitnow",
-   "snippet": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, dein Design verschwindet nicht im Backlog, sondern ist eine Woche später live im Shop einer Brand, die du aus Instagram kennst. Und der A/B-Test zeigt: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und genau da",
-   "first_seen": "2026-12-14"
+   "title": "Masterarbeit: Entwicklung einer Packaging Design Guideline zur Integration der PPWR-Anforderungen in unsere Verpackungslösungen",
+   "company": "Blum Group",
+   "location": "Höchst, Vorarlberg, Österreich",
+   "posted": "2026-12-01",
+   "url": "https://at.linkedin.com/jobs/view/masterarbeit-entwicklung-einer-packaging-design-guideline-zur-integration-der-ppwr-anforderungen-in-unsere-verpackungsl%C3%B6sungen-at-blum-group-4495929602",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
-   "company": "Sectionheroes",
-   "location": "Remote – Berlin",
-   "posted": "2026-12-13",
-   "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-71787",
-   "source": "arbeitnow",
-   "snippet": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest statt des nächsten Flyers die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und genau dafür s",
-   "first_seen": "2026-12-14"
+   "title": "Zovian Games is hiring a Gaming Event Organizer to join their team in Pacific Time Learn More",
+   "snippet": "Zovian Games is hiring a Gaming Event Organizer to join their team in Pacific Time Learn More",
+   "url": "https://www.workwithindies.com/careers/zovian-games-gaming-event-organizer",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-15"
   },
   {
-   "title": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d)",
-   "company": "Peters und Partner",
-   "location": "Remote – Reichartshausen",
-   "posted": "2026-12-13",
-   "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
-   "source": "arbeitnow",
-   "snippet": "Remote von überall auf der Welt, direkt an der Seite von zwei Gründern, die schon über 20 Firmen aufgebaut haben. Über uns Wir bauen Firmen um Menschen herum, die eine gute Idee haben und sie selbst vorantreiben wollen. Unsere beiden Gründer sind Venture-Architekten: Sie bringen Kapital, Vertrieb, A",
-   "first_seen": "2026-12-14"
+   "title": "Sidechain Studios is hiring a 3D Artist to work from Anywhere Learn More",
+   "snippet": "Sidechain Studios is hiring a 3D Artist to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/sidechain-studios-3d-artist",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-15"
   }
  ]
 }

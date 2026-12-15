@@ -20,6 +20,8 @@
   "Concept Artist: HTTP Error 429: Too Many Requests",
   "Illustrator: HTTP Error 429: Too Many Requests",
   "Illustrator: HTTP Error 429: Too Many Requests",
+  "Illustrator: HTTP Error 429: Too Many Requests",
+  "3D Generalist: HTTP Error 429: Too Many Requests",
   "3D Generalist: HTTP Error 429: Too Many Requests",
   "3D Generalist: HTTP Error 429: Too Many Requests",
   "Realtime Artist: HTTP Error 429: Too Many Requests",
@@ -35,8 +37,5 @@
   "Game Design: HTTP Error 429: Too Many Requests",
   "Game Design: HTTP Error 429: Too Many Requests"
  ],
- "per_url": {
-  "Illustrator@20": 10,
-  "3D Generalist@10": 10
- }
+ "per_url": {}
 }
