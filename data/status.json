@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T23:32:58+00:00",
- "jobs": 327,
- "new": 26,
- "recent": 308,
+ "generated": "2026-12-17T08:33:47+00:00",
+ "jobs": 502,
+ "new": 56,
+ "recent": 321,
  "sources": {
   "linkedin-at": {
-   "jobs": 71,
+   "jobs": 85,
    "errors": 21
   },
   "linkedin-remote-eu": {
-   "jobs": 0,
-   "errors": 36
+   "jobs": 20,
+   "errors": 34
   },
   "karriere.at": {
    "jobs": 48,
@@ -21,7 +21,7 @@
    "errors": 0
   },
   "stepstone": {
-   "jobs": 70,
+   "jobs": 217,
    "errors": 0
   },
   "hitmarker": {
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 61,
+   "jobs": 59,
    "errors": 0
   },
   "remotegamejobs": {
@@ -41,7 +41,7 @@
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 2,
+   "jobs": 1,
    "errors": 0
   },
   "remotive": {
@@ -97,8 +97,8 @@
    "errors": 0
   },
   "technikum-wien": {
-   "jobs": 3,
-   "errors": 0
+   "jobs": 0,
+   "errors": 1
   },
   "fh-ooe": {
    "jobs": 0,
