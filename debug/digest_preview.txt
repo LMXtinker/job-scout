@@ -1,20 +1,50 @@
-<b>🎯 Job-Update · 16.12.</b>
-2 neue passende Stellen (1 × sehr passend 🟢)
-<i>aus 17 neuen Anzeigen</i>
+<b>🎯 Job-Update · 17.12.</b>
+9 neue passende Stellen (3 × sehr passend 🟢)
+<i>aus 39 neuen Anzeigen</i>
 
-💬 <i>Ein spannender Mix aus Games und Animation wartet remote auf dich! Präsentiere deine vielseitigen 2D-Styles und Visualisierungen mit klarem Storytelling im Portfolio. 🎨</i>
+💬 <i>Deine Kombination aus Lehre, Visual Effects und Game Art ist wie gemacht für innovative Projekte. Präsentiere deine besten Echtzeit-Szenen selbstbewusst! 🎨</i>
 
-<b>🇦🇹 Österreich</b>  ·  1
+<b>📍 Wien</b>  ·  2
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/ai-performance-evaluator-film-theatre-animation-german-language-expertise-at-volga-partners-4502751110">AI Performance Evaluator - Film, Theatre &amp; Animation</a></b>
-Volga Partners · Österreich
-<i>Fachbezogene Evaluierungsrolle an der Schnittstelle von KI, Animation und Medien.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/e-learning-learning-management-mitarbeiter-in-w-m-d-at-neos-lab-4500246698">E-Learning &amp; Learning Management Mitarbeiter:in</a></b>
+NEOS Lab · Wien, Österreich
+<i>Kreative Rolle in Wien an der Schnittstelle zu Medien und Bildungsdesign.</i>
 
-<b>🌍 Remote</b>  ·  1
+🟡 <b><a href="https://at.linkedin.com/jobs/view/product-designer-ux-research-focus-all-genders-welcome-at-philips-dictation-speech-processing-solutions-4501518267">Product Designer | UX Research Focus</a></b>
+Philips Dictation | Speech Processing Solutions · Wien, Wien, Österreich
+<i>Kreatives Design in Wien; erfordert Einarbeitung in UX-Research.</i>
 
-🟢 <b><a href="https://remotegamejobs.com/jobs/sheepish-media-2d-generalist-remote-job-1d38a02d-187a-4e9a-bc4c-4ea9de7f0a6c">2D Generalist</a></b>
-Sheepish Media · Worldwide (Remote)
-<i>Passender Mid-Level-Art-Job im Games-/Animationsbereich für 2D-Generalists.</i>
+<b>🇦🇹 Österreich</b>  ·  4
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/3d-visualisierer-in-at-comm-ag-4501669248">3D-Visualisierer:in</a></b>
+COMM AG · Innsbruck, Tirol, Österreich
+<i>3D-Visualisierung passt gut zu deinem Skillset; Ort liegt jedoch in Tirol.</i>
+
+🟡 <b><a href="https://www.stepstone.at/stellenangebote--Architektur-und-Industrial-Design-Berater-m-w-d-Wels-TIGER-Coatings-GmbH-Co-KG--1020448-inline.html">Architektur und Industrial Design Berater</a></b>
+TIGER Coatings GmbH &amp; Co. KG · Wels, Oberösterreich, Österreich
+<i>Schnittstelle zu Industrial Design; erfordert Beratung und Designverständnis.</i>
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/grafik-motion-designer-in-m-w-d-at-comm-ag-4501664324">Grafik- &amp; Motion-Designer:in</a></b>
+COMM AG · Innsbruck, Tirol, Österreich
+<i>Grafik &amp; Motion Design matcht deine Skills; Standort ist allerdings Tirol.</i>
+
+🟡 <b><a href="https://www.karriere.at/jobs/7927151">Marketing Koordinator:in</a></b>
+Raiffeisen · Reutte, Zams, Tirol, Österreich
+<i>Grafik- und Content-Erstellung gefragt; Standort liegt in Tirol.</i>
+
+<b>🌍 Remote</b>  ·  3
+
+🟢 <b><a href="https://sk.linkedin.com/jobs/view/digital-artist-ai-workflow-at-pfx-4501483381">Digital Artist, AI Workflow</a></b>
+PFX · Slowakei
+<i>Digital Artist Rolle im EU-Remote-Umfeld für visuellen Content.</i>
+
+🟢 <b><a href="https://se.linkedin.com/jobs/view/game-designer-%E2%80%93-visuals-at-hacksaw-studios-4493031544">Game Designer – Visuals</a></b>
+Hacksaw Studios · Stockholm, Schweden
+<i>Visueller Game-Design-Fokus im EU-Remote-Bereich – sehr gut passend.</i>
+
+🟢 <b><a href="https://www.karriere.at/jobs/10039367">Grafik &amp; Web-Designer</a></b>
+LearningSuite FlexCo · Graz, Steiermark, Österreich
+<i>Homeoffice-Option aus Österreich; Fokus auf Grafik- und Visual Design.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
