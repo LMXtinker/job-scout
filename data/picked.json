@@ -1,22 +1,4 @@
 {
- "https://hitmarker.net/jobs/superplay-technical-artist-5278444": {
-  "date": "2026-10-18",
-  "title": "Technical Artist",
-  "company": "SuperPlay",
-  "location": "București, Rumänien",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Tech-Art im Game-Studio passt fachlich perfekt; Vor-Ort-Setup in Bukarest prüfen."
- },
- "https://at.linkedin.com/jobs/view/university-assistant-predoctoral-project-h4des-haptic-4d-printing-for-enhanced-sensemaking-at-university-of-vienna-4480882014": {
-  "date": "2026-10-18",
-  "title": "University Assistant Predoctoral - Project H4DES",
-  "company": "Universität Wien",
-  "location": "Wien",
-  "region": "wien",
-  "fit": "mittel",
-  "reason": "Spannendes 3D-/Haptik-Forschungsprojekt; passt zu deinem MA und Hochschul-Interesse."
- },
  "https://hitmarker.net/jobs/virtuos-3d-environment-artist-5285024": {
   "date": "2026-10-19",
   "title": "3D Environment Artist",
@@ -3715,5 +3697,14 @@
   "region": "wien",
   "fit": "mittel",
   "reason": "Kreatives Design in Wien; erfordert Einarbeitung in UX-Research."
+ },
+ "https://gamejobsremote.com/jobs/playson-marketing-designer-bc40b62a": {
+  "date": "2026-12-18",
+  "title": "Marketing Designer",
+  "company": "Playson",
+  "location": "Remote (EU)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Remote Design-Rolle bei Game-Studio; passt zu deinen 2D- und Grafik-Skills."
  }
 }
