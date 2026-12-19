@@ -1,49 +1,4 @@
 {
- "https://hitmarker.net/jobs/virtuos-3d-environment-artist-5285024": {
-  "date": "2026-10-19",
-  "title": "3D Environment Artist",
-  "company": "Virtuos",
-  "location": "Chengdu, China",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Deine absolute Traumrolle, erfordert allerdings Umzugsbereitschaft nach China."
- },
- "https://pl.linkedin.com/jobs/view/game-artist-at-aristocrat-4478873129": {
-  "date": "2026-10-19",
-  "title": "Game Artist",
-  "company": "Aristocrat",
-  "location": "Danzig, Voivod Pommern, Polen",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Klassische Game-Art-Rolle für 2D- und 3D-Assets im Gaming-Bereich."
- },
- "https://nl.linkedin.com/jobs/view/technical-artist-at-breda-university-of-applied-sciences-4477053259": {
-  "date": "2026-10-19",
-  "title": "Technical Artist",
-  "company": "Breda University of Applied Sciences",
-  "location": "Breda, Nordbrabant, Niederlande",
-  "region": "ausland",
-  "fit": "mittel",
-  "reason": "Spannende Rolle im Hochschulumfeld an einer renommierten Game-Uni."
- },
- "https://pl.linkedin.com/jobs/view/unity-ui-vfx-artist-at-fun-crafters-4476019833": {
-  "date": "2026-10-19",
-  "title": "Unity UI VFX Artist",
-  "company": "Fun Crafters",
-  "location": "Krakau, Malopolskie, Polen",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Spannende VFX-Rolle; Fokus liegt hier allerdings auf Unity statt Unreal."
- },
- "https://it.linkedin.com/jobs/view/unreal-technical-artist-visualizzazione-automotive-at-wedoo-4478242858": {
-  "date": "2026-10-19",
-  "title": "Unreal Technical Artist",
-  "company": "WEDOO",
-  "location": "Turin, Piemont, Italien",
-  "region": "remote",
-  "fit": "mittel",
-  "reason": "Unreal-Tech-Art für Echtzeit-Visualisierung passt perfekt zu deinem Profil."
- },
  "https://ie.linkedin.com/jobs/view/3d-animator-at-jobgether-4479968995": {
   "date": "2026-10-20",
   "title": "3D Animator",
@@ -3706,5 +3661,158 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "Remote Design-Rolle bei Game-Studio; passt zu deinen 2D- und Grafik-Skills."
+ },
+ "https://de.linkedin.com/jobs/view/2d-artist-m-f-d-at-2spicy-entertainment-4500717152": {
+  "date": "2026-12-19",
+  "title": "2D Artist",
+  "company": "2Spicy Entertainment",
+  "location": "Sulzbach (Taunus)",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Sehr passend für deine Fähigkeiten in 2D-Game-Art, Illustration und Concept Design."
+ },
+ "https://de.linkedin.com/jobs/view/3d-motion-designer-all-genders-at-stark-4502928305": {
+  "date": "2026-12-19",
+  "title": "3D & Motion Designer",
+  "company": "STARK",
+  "location": "München",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Starker Match für deine 3D- und Motion-Design-Skills im DACH-Remote-Bereich."
+ },
+ "https://de.linkedin.com/jobs/view/3d-generalist-m-f-d-at-2spicy-entertainment-4500718162": {
+  "date": "2026-12-19",
+  "title": "3D Generalist",
+  "company": "2Spicy Entertainment",
+  "location": "Sulzbach (Taunus)",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Passt optimal zu deinem Profil als 3D Generalist für immersive Realtime-Erlebnisse."
+ },
+ "https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4502520993": {
+  "date": "2026-12-19",
+  "title": "Technical Artist / Animator",
+  "company": "HOLOGATE",
+  "location": "München",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Ideale Kombination aus Technical Art und XR/VR-Erfahrung bei einem Branchenführer."
+ },
+ "https://de.linkedin.com/jobs/view/unreal-environment-artist-m-f-d-at-welevel-4504142105": {
+  "date": "2026-12-19",
+  "title": "Unreal Environment Artist",
+  "company": "welevel",
+  "location": "München",
+  "region": "remote",
+  "fit": "hoch",
+  "reason": "Perfekter Match für deine UE-Skills und als Environment Artist im Realtime-Bereich."
+ },
+ "https://ee.linkedin.com/jobs/view/2d-character-artist-semi-realism-at-game-companies-4499575303": {
+  "date": "2026-12-19",
+  "title": "2D Character Artist (Semi-Realism)",
+  "company": "Game Companies",
+  "location": "Tallinn, Estland",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Guter Match für deine 2D-Charakterdesign-Erfahrung und Illustration."
+ },
+ "https://ee.linkedin.com/jobs/view/2d-props-artist-graphic-designer-at-game-companies-4499565744": {
+  "date": "2026-12-19",
+  "title": "2D Props Artist / Graphic Designer",
+  "company": "Game Companies",
+  "location": "Tallinn, Estland",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Verbindet 2D-Asset-Erstellung mit Grafikdesign für Spiele."
+ },
+ "https://de.linkedin.com/jobs/view/3d-artist-m-w-d-f%C3%BCr-produkt-und-interieur-visualisierungen-at-reuter-gruppe-4503955606": {
+  "date": "2026-12-19",
+  "title": "3D-Artist für Produkt- und Interieur-Visualisierungen",
+  "company": "REUTER Gruppe",
+  "location": "Mönchengladbach",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "3D-Visualisierung und Raumgestaltung passend zu deinem 3D-Generalist-Profil."
+ },
+ "https://se.linkedin.com/jobs/view/associate-cinematic-artist-screenshot-specialist-at-electronic-arts-ea-4499579372": {
+  "date": "2026-12-19",
+  "title": "Associate Cinematic Artist, Screenshot Specialist",
+  "company": "Electronic Arts (EA)",
+  "location": "Stockholm, Schweden",
+  "region": "ausland",
+  "fit": "mittel",
+  "reason": "Associate-Level bei EA im Realtime-Bereich; Standort Schweden vor Ort beachten."
+ },
+ "https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795": {
+  "date": "2026-12-19",
+  "title": "Digital Content Creation & Social Media Intern",
+  "company": "International Cultural Diversity Organization (ICDO)",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kulturorganisation in Wien passend zu deinem Kulturmanagement-Hintergrund."
+ },
+ "https://de.linkedin.com/jobs/view/initiative-application-at-welevel-4504140070": {
+  "date": "2026-12-19",
+  "title": "Initiative Application",
+  "company": "welevel",
+  "location": "München",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Initiativbewerbung bei einem spannenden Studio für Unreal Engine und Realtime."
+ },
+ "https://www.linkedin.com/jobs/view/mid-sr-marketing-video-artist-at-goodgame-studios-4500735229": {
+  "date": "2026-12-19",
+  "title": "Marketing Video Artist",
+  "company": "Goodgame Studios",
+  "location": "Europäische Union",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Kreative Video- und Asset-Erstellung in einem bekannten Mobile-Games-Studio."
+ },
+ "https://www.karriere.at/jobs/10042488": {
+  "date": "2026-12-19",
+  "title": "Mitarbeiter Produktentwicklung & Produktionsbegleitung",
+  "company": "Scoot & Ride Vertriebs GmbH",
+  "location": "Linz",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "3D-Modellierung und visuelle Produktgestaltung mit Homeoffice-Option in OÖ."
+ },
+ "https://at.linkedin.com/jobs/view/performance-marketing-creative-specialist-m-f-d-at-paper-republic-4502132801": {
+  "date": "2026-12-19",
+  "title": "Performance Marketing Creative Specialist",
+  "company": "paper republic",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreative Content- und Visual-Rolle in einem Design-Unternehmen direkt in Wien."
+ },
+ "https://www.karriere.at/jobs/10042477": {
+  "date": "2026-12-19",
+  "title": "Specialist Graphic Design & Artwork Management",
+  "company": "MAM Baby Österreich",
+  "location": "Wien",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreative Design-Rolle direkt in Wien für Artwork, Branding und visuelle Gestaltung."
+ },
+ "https://pl.linkedin.com/jobs/view/technical-artist-at-yggdrasil-gaming-ltd-4502419408": {
+  "date": "2026-12-19",
+  "title": "Technical Artist",
+  "company": "Yggdrasil Gaming Ltd",
+  "location": "Krakau, Polen",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Spannende Technical-Artist-Rolle in einem etablierten Gaming-Studio."
+ },
+ "https://www.workwithindies.com/careers/perfect-garbage-ui-ux-designer-technical": {
+  "date": "2026-12-19",
+  "title": "UI / UX Designer (Technical)",
+  "company": "Perfect Garbage",
+  "location": "Remote (EU)",
+  "region": "remote",
+  "fit": "mittel",
+  "reason": "Indie-Studio-Rolle an der Schnittstelle von UI/Art und technischer Umsetzung."
  }
 }

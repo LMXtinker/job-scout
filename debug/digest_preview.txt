@@ -1,14 +1,86 @@
-<b>🎯 Job-Update · 18.12.</b>
-1 neue passende Stelle (0 × sehr passend 🟢)
-<i>aus 7 neuen Anzeigen</i>
+<b>🎯 Job-Update · 19.12.</b>
+17 neue passende Stellen (5 × sehr passend 🟢)
+<i>aus 103 neuen Anzeigen</i>
 
-💬 <i>Auch bei Marketing- und Visual-Design-Rollen in Game-Studios kannst du deine 2D-Skills voll ausspielen. Präsentiere deine vielseitigen Grafikarbeiten direkt auf der Startseite deines Portfolios! 🎨</i>
+💬 <i>Mit HOLOGATE und welevel sind heute echte Highlights für XR und Unreal Engine dabei! Präsentiere deine interaktiven Echtzeit-Szenen im Portfolio schön kompakt mit Vorher-Nachher-Einblicken. 🌟</i>
 
-<b>🌍 Remote</b>  ·  1
+<b>📍 Wien</b>  ·  3
 
-🟡 <b><a href="https://gamejobsremote.com/jobs/playson-marketing-designer-bc40b62a">Marketing Designer</a></b>
-Playson · Remote (EU)
-<i>Remote Design-Rolle bei Game-Studio; passt zu deinen 2D- und Grafik-Skills.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795">Digital Content Creation &amp; Social Media Intern</a></b>
+International Cultural Diversity Organization (ICDO) · Wien
+<i>Kulturorganisation in Wien passend zu deinem Kulturmanagement-Hintergrund.</i>
+
+🟡 <b><a href="https://at.linkedin.com/jobs/view/performance-marketing-creative-specialist-m-f-d-at-paper-republic-4502132801">Performance Marketing Creative Specialist</a></b>
+paper republic · Wien
+<i>Kreative Content- und Visual-Rolle in einem Design-Unternehmen direkt in Wien.</i>
+
+🟡 <b><a href="https://www.karriere.at/jobs/10042477">Specialist Graphic Design &amp; Artwork Management</a></b>
+MAM Baby Österreich · Wien
+<i>Kreative Design-Rolle direkt in Wien für Artwork, Branding und visuelle Gestaltung.</i>
+
+<b>🇦🇹 Österreich</b>  ·  1
+
+🟡 <b><a href="https://www.karriere.at/jobs/10042488">Mitarbeiter Produktentwicklung &amp; Produktionsbegleitung</a></b>
+Scoot &amp; Ride Vertriebs GmbH · Linz
+<i>3D-Modellierung und visuelle Produktgestaltung mit Homeoffice-Option in OÖ.</i>
+
+<b>🌍 Remote</b>  ·  12
+
+🟢 <b><a href="https://de.linkedin.com/jobs/view/2d-artist-m-f-d-at-2spicy-entertainment-4500717152">2D Artist</a></b>
+2Spicy Entertainment · Sulzbach (Taunus)
+<i>Sehr passend für deine Fähigkeiten in 2D-Game-Art, Illustration und Concept Design.</i>
+
+🟢 <b><a href="https://de.linkedin.com/jobs/view/3d-motion-designer-all-genders-at-stark-4502928305">3D &amp; Motion Designer</a></b>
+STARK · München
+<i>Starker Match für deine 3D- und Motion-Design-Skills im DACH-Remote-Bereich.</i>
+
+🟢 <b><a href="https://de.linkedin.com/jobs/view/3d-generalist-m-f-d-at-2spicy-entertainment-4500718162">3D Generalist</a></b>
+2Spicy Entertainment · Sulzbach (Taunus)
+<i>Passt optimal zu deinem Profil als 3D Generalist für immersive Realtime-Erlebnisse.</i>
+
+🟢 <b><a href="https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4502520993">Technical Artist / Animator</a></b>
+HOLOGATE · München
+<i>Ideale Kombination aus Technical Art und XR/VR-Erfahrung bei einem Branchenführer.</i>
+
+🟢 <b><a href="https://de.linkedin.com/jobs/view/unreal-environment-artist-m-f-d-at-welevel-4504142105">Unreal Environment Artist</a></b>
+welevel · München
+<i>Perfekter Match für deine UE-Skills und als Environment Artist im Realtime-Bereich.</i>
+
+🟡 <b><a href="https://ee.linkedin.com/jobs/view/2d-character-artist-semi-realism-at-game-companies-4499575303">2D Character Artist (Semi-Realism)</a></b>
+Game Companies · Tallinn, Estland
+<i>Guter Match für deine 2D-Charakterdesign-Erfahrung und Illustration.</i>
+
+🟡 <b><a href="https://ee.linkedin.com/jobs/view/2d-props-artist-graphic-designer-at-game-companies-4499565744">2D Props Artist / Graphic Designer</a></b>
+Game Companies · Tallinn, Estland
+<i>Verbindet 2D-Asset-Erstellung mit Grafikdesign für Spiele.</i>
+
+🟡 <b><a href="https://de.linkedin.com/jobs/view/3d-artist-m-w-d-f%C3%BCr-produkt-und-interieur-visualisierungen-at-reuter-gruppe-4503955606">3D-Artist für Produkt- und Interieur-Visualisierungen</a></b>
+REUTER Gruppe · Mönchengladbach
+<i>3D-Visualisierung und Raumgestaltung passend zu deinem 3D-Generalist-Profil.</i>
+
+🟡 <b><a href="https://de.linkedin.com/jobs/view/initiative-application-at-welevel-4504140070">Initiative Application</a></b>
+welevel · München
+<i>Initiativbewerbung bei einem spannenden Studio für Unreal Engine und Realtime.</i>
+
+=====
+
+🟡 <b><a href="https://www.linkedin.com/jobs/view/mid-sr-marketing-video-artist-at-goodgame-studios-4500735229">Marketing Video Artist</a></b>
+Goodgame Studios · Europäische Union
+<i>Kreative Video- und Asset-Erstellung in einem bekannten Mobile-Games-Studio.</i>
+
+🟡 <b><a href="https://pl.linkedin.com/jobs/view/technical-artist-at-yggdrasil-gaming-ltd-4502419408">Technical Artist</a></b>
+Yggdrasil Gaming Ltd · Krakau, Polen
+<i>Spannende Technical-Artist-Rolle in einem etablierten Gaming-Studio.</i>
+
+🟡 <b><a href="https://www.workwithindies.com/careers/perfect-garbage-ui-ux-designer-technical">UI / UX Designer (Technical)</a></b>
+Perfect Garbage · Remote (EU)
+<i>Indie-Studio-Rolle an der Schnittstelle von UI/Art und technischer Umsetzung.</i>
+
+<b>✈️ Ausland</b>  ·  1
+
+🟡 <b><a href="https://se.linkedin.com/jobs/view/associate-cinematic-artist-screenshot-specialist-at-electronic-arts-ea-4499579372">Associate Cinematic Artist, Screenshot Specialist</a></b>
+Electronic Arts (EA) · Stockholm, Schweden
+<i>Associate-Level bei EA im Realtime-Bereich; Standort Schweden vor Ort beachten.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
