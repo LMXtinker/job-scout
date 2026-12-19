@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-18T08:26:39+00:00",
- "jobs": 292,
- "new": 11,
- "recent": 297,
+ "generated": "2026-12-19T08:01:57+00:00",
+ "jobs": 747,
+ "new": 161,
+ "recent": 350,
  "sources": {
   "linkedin-at": {
-   "jobs": 34,
-   "errors": 31
+   "jobs": 146,
+   "errors": 3
   },
   "linkedin-remote-eu": {
-   "jobs": 0,
-   "errors": 36
+   "jobs": 203,
+   "errors": 2
   },
   "karriere.at": {
-   "jobs": 49,
+   "jobs": 48,
    "errors": 0
   },
   "ams-allejobs": {
@@ -21,7 +21,7 @@
    "errors": 0
   },
   "stepstone": {
-   "jobs": 69,
+   "jobs": 210,
    "errors": 0
   },
   "hitmarker": {
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 59,
+   "jobs": 62,
    "errors": 0
   },
   "remotegamejobs": {
@@ -41,7 +41,7 @@
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 1,
+   "jobs": 3,
    "errors": 0
   },
   "remotive": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 5,
+   "jobs": 3,
    "errors": 0
   },
   "moon-studios": {
@@ -58,7 +58,7 @@
   },
   "purple-lamp": {
    "jobs": 0,
-   "errors": 1
+   "errors": 0
   },
   "thq-nordic": {
    "jobs": 7,
@@ -97,7 +97,7 @@
    "errors": 0
   },
   "technikum-wien": {
-   "jobs": 3,
+   "jobs": 4,
    "errors": 0
   },
   "fh-ooe": {
