@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T08:19:22+00:00",
- "count": 349,
+ "generated": "2026-12-21T09:05:31+00:00",
+ "count": 356,
  "jobs": [
   {
    "title": "3D-Visualisierer:in",
@@ -133,16 +133,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "title": "CAD/CAM & Manufacturing Engineer (m/f/d)",
-   "company": "Thermal Spray Innovations",
-   "location": "Villach, Kärnten, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/cad-cam-manufacturing-engineer-m-f-d-at-thermal-spray-innovations-4499164765",
-   "source": "linkedin-at",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-12"
-  },
-  {
    "title": "Tischler für Muster- und Ausstellungsbau (w/m/d)",
    "company": "DANA | JELD-WEN Türen GmbH",
    "location": "Spital am Pyhrn, Oberösterreich, Österreich",
@@ -151,6 +141,16 @@
    "source": "linkedin-at",
    "keyword": "3D Artist",
    "first_seen": "2026-10-15"
+  },
+  {
+   "title": "HKLS-Projekttechniker mit Fokus auf BIM / Revit (m/w/d)",
+   "company": "efinio IT & Engineering",
+   "location": "Markt Allhau, Burgenland, Österreich",
+   "posted": "2026-12-21",
+   "url": "https://at.linkedin.com/jobs/view/hkls-projekttechniker-mit-fokus-auf-bim-revit-m-w-d-at-efinio-it-engineering-4502863401",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Creative Producer (w/m/d) Video, Foto & Design",
@@ -203,6 +203,66 @@
    "first_seen": "2026-11-06"
   },
   {
+   "title": "Creative AI Lead",
+   "company": "IGT",
+   "location": "Unterpremstätten, Steiermark, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/creative-ai-lead-at-igt-4497498482",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Content-Ersteller",
+   "company": "Ewalia",
+   "location": "Sankt Margarethen an der Raab, Steiermark, Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/content-ersteller-at-ewalia-4499967499",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Architekt:in im Holzsystembau (m/w/d)",
+   "company": "WoodRocks Bau GmbH",
+   "location": "Bregenz, Vorarlberg, Österreich",
+   "posted": "2026-12-18",
+   "url": "https://at.linkedin.com/jobs/view/architekt-in-im-holzsystembau-m-w-d-at-woodrocks-bau-gmbh-4502560885",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Konstrukteur*in (m/w/d)",
+   "company": "IVM Technical Consultants",
+   "location": "Rettenbach, Steiermark, Österreich",
+   "posted": "2026-12-11",
+   "url": "https://at.linkedin.com/jobs/view/konstrukteur-in-m-w-d-at-ivm-technical-consultants-4499150426",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Projektmitarbeiter:in Retail Design in 5071 Wals bei Salzburg",
+   "company": "dm drogerie markt Österreich",
+   "location": "Wals-Siezenheim, Salzburg, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/projektmitarbeiter-in-retail-design-in-5071-wals-bei-salzburg-at-dm-drogerie-markt-%C3%B6sterreich-4502447243",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Ferial-Praktikum (m/w/d) Intergrale Planung - Sommer 2027",
+   "company": "ATP architekten ingenieure",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/ferial-praktikum-m-w-d-intergrale-planung-sommer-2027-at-atp-architects-engineers-4494097687",
+   "source": "linkedin-at",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-24"
+  },
+  {
    "title": "Automation Technologist - Team Rottensteiner",
    "company": "Red Bull",
    "location": "Salzburg, Salzburg, Österreich",
@@ -213,24 +273,14 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "Creative AI Lead",
-   "company": "IGT",
-   "location": "Unterpremstätten, Steiermark, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/creative-ai-lead-at-igt-4497498482",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-18"
-  },
-  {
    "title": "Unreal Engine Developer @ Simuverse GmbH",
    "company": "DEVjobs",
    "location": "Wien, Österreich",
-   "posted": "2026-12-20",
-   "url": "https://at.linkedin.com/jobs/view/unreal-engine-developer-%40-simuverse-gmbh-at-devjobs-4503397627",
+   "posted": "2026-12-21",
+   "url": "https://at.linkedin.com/jobs/view/unreal-engine-developer-%40-simuverse-gmbh-at-devjobs-4503648911",
    "source": "linkedin-at",
    "keyword": "Technical Artist",
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Architect - High-Performance Image Visualization",
@@ -271,6 +321,16 @@
    "source": "linkedin-at",
    "keyword": "Technical Artist",
    "first_seen": "2026-11-28"
+  },
+  {
+   "title": "Technical Product Generalist (m/w/d) - Vienna",
+   "company": "GoStudent GmbH",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-20",
+   "url": "https://at.linkedin.com/jobs/view/technical-product-generalist-m-w-d-vienna-at-gostudent-4399753255",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-11-08"
   },
   {
    "title": "Senior Solution Architect Storefront (w/m/x)",
@@ -353,16 +413,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "title": "Software Engineer",
-   "company": "Noir",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-18",
-   "url": "https://at.linkedin.com/jobs/view/software-engineer-at-noir-4503982422",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-19"
-  },
-  {
    "title": "Senior SharePoint Online Developer, Power Apps & UX/UI – Hybrid Vienna",
    "company": "All European Careers",
    "location": "Wien, Österreich",
@@ -443,104 +493,14 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "Project Manager (IT) – AI-First (m/w/d)",
-   "company": "YUMMY Publishing GmbH",
-   "location": "Dornbirn, Vorarlberg, Österreich",
-   "posted": "2026-12-13",
-   "url": "https://at.linkedin.com/jobs/view/project-manager-it-%E2%80%93-ai-first-m-w-d-at-yummy-publishing-gmbh-4499597675",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Mid-Market Account Executive DACH",
-   "company": "n8n",
-   "location": "Österreich",
-   "posted": "2026-12-13",
-   "url": "https://at.linkedin.com/jobs/view/mid-market-account-executive-dach-at-n8n-4493886900",
+   "title": "Photo Editor – The Red Bulletin",
+   "company": "Servus Media",
+   "location": "Innere Stadt, Wien, Österreich",
+   "posted": "2026-12-19",
+   "url": "https://at.linkedin.com/jobs/view/photo-editor-%E2%80%93-the-red-bulletin-at-servus-media-4495831536",
    "source": "linkedin-at",
    "keyword": "Unreal Engine",
    "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Software Tester / Game Development (w/m/x)",
-   "company": "NOVOMATIC",
-   "location": "Gumpoldskirchen, Niederösterreich, Österreich",
-   "posted": "2026-12-07",
-   "url": "https://at.linkedin.com/jobs/view/software-tester-game-development-w-m-x-at-novomatic-4429301050",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "title": "Universitätsassistent*in ohne Doktorat im Bereich der Navigation",
-   "company": "Technische Universität Graz",
-   "location": "Graz (Stadt), Steiermark, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-ohne-doktorat-im-bereich-der-navigation-at-technische-universit%C3%A4t-graz-4501899173",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Interim Head of Talent Acquisition (m/f/d) Fixed-Term Contract 12 months",
-   "company": "Sportradar",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-13",
-   "url": "https://at.linkedin.com/jobs/view/interim-head-of-talent-acquisition-m-f-d-fixed-term-contract-12-months-at-sportradar-4501780295",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Interim Head of Talent Acquisition (m/f/d) Fixed-Term Contract 12 months",
-   "company": "GamblingCareers.com",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/interim-head-of-talent-acquisition-m-f-d-fixed-term-contract-12-months-at-gamblingcareers-com-4501912154",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Data Scientist (m/w/d) / Computational Biologist (Postdoc level)",
-   "company": "Universität Graz",
-   "location": "Graz (Stadt), Steiermark, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/data-scientist-m-w-d-computational-biologist-postdoc-level-at-university-of-graz-4503090736",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Director of Casino Engineering - Vienna",
-   "company": "Allwyn",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/director-of-casino-engineering-vienna-at-allwyn-4503212368",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "University Assistant Post-Doc (all genders)",
-   "company": "dib, deutscher ingenieurinnenbund",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-18",
-   "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4503923065",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "University Assistant Post-Doc (all genders)",
-   "company": "Research Unit Water Quality Management",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-11",
-   "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-research-unit-water-quality-management-4503423700",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-17"
   },
   {
    "title": "Senior Sound Designer",
@@ -549,8 +509,128 @@
    "posted": "2026-12-18",
    "url": "https://at.linkedin.com/jobs/view/senior-sound-designer-at-igt-4502513670",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "Unreal Engine",
    "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Release Train Engineer - Agentic AI Platform (f/m/d)",
+   "company": "UNIQA Insurance Group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/release-train-engineer-agentic-ai-platform-f-m-d-at-uniqa-insurance-group-4486184912",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-11-04"
+  },
+  {
+   "title": "Data Engineer – Data & AI",
+   "company": "Red Bull",
+   "location": "Elsbethen, Salzburg, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/data-engineer-%E2%80%93-data-ai-at-red-bull-4465868362",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-11-04"
+  },
+  {
+   "title": "Headless CMS Architect (Storyblok) | Vienna & Bratislava | €250–€300/day | 3+ years",
+   "company": "Xcede",
+   "location": "Innere Stadt, Wien, Österreich",
+   "posted": "2026-12-10",
+   "url": "https://at.linkedin.com/jobs/view/headless-cms-architect-storyblok-vienna-bratislava-%E2%82%AC250%E2%80%93%E2%82%AC300-day-3%2B-years-at-xcede-4498397740",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Postdoctoral Research Position (m/f/d)",
+   "company": "Universität Graz",
+   "location": "Graz, Steiermark, Österreich",
+   "posted": "2026-12-21",
+   "url": "https://at.linkedin.com/jobs/view/postdoctoral-research-position-m-f-d-at-university-of-graz-4504562381",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior IT-Projektmanager:in mit Scrum-Master-Erfahrung (w/m/d)",
+   "company": "UNIQA Insurance Group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/senior-it-projektmanager-in-mit-scrum-master-erfahrung-w-m-d-at-uniqa-insurance-group-4501974948",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Full-stack Developer",
+   "company": "INTERMAPS AG / GmbH",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-11",
+   "url": "https://at.linkedin.com/jobs/view/full-stack-developer-at-intermaps-ag-gmbh-4499127986",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "CTO",
+   "company": "Journi",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-11",
+   "url": "https://at.linkedin.com/jobs/view/cto-at-journi-4501388190",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Data Scientist (m/f/d) / Computational Biologist (Postdoc level)",
+   "company": "Universität Graz",
+   "location": "Graz, Steiermark, Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/data-scientist-m-f-d-computational-biologist-postdoc-level-at-university-of-graz-4502649496",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "News Editor & Reporter - ServusTV",
+   "company": "Servus Media",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/news-editor-reporter-servustv-at-servus-media-4502638510",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Cyber Security Engineer (m/w/d) – Rail / Schienenfahrzeuge",
+   "company": "Brunel",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-08",
+   "url": "https://at.linkedin.com/jobs/view/cyber-security-engineer-m-w-d-%E2%80%93-rail-schienenfahrzeuge-at-brunel-4499839309",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Group Accountant (all genders)",
+   "company": "Casinos Austria AG",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-12",
+   "url": "https://at.linkedin.com/jobs/view/group-accountant-all-genders-at-casinos-austria-ag-4492816696",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "title": "Senior Designer Brand (m/w/x)",
+   "company": "Solid & Bold",
+   "location": "Salzburg, Salzburg, Österreich",
+   "posted": "2026-12-13",
+   "url": "https://at.linkedin.com/jobs/view/senior-designer-brand-m-w-x-at-solid-bold-4499596994",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-15"
   },
   {
    "title": "Graphic Designer - Team Rottensteiner",
@@ -559,18 +639,48 @@
    "posted": "2026-12-19",
    "url": "https://at.linkedin.com/jobs/view/graphic-designer-team-rottensteiner-at-red-bull-4487772979",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "Concept Artist",
    "first_seen": "2026-11-06"
   },
   {
-   "title": "UX/UI Designer (all genders)",
-   "company": "win2day",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/ux-ui-designer-all-genders-at-win2day-4469428987",
+   "title": "Art Director - AlphaTauri",
+   "company": "AlphaTauri",
+   "location": "Elsbethen, Salzburg, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/art-director-alphatauri-at-alphatauri-4451549349",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "Concept Artist",
    "first_seen": "2026-09-26"
+  },
+  {
+   "title": "Marketing & Social Media Allrounder 30-40h/Woche (m/w/d)",
+   "company": "FLIP LAB FlexCo & Co KG",
+   "location": "Völs, Tirol, Österreich",
+   "posted": "2026-12-07",
+   "url": "https://at.linkedin.com/jobs/view/marketing-social-media-allrounder-30-40h-woche-m-w-d-at-flip-lab-flexco-co-kg-4496450304",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Graphic Designer & Creative Project Manager (all genders)",
+   "company": "BORA",
+   "location": "Tirol, Österreich",
+   "posted": "2026-12-10",
+   "url": "https://at.linkedin.com/jobs/view/graphic-designer-creative-project-manager-all-genders-at-bora-4498380614",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Digital Content Creation & Social Media Intern",
+   "company": "International Cultural Diversity Organization (ICDO)",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "Digital Designer·in (m/w/x)",
@@ -579,8 +689,18 @@
    "posted": "2026-12-13",
    "url": "https://at.linkedin.com/jobs/view/digital-designer%C2%B7in-m-w-x-at-solid-bold-4499911214",
    "source": "linkedin-at",
-   "keyword": "Game Artist",
+   "keyword": "Concept Artist",
    "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Praktikum im Bereich Marketing (m/w/d)",
+   "company": "Wabtec Corporation",
+   "location": "Schärding, Oberösterreich, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/praktikum-im-bereich-marketing-m-w-d-at-wabtec-corporation-4503474804",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "Lehre Beschriftungsdesign und Werbetechnik (m/w/d)",
@@ -603,136 +723,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "title": "Junior Digital Designer (m/w/d)",
-   "company": "PetCo GmbH | DOG'S LOVE | CAT'S LOVE | WOW | Pure Nature",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-09",
-   "url": "https://at.linkedin.com/jobs/view/junior-digital-designer-m-w-d-at-petco-gmbh-dog-s-love-cat-s-love-wow-pure-nature-4497946622",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "title": "Senior Designer Brand (m/w/x)",
-   "company": "Solid & Bold",
-   "location": "Salzburg, Salzburg, Österreich",
-   "posted": "2026-12-13",
-   "url": "https://at.linkedin.com/jobs/view/senior-designer-brand-m-w-x-at-solid-bold-4499596994",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Senior Technischer Zeichner (m / w / d)",
-   "company": "DO & CO AG",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/senior-technischer-zeichner-m-w-d-at-do-co-ag-4441322105",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "title": "Graphic Designer & Creative Project Manager (all genders)",
-   "company": "BORA",
-   "location": "Tirol, Österreich",
-   "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/graphic-designer-creative-project-manager-all-genders-at-bora-4498380614",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Praktikum im Bereich Marketing (m/w/d)",
-   "company": "Wabtec Corporation",
-   "location": "Schärding, Oberösterreich, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/praktikum-im-bereich-marketing-m-w-d-at-wabtec-corporation-4503474804",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Marketing & Social Media Allrounder 30-40h/Woche (m/w/d)",
-   "company": "FLIP LAB FlexCo & Co KG",
-   "location": "Völs, Tirol, Österreich",
-   "posted": "2026-12-07",
-   "url": "https://at.linkedin.com/jobs/view/marketing-social-media-allrounder-30-40h-woche-m-w-d-at-flip-lab-flexco-co-kg-4496450304",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Performance Marketing Creative Specialist (m/f/d)",
-   "company": "paper republic",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/performance-marketing-creative-specialist-m-f-d-at-paper-republic-4502132801",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Content-Ersteller",
-   "company": "Ewalia",
-   "location": "Sankt Margarethen an der Raab, Steiermark, Österreich",
-   "posted": "2026-12-15",
-   "url": "https://at.linkedin.com/jobs/view/content-ersteller-at-ewalia-4499967499",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "UI/UX-Webdesigner:in (m/w/d)",
-   "company": "Best Communication GmbH",
-   "location": "Sankt Margarethen im Burgenland, Burgenland, Österreich",
-   "posted": "2026-12-09",
-   "url": "https://at.linkedin.com/jobs/view/ui-ux-webdesigner-in-m-w-d-at-best-communication-gmbh-4498307947",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Digital Content Creation & Social Media Intern",
-   "company": "International Cultural Diversity Organization (ICDO)",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Praktikum Projektassistenz - Digitale Services mit Schwerpunkt Kommunikation",
-   "company": "Raiffeisenverband Salzburg",
-   "location": "Salzburg, Salzburg, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/praktikum-projektassistenz-digitale-services-mit-schwerpunkt-kommunikation-at-raiffeisenverband-salzburg-4502201274",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Projektmitarbeiter:in Retail Design in 5071 Wals bei Salzburg",
-   "company": "dm drogerie markt Österreich",
-   "location": "Wals-Siezenheim, Salzburg, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/projektmitarbeiter-in-retail-design-in-5071-wals-bei-salzburg-at-dm-drogerie-markt-%C3%B6sterreich-4502447243",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "title": "Marketing Allrounder & Projektmanagement (m/w/d) - Studentjob.at",
-   "company": "Jobster",
-   "location": "Gmunden, Oberösterreich, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/marketing-allrounder-projektmanagement-m-w-d-studentjob-at-at-jobster-4502380760",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-18"
-  },
-  {
    "title": "Technische:r Redakteur:in (m/w/d)",
    "company": "iDM Energiesysteme GmbH",
    "location": "Matrei in Osttirol, Tirol, Österreich",
@@ -741,6 +731,16 @@
    "source": "linkedin-at",
    "keyword": "Illustrator",
    "first_seen": "2026-12-15"
+  },
+  {
+   "title": "UX/UI Designer (all genders)",
+   "company": "win2day",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/ux-ui-designer-all-genders-at-win2day-4469428987",
+   "source": "linkedin-at",
+   "keyword": "Illustrator",
+   "first_seen": "2026-09-26"
   },
   {
    "title": "Technische:r Zeichner:in - Mechanik – Wien",
@@ -783,6 +783,16 @@
    "first_seen": "2026-12-12"
   },
   {
+   "title": "Brand Communications Managers (m/w/d)",
+   "company": "Mayrlife Altaussee",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-10",
+   "url": "https://at.linkedin.com/jobs/view/brand-communications-managers-m-w-d-at-mayrlife-altaussee-4500810284",
+   "source": "linkedin-at",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-12"
+  },
+  {
    "title": "BIM Coordinator / Junior BIM Manager",
    "company": "SSA Recruitment Mainland Europe",
    "location": "Linz (Stadt), Oberösterreich, Österreich",
@@ -801,106 +811,6 @@
    "source": "linkedin-at",
    "keyword": "3D Generalist",
    "first_seen": "2026-11-26"
-  },
-  {
-   "title": "Konstrukteur*in (m/w/d)",
-   "company": "IVM Technical Consultants",
-   "location": "Rettenbach, Steiermark, Österreich",
-   "posted": "2026-12-11",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-in-m-w-d-at-ivm-technical-consultants-4499150426",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Senior CAD Konstrukteur (m/w/d)",
-   "company": "Hirelight EB Consulting",
-   "location": "Salzburg, Salzburg, Österreich",
-   "posted": "2026-12-11",
-   "url": "https://at.linkedin.com/jobs/view/senior-cad-konstrukteur-m-w-d-at-hirelight-eb-consulting-4499146259",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Architekt:in im Holzsystembau (m/w/d)",
-   "company": "WoodRocks Bau GmbH",
-   "location": "Bregenz, Vorarlberg, Österreich",
-   "posted": "2026-12-18",
-   "url": "https://at.linkedin.com/jobs/view/architekt-in-im-holzsystembau-m-w-d-at-woodrocks-bau-gmbh-4502529962",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Statik / konstruktiver Ingenieurbau für nationale und internationale Industrie (m/w/d)",
-   "company": "BHM INGENIEURE - Engineering & Consulting GmbH",
-   "location": "Feldkirch, Vorarlberg, Österreich",
-   "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/statik-konstruktiver-ingenieurbau-f%C3%BCr-nationale-und-internationale-industrie-m-w-d-at-bhm-ingenieure-engineering-consulting-gmbh-4498378469",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Autodesk Fusion CAM Expert | $60-$120/hr Remote",
-   "company": "Remotefolio",
-   "location": "Österreich",
-   "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/autodesk-fusion-cam-expert-%2460-%24120-hr-remote-at-remotefolio-4498393159",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Aktivteilkonstrukteur Generator (m/w/d)",
-   "company": "ANDRITZ",
-   "location": "Weiz, Steiermark, Österreich",
-   "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/aktivteilkonstrukteur-generator-m-w-d-at-andritz-4500827776",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Statiker:in/Bauingenieur:in (m/w/d) als Projektleitung Tragwerksplanung",
-   "company": "ATP architekten ingenieure",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-18",
-   "url": "https://at.linkedin.com/jobs/view/statiker-in-bauingenieur-in-m-w-d-als-projektleitung-tragwerksplanung-at-atp-architects-engineers-4503951724",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "CAD-Konstrukteur:in Holzbau (m/w/d)",
-   "company": "Swietelsky AG",
-   "location": "Zwettl-Niederösterreich, Niederösterreich, Österreich",
-   "posted": "2026-12-17",
-   "url": "https://at.linkedin.com/jobs/view/cad-konstrukteur-in-holzbau-m-w-d-at-swietelsky-ag-4461742123",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "title": "DESIGN ENGINEERING M/W/D",
-   "company": "HILITECH",
-   "location": "Kindberg, Steiermark, Österreich",
-   "posted": "2026-12-16",
-   "url": "https://at.linkedin.com/jobs/view/design-engineering-m-w-d-at-hilitech-4503262949",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Konstrukteur & Fertigungsbetreuer (w/m/x)",
-   "company": "BEKO Solutions GmbH",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-fertigungsbetreuer-w-m-x-at-beko-solutions-gmbh-4500688999",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-10"
   },
   {
    "title": "PhD Thesis \"Continuous Robotic Surface Inspection Based on Surface Appearance Representation\"",
@@ -923,68 +833,218 @@
    "first_seen": "2026-10-15"
   },
   {
-   "title": "Konstrukteur (m/f/d)",
-   "company": "BRP-Rotax",
-   "location": "Gunskirchen, Oberösterreich, Österreich",
-   "posted": "2026-12-11",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-f-d-at-brp-rotax-4499100940",
+   "title": "Machine Learning Engineer, EMEA",
+   "company": "Jumio Corporation",
+   "location": "St.Pölten und Umgebung",
+   "posted": "2026-12-13",
+   "url": "https://at.linkedin.com/jobs/view/machine-learning-engineer-emea-at-jumio-corporation-4442764027",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-15"
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-11-02"
   },
   {
-   "title": "Sonderkonstrukteur:in - Technische Realisierung (M/W/D)*",
-   "company": "TGW Logistics",
-   "location": "Wels, Oberösterreich, Österreich",
-   "posted": "2026-12-08",
-   "url": "https://at.linkedin.com/jobs/view/sonderkonstrukteur-in-technische-realisierung-m-w-d-at-tgw-logistics-4417209932",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-10-10"
-  },
-  {
-   "title": "Konstrukteur m/w/d",
-   "company": "ISG Personalmanagement GmbH",
-   "location": "Kufstein, Tirol, Österreich",
-   "posted": "2026-12-14",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-d-at-isg-international-service-group-4502206895",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Konstrukteur / Techniker Holzbau (m/w/d)",
-   "company": "binderholz group",
-   "location": "Hallein, Salzburg, Österreich",
+   "title": "Bachelor Thesis - Artificial Intelligence in Microcontroller (f/m/div)",
+   "company": "Infineon Technologies",
+   "location": "Villach, Kärnten, Österreich",
    "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-techniker-holzbau-m-w-d-at-binderholz-group-4498755220",
+   "url": "https://at.linkedin.com/jobs/view/bachelor-thesis-artificial-intelligence-in-microcontroller-f-m-div-at-infineon-technologies-4384838059",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-09-26"
+  },
+  {
+   "title": "Praktikant KI in der Planung / Produktion (w/m/x)",
+   "company": "BMW Group",
+   "location": "Steyr, Oberösterreich, Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/praktikant-ki-in-der-planung-produktion-w-m-x-at-bmw-group-4494155700",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "title": "Senior/Staff Software Engineer - Heterogeneous Computing",
+   "company": "Axelera AI",
+   "location": "Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/senior-staff-software-engineer-heterogeneous-computing-at-axelera-ai-4503284381",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Senior Frontend engineer - UI focus (React, Typescript) (m/f/x)",
+   "company": "Dynatrace",
+   "location": "Linz, Oberösterreich, Österreich",
+   "posted": "2026-12-14",
+   "url": "https://at.linkedin.com/jobs/view/senior-frontend-engineer-ui-focus-react-typescript-m-f-x-at-dynatrace-4502210312",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Head of Engineering (Hands-on, Fullstack)",
+   "company": "Imagetwin",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-16",
+   "url": "https://at.linkedin.com/jobs/view/head-of-engineering-hands-on-fullstack-at-imagetwin-4501149663",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "AI Content Strategist (m/w/d)",
+   "company": "ubitec",
+   "location": "Linz, Oberösterreich, Österreich",
+   "posted": "2026-12-17",
+   "url": "https://at.linkedin.com/jobs/view/ai-content-strategist-m-w-d-at-ubitec-4502480114",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "University Assistant Post-Doc (all genders)",
+   "company": "Research Unit Water Quality Management",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-10",
+   "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-research-unit-water-quality-management-4503425639",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "AI Performance Evaluator, Film, Theatre & Animation | Spanish Language Expertise",
+   "company": "Volga Partners",
+   "location": "Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/ai-performance-evaluator-film-theatre-animation-spanish-language-expertise-at-volga-partners-4502751068",
+   "source": "linkedin-at",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "AI Performance Evaluator, Film, Theatre & Animation | French Language Expertise",
+   "company": "Volga Partners",
+   "location": "Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/ai-performance-evaluator-film-theatre-animation-french-language-expertise-at-volga-partners-4502732939",
+   "source": "linkedin-at",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Strategic Account Executive, DACH — Advertising and Video Production",
+   "company": "Higgsfield AI",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-15",
+   "url": "https://at.linkedin.com/jobs/view/strategic-account-executive-dach-%E2%80%94-advertising-and-video-production-at-higgsfield-ai-4493956120",
+   "source": "linkedin-at",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "title": "Senior Designer 3D",
+   "company": "Multilem Worldwide",
+   "location": "Azambuja, Lissabon, Portugal",
+   "posted": "2026-12-11",
+   "url": "https://pt.linkedin.com/jobs/view/senior-designer-3d-at-multilem-worldwide-4499117733",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Motion Designer 3D, Stripe Identity",
+   "company": "Stripe",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-11",
+   "url": "https://es.linkedin.com/jobs/view/motion-designer-3d-stripe-identity-at-stripe-4487503394",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-26"
+  },
+  {
+   "title": "Lead Character Artist [Tom Clancy's The Division 2]",
+   "company": "Massive Entertainment",
+   "location": "Malmö, Provinz Schonen, Schweden",
+   "posted": "2026-12-17",
+   "url": "https://se.linkedin.com/jobs/view/lead-character-artist-tom-clancy-s-the-division-2-at-massive-entertainment-4501681292",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "3D Animator",
+   "company": "Ubisoft Sofia",
+   "location": "Sofia, Sofia, Bulgarien",
+   "posted": "2026-12-15",
+   "url": "https://bg.linkedin.com/jobs/view/3d-animator-at-ubisoft-sofia-4492696671",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "title": "Renderista",
+   "company": "Proffetional Group",
+   "location": "Madrid, Autonome Gemeinschaft Madrid, Spanien",
+   "posted": "2026-12-17",
+   "url": "https://es.linkedin.com/jobs/view/renderista-at-proffetional-group-4502007324",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Infographiste développeur 3D F/H",
+   "company": "MBDA",
+   "location": "Bourges, Centre-Val de Loire, Frankreich",
+   "posted": "2026-12-13",
+   "url": "https://fr.linkedin.com/jobs/view/infographiste-d%C3%A9veloppeur-3d-f-h-at-mbda-4428877235",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-10-17"
+  },
+  {
+   "title": "Technical Artist / Animator (f/d/m)",
+   "company": "HOLOGATE",
+   "location": "München",
+   "posted": "2026-12-18",
+   "url": "https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4502520993",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "3D проектант на бижутa3D (Rhino / ZBrush)",
+   "company": "MySilver.bg",
+   "location": "Metropolregion Plowdiw",
+   "posted": "2026-12-16",
+   "url": "https://bg.linkedin.com/jobs/view/3d-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0%D0%BD%D1%82-%D0%BD%D0%B0-%D0%B1%D0%B8%D0%B6%D1%83%D1%82a3d-rhino-zbrush-at-mysilver-bg-4501156656",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Unreal Engine – Environment Artist (m/w/d)",
+   "company": "Rheinmetall",
+   "location": "Bremen",
+   "posted": "2026-12-10",
+   "url": "https://de.linkedin.com/jobs/view/unreal-engine-%E2%80%93-environment-artist-m-w-d-at-rheinmetall-4498741408",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-10"
   },
   {
-   "title": "TECHNISCHER ZEICHNER ANLAGENBAU (M/W/D)",
-   "company": "Schulz & Berger Luft- und Verfahrenstechnik GmbH",
-   "location": "Altenburg, Niederösterreich, Österreich",
-   "posted": "2026-12-10",
-   "url": "https://at.linkedin.com/jobs/view/technischer-zeichner-anlagenbau-m-w-d-at-schulz-berger-luft-und-verfahrenstechnik-gmbh-4499705124",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "title": "Konstrukteur - Mechanik (w/m/d)",
-   "company": "Hitachi Rail",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-11",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-mechanik-w-m-d-at-hitachi-rail-4499160222",
-   "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-19"
+   "title": "Motion Designer:in 2D & 3D (all gender)",
+   "company": "btf GmbH",
+   "location": "Köln",
+   "posted": "2026-12-15",
+   "url": "https://de.linkedin.com/jobs/view/motion-designer-in-2d-3d-all-gender-at-btf-gmbh-4500705476",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Software Tester / Game Development (w/m/x)",
-   "snippet": "Einblicke Software Tester / Game Development (w/m/x) NOVOMATIC AG vor 3 Tagen veröffentlicht Gumpoldskirchen Vollzeit ab 50.000 € jährlich Manuelle Tests an Spielen für funktionale und nicht-funktionale Anforderungen durchführen. ISTQB-Zertifizierung von Vorteil. Marktkonformes Gehalt. Mehr anzeigen Merken",
+   "snippet": "Einblicke Software Tester / Game Development (w/m/x) NOVOMATIC AG vor 4 Tagen veröffentlicht Gumpoldskirchen Vollzeit ab 50.000 € jährlich Manuelle Tests an Spielen für funktionale und nicht-funktionale Anforderungen durchführen. ISTQB-Zertifizierung von Vorteil. Marktkonformes Gehalt. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7829012",
    "source": "karriere.at",
    "keyword": "Game Artist",
@@ -992,23 +1052,15 @@
   },
   {
    "title": "Projektkoordinator 707 Games (w/m/x)",
-   "snippet": "Einblicke Projektkoordinator 707 Games (w/m/x) NOVOMATIC AG vor 5 Tagen veröffentlicht Gumpoldskirchen Vollzeit Homeoffice ab 48.000 € jährlich Koordination der Entwicklung von Casino-Spielen auf verschiedenen Plattformen. Erforderlich sind ausgezeichnete Deutsch- und Englischkenntnisse. Bietet flexible Arbeitszeiten und Home Office. Mehr anzeigen Merken",
+   "snippet": "Einblicke Projektkoordinator 707 Games (w/m/x) NOVOMATIC AG vor 6 Tagen veröffentlicht Gumpoldskirchen Vollzeit Homeoffice ab 48.000 € jährlich Koordination der Entwicklung von Casino-Spielen auf verschiedenen Plattformen. Erforderlich sind ausgezeichnete Deutsch- und Englischkenntnisse. Bietet flexible Arbeitszeiten und Home Office. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7916204",
    "source": "karriere.at",
    "keyword": "Game Artist",
    "first_seen": "2026-11-27"
   },
   {
-   "title": "Schnittmacher (m/w/d)",
-   "snippet": "Einblicke Schnittmacher (m/w/d) TEXPORT Handelsgesellschaft m.b.H. vor 6 Tagen veröffentlichtGesponsert Salzburg (Stadt) Vollzeit Homeoffice ab 2.535 € monatlich Merken",
-   "url": "https://www.karriere.at/jobs/7870078",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-09-26"
-  },
-  {
    "title": "Expert Trends & Collections (m/w/d)",
-   "snippet": "Expert Trends & Collections (m/w/d) MAM Baby Österreich vor 1 Tagen veröffentlicht Wien Vollzeit, Teilzeit Verantwortung für den globalen Kollektionsprozess von der Trendanalyse bis zur Markteinführung und Entwicklung von Farben und Mustern. Vorausgesetzt wird ein abgeschlossenes Studium in Design sowie sehr gute Kenntnisse in Adobe Illustrator und InDesign. Profitieren Sie von der Zusammenarbeit ",
+   "snippet": "Expert Trends & Collections (m/w/d) MAM Baby Österreich vor 2 Tagen veröffentlicht Wien Vollzeit, Teilzeit Verantwortung für den globalen Kollektionsprozess von der Trendanalyse bis zur Markteinführung und Entwicklung von Farben und Mustern. Vorausgesetzt wird ein abgeschlossenes Studium in Design sowie sehr gute Kenntnisse in Adobe Illustrator und InDesign. Profitieren Sie von der Zusammenarbeit ",
    "url": "https://www.karriere.at/jobs/10042476",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1016,15 +1068,23 @@
   },
   {
    "title": "Social Media Manager:in & Content Creator (m/w/d)",
-   "snippet": "Social Media Manager:in & Content Creator (m/w/d) Forum für medizinische Fortbildung - FomF GmbH vor 3 Tagen veröffentlicht Baden Vollzeit Homeoffice ab 2.600 € monatlich Erstellung von Social-Media-Texten und Content-Produktion. Fundierte Erfahrung im Social-Media-Management und sicherer Umgang mit der Adobe Creative Suite sind erforderlich. Bietet Homeoffice und zusätzliche Urlaubstage. Mehr anz",
+   "snippet": "Social Media Manager:in & Content Creator (m/w/d) Forum für medizinische Fortbildung - FomF GmbH vor 4 Tagen veröffentlicht Baden Vollzeit Homeoffice ab 2.600 € monatlich Erstellung von Social-Media-Texten und Content-Produktion. Fundierte Erfahrung im Social-Media-Management und sicherer Umgang mit der Adobe Creative Suite sind erforderlich. Bietet Homeoffice und zusätzliche Urlaubstage. Mehr anz",
    "url": "https://www.karriere.at/jobs/10037458",
    "source": "karriere.at",
    "keyword": "Illustrator",
    "first_seen": "2026-10-30"
   },
   {
+   "title": "Mediengestalter:in",
+   "snippet": "Mediengestalter:in Stadt Graz - Personalamt Heute veröffentlicht Graz Vollzeit Homeoffice ab 3.178 € monatlich Gestalten Sie Print- und Digitalmedien mit Schwerpunkt Editorial Design und entwickeln Sie Infografiken sowie Präsentationen. Vorausgesetzt wird eine abgeschlossene Ausbildung im Grafikdesign. Profitieren Sie von flexiblen Arbeitszeiten und kostenloser Weiterbildung. Mehr anzeigen Merken",
+   "url": "https://www.karriere.at/jobs/7928867",
+   "source": "karriere.at",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Marketing & Grafikdesign Assistenz (w/m/d) | Teilzeit",
-   "snippet": "Einblicke Marketing & Grafikdesign Assistenz (w/m/d) | Teilzeit MPG GmbH Heute veröffentlicht Graz Teilzeit ab 33.068 € jährlich Merken",
+   "snippet": "Einblicke Marketing & Grafikdesign Assistenz (w/m/d) | Teilzeit MPG GmbH Gestern veröffentlicht Graz Teilzeit ab 33.068 € jährlich Merken",
    "url": "https://www.karriere.at/jobs/7918040",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1032,7 +1092,7 @@
   },
   {
    "title": "Senior Product Developer Jersey & Sweat",
-   "snippet": "Senior Product Developer Jersey & Sweat AlphaTauri GmbH Gestern veröffentlicht Elsbethen Vollzeit Homeoffice ab 2.509 € monatlich Produktentwicklung für Jersey und Sweat, inklusive Passform, Grafik und Dokumentation. Mindestens 3 Jahre Erfahrung in Produktentwicklung für Sportswear. Möglichkeit zur Optimierung von Kosten und Qualität. Mehr anzeigen Merken",
+   "snippet": "Senior Product Developer Jersey & Sweat AlphaTauri GmbH vor 2 Tagen veröffentlicht Elsbethen Vollzeit Homeoffice ab 2.509 € monatlich Produktentwicklung für Jersey und Sweat, inklusive Passform, Grafik und Dokumentation. Mindestens 3 Jahre Erfahrung in Produktentwicklung für Sportswear. Möglichkeit zur Optimierung von Kosten und Qualität. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7903267",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1040,7 +1100,7 @@
   },
   {
    "title": "Marketing & PR ab 30h/Woche",
-   "snippet": "Einblicke Marketing & PR ab 30h/Woche NEXUS ELASTOMER MOLDS GMBH Gestern veröffentlicht Eberstalzell Teilzeit ab 3.109,21 € monatlich Entwicklung visueller Identitäten und Contentmanagement für digitale Kanäle, soziale Medien, Print und Veranstaltungen. Mindestens 3 Jahre Erfahrung in Kommunikation & Marketing mit Schwerpunkt Grafik. Sehr gute Deutsch- und Englischkenntnisse. Eigenverantwortliche ",
+   "snippet": "Einblicke Marketing & PR ab 30h/Woche NEXUS ELASTOMER MOLDS GMBH vor 2 Tagen veröffentlicht Eberstalzell Teilzeit ab 3.109,21 € monatlich Entwicklung visueller Identitäten und Contentmanagement für digitale Kanäle, soziale Medien, Print und Veranstaltungen. Mindestens 3 Jahre Erfahrung in Kommunikation & Marketing mit Schwerpunkt Grafik. Sehr gute Deutsch- und Englischkenntnisse. Eigenverantwortli",
    "url": "https://www.karriere.at/jobs/10040884",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1048,7 +1108,7 @@
   },
   {
    "title": "Grafiker & Designer für Security-Produkte (all genders)",
-   "snippet": "Grafiker & Designer für Security-Produkte (all genders) Hueck Folien GmbH Gestern veröffentlicht Baumgartenberg Vollzeit, Teilzeit Homeoffice ab 3.500 € monatlich Entwurf repräsentativer Produkt-Designs, u.a. für Sicherheitsmerkmale von Banknoten. Kreative Gestaltung neuer Designs und Hologramme. Fundierte Kenntnisse in Adobe Illustrator, Photoshop, InDesign und Acrobat. Sicherer und langfristiger",
+   "snippet": "Grafiker & Designer für Security-Produkte (all genders) Hueck Folien GmbH vor 2 Tagen veröffentlicht Baumgartenberg Vollzeit, Teilzeit Homeoffice ab 3.500 € monatlich Entwurf repräsentativer Produkt-Designs, u.a. für Sicherheitsmerkmale von Banknoten. Kreative Gestaltung neuer Designs und Hologramme. Fundierte Kenntnisse in Adobe Illustrator, Photoshop, InDesign und Acrobat. Sicherer und langfrist",
    "url": "https://www.karriere.at/jobs/10038787",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1056,7 +1116,7 @@
   },
   {
    "title": "Mitarbeiter (m/w/d) Produktentwicklung & Produktionsbegleitung",
-   "snippet": "Einblicke Mitarbeiter (m/w/d) Produktentwicklung & Produktionsbegleitung Scoot & Ride Vertriebs GmbH vor 1 Tagen veröffentlicht Grieskirchen, Linz Vollzeit Homeoffice Erstellung von 3D-Modellen, technischen Mechanismen und CAD-Ausarbeitungen für den Werkzeugbau mit Schwerpunkt Kunststoffspritzguss. Voraussetzung sind sehr gute 3D-CAD-Kenntnisse in Freiform-Modellierung. Geboten werden flexible Arb",
+   "snippet": "Einblicke Mitarbeiter (m/w/d) Produktentwicklung & Produktionsbegleitung Scoot & Ride Vertriebs GmbH vor 2 Tagen veröffentlicht Grieskirchen, Linz Vollzeit Homeoffice Erstellung von 3D-Modellen, technischen Mechanismen und CAD-Ausarbeitungen für den Werkzeugbau mit Schwerpunkt Kunststoffspritzguss. Voraussetzung sind sehr gute 3D-CAD-Kenntnisse in Freiform-Modellierung. Geboten werden flexible Arb",
    "url": "https://www.karriere.at/jobs/10042488",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1064,7 +1124,7 @@
   },
   {
    "title": "Specialist Graphic Design & Artwork Management (m/w/d)",
-   "snippet": "Specialist Graphic Design & Artwork Management (m/w/d) MAM Baby Österreich vor 1 Tagen veröffentlicht Wien Vollzeit, Teilzeit Homeoffice ab 3.491,99 € monatlich Umsetzung internationaler Artwork- und Layout-Anforderungen sowie Steuerung von Marktadaptionen. Vorausgesetzt werden mehrjährige Berufserfahrung im Graphic Design oder Artwork Management sowie sehr gute Kenntnisse in Adobe InDesign und Il",
+   "snippet": "Specialist Graphic Design & Artwork Management (m/w/d) MAM Baby Österreich vor 2 Tagen veröffentlicht Wien Vollzeit, Teilzeit Homeoffice ab 3.491,99 € monatlich Umsetzung internationaler Artwork- und Layout-Anforderungen sowie Steuerung von Marktadaptionen. Vorausgesetzt werden mehrjährige Berufserfahrung im Graphic Design oder Artwork Management sowie sehr gute Kenntnisse in Adobe InDesign und Il",
    "url": "https://www.karriere.at/jobs/10042477",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1072,7 +1132,7 @@
   },
   {
    "title": "Marketing Koordinator:in",
-   "snippet": "Marketing Koordinator:in Raiffeisen in Tirol vor 3 Tagen veröffentlicht Reutte, Zams Vollzeit, Teilzeit ab 42.000 € jährlich Steuerung von Content, grafische Gestaltung von Marketingmaterialien, Website-Pflege sowie Organisation von Kampagnen und Events. Voraussetzung sind sichere Kenntnisse in Adobe InDesign, Photoshop, Illustrator und Canva. Geboten wird eine langfristige Perspektive mit flexibl",
+   "snippet": "Marketing Koordinator:in Raiffeisen in Tirol vor 4 Tagen veröffentlicht Reutte, Zams Vollzeit, Teilzeit ab 42.000 € jährlich Steuerung von Content, grafische Gestaltung von Marketingmaterialien, Website-Pflege sowie Organisation von Kampagnen und Events. Voraussetzung sind sichere Kenntnisse in Adobe InDesign, Photoshop, Illustrator und Canva. Geboten wird eine langfristige Perspektive mit flexibl",
    "url": "https://www.karriere.at/jobs/7927151",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1080,7 +1140,7 @@
   },
   {
    "title": "PMI Internship Program - Praktikum Brand & Activation Oral Smokeless (m/w/d)",
-   "snippet": "Einblicke Videos PMI Internship Program - Praktikum Brand & Activation Oral Smokeless (m/w/d) Philip Morris Austria GmbH vor 4 Tagen veröffentlicht Wien Praktika Unterstützung bei der Orchestrierung von Markeninhalten und Weiterentwicklung der Oral Smokeless Kategorie. Beherrschung von Deutsch und Englisch (C1) ist erforderlich. Möglichkeit zur persönlichen und fachlichen Weiterentwicklung. Mehr a",
+   "snippet": "Einblicke Videos PMI Internship Program - Praktikum Brand & Activation Oral Smokeless (m/w/d) Philip Morris Austria GmbH vor 5 Tagen veröffentlicht Wien Praktika Unterstützung bei der Orchestrierung von Markeninhalten und Weiterentwicklung der Oral Smokeless Kategorie. Beherrschung von Deutsch und Englisch (C1) ist erforderlich. Möglichkeit zur persönlichen und fachlichen Weiterentwicklung. Mehr a",
    "url": "https://www.karriere.at/jobs/10039290",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1088,11 +1148,19 @@
   },
   {
    "title": "Interior Designer (m/w/d)",
-   "snippet": "Einblicke Interior Designer (m/w/d) Lichtprojekt Aigner & Wöber GmbH vor 5 Tagen veröffentlicht Linz Vollzeit ab 37.800 € jährlich Kundenberatung im Schauraum, Erstellung von Lichtkonzepten und individuelle Lösungen. Abgeschlossene Ausbildung Innenraumgestaltung, Erfahrung mit AutoCAD & Adobe Illustrator. Selbstständige Aufgabe mit abwechslungsreichen Tätigkeiten. Mehr anzeigen Merken",
+   "snippet": "Einblicke Interior Designer (m/w/d) Lichtprojekt Aigner & Wöber GmbH vor 6 Tagen veröffentlicht Linz Vollzeit ab 37.800 € jährlich Kundenberatung im Schauraum, Erstellung von Lichtkonzepten und individuelle Lösungen. Abgeschlossene Ausbildung Innenraumgestaltung, Erfahrung mit AutoCAD & Adobe Illustrator. Selbstständige Aufgabe mit abwechslungsreichen Tätigkeiten. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/10039273",
    "source": "karriere.at",
    "keyword": "Illustrator",
    "first_seen": "2026-11-17"
+  },
+  {
+   "title": "Schnittmacher (m/w/d)",
+   "snippet": "Einblicke Schnittmacher (m/w/d) TEXPORT Handelsgesellschaft m.b.H. vor 7 Tagen veröffentlicht Salzburg (Stadt) Vollzeit Homeoffice ab 2.535 € monatlich Merken",
+   "url": "https://www.karriere.at/jobs/7870078",
+   "source": "karriere.at",
+   "keyword": "Illustrator",
+   "first_seen": "2026-09-26"
   },
   {
    "title": "Grafikdesigner Digitale Medien (m/w/d)",
@@ -1111,16 +1179,8 @@
    "first_seen": "2026-11-25"
   },
   {
-   "title": "Team Assistant - Global Motorsports",
-   "snippet": "Einblicke Team Assistant - Global Motorsports Red Bull Heute veröffentlicht Fuschl Vollzeit Homeoffice ab 2.334 € monatlich Merken",
-   "url": "https://www.karriere.at/jobs/7912133",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-14"
-  },
-  {
    "title": "(Junior) Konstrukteur:in 3D-Anlagen- und Rohrleitungsplanung",
-   "snippet": "Einblicke (Junior) Konstrukteur:in 3D-Anlagen- und Rohrleitungsplanung Zaunergroup vor 2 Tagen veröffentlicht Wallern an der Trattnach Vollzeit Homeoffice 3.000 € – 3.500 € monatlich Mitarbeit bei der 3D-Anlagen- und Rohrleitungsplanung, Erstellung von Plänen und Stücklisten. Technische Ausbildung erforderlich. Erste CAD-Kenntnisse von Vorteil. Weiterbildung und flexible Arbeitszeiten werden gebot",
+   "snippet": "Einblicke (Junior) Konstrukteur:in 3D-Anlagen- und Rohrleitungsplanung Zaunergroup vor 3 Tagen veröffentlicht Wallern an der Trattnach Vollzeit Homeoffice 3.000 € – 3.500 € monatlich Mitarbeit bei der 3D-Anlagen- und Rohrleitungsplanung, Erstellung von Plänen und Stücklisten. Technische Ausbildung erforderlich. Erste CAD-Kenntnisse von Vorteil. Weiterbildung und flexible Arbeitszeiten werden gebot",
    "url": "https://www.karriere.at/jobs/7871194",
    "source": "karriere.at",
    "keyword": "3D Generalist",
@@ -1128,7 +1188,7 @@
   },
   {
    "title": "CAQ-Prüfplanersteller (m/w/d)",
-   "snippet": "Einblicke CAQ-Prüfplanersteller (m/w/d) Schoeller-Bleckmann Precision Technology GmbH Heute veröffentlicht Ternitz Vollzeit ab 3.467 € monatlich Erstellung und Freigabe von CAQ-Prüfplänen, Einpflegen von Prüfnummern, Entwicklung von Prüfstrategien. Voraussetzung: Gute Kenntnisse in CAQ (Computer-Aided Quality). Angebot: Langfristiges Beschäftigungsverhältnis. Mehr anzeigen Merken",
+   "snippet": "Einblicke CAQ-Prüfplanersteller (m/w/d) Schoeller-Bleckmann Precision Technology GmbH Gestern veröffentlicht Ternitz Vollzeit ab 3.467 € monatlich Erstellung und Freigabe von CAQ-Prüfplänen, Einpflegen von Prüfnummern, Entwicklung von Prüfstrategien. Voraussetzung: Gute Kenntnisse in CAQ (Computer-Aided Quality). Angebot: Langfristiges Beschäftigungsverhältnis. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/10037766",
    "source": "karriere.at",
    "keyword": "3D Generalist",
@@ -1136,7 +1196,7 @@
   },
   {
    "title": "Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen",
-   "snippet": "Einblicke Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen EQUANS Kältetechnik GmbH vor 4 Tagen veröffentlicht Lauterach Vollzeit Homeoffice ab 3.009,80 € monatlich Konstruktion von Kältemaschinen und Wärmepumpen, Erstellung von 3D-Konstruktionen und technischen Berechnungen. Sicherer Umgang mit CAD-Software (Inventor, AutoCAD) erforderlich. Umfassende Einarbeitung und Weiterbildungsmöglic",
+   "snippet": "Einblicke Konstrukteur (m/w/x) für Kältemaschinen und Wärmpepumpen EQUANS Kältetechnik GmbH vor 5 Tagen veröffentlicht Lauterach Vollzeit Homeoffice ab 3.009,80 € monatlich Konstruktion von Kältemaschinen und Wärmepumpen, Erstellung von 3D-Konstruktionen und technischen Berechnungen. Sicherer Umgang mit CAD-Software (Inventor, AutoCAD) erforderlich. Umfassende Einarbeitung und Weiterbildungsmöglic",
    "url": "https://www.karriere.at/jobs/7916966",
    "source": "karriere.at",
    "keyword": "3D Generalist",
@@ -1144,7 +1204,7 @@
   },
   {
    "title": "Head of IT & Platform Operations (m/f/d)",
-   "snippet": "Head of IT & Platform Operations (m/f/d) Tito & Friends Dienstleistungs GmbH Heute veröffentlicht Wien Vollzeit Homeoffice 80.000 € – 95.000 € jährlich Führen Sie IT- und Plattformbetrieb zusammen. Sie sind verantwortlich für AWS, Kubernetes, Linux und Microsoft 365. Mindestens 6 Jahre Erfahrung in Infrastruktur & Operations, davon 3+ Jahre Führung. Sie erhalten ein echtes Mandat zur Gestaltung. M",
+   "snippet": "Head of IT & Platform Operations (m/f/d) Tito & Friends Dienstleistungs GmbH Gestern veröffentlicht Wien Vollzeit Homeoffice 80.000 € – 95.000 € jährlich Führen Sie IT- und Plattformbetrieb zusammen. Sie sind verantwortlich für AWS, Kubernetes, Linux und Microsoft 365. Mindestens 6 Jahre Erfahrung in Infrastruktur & Operations, davon 3+ Jahre Führung. Sie erhalten ein echtes Mandat zur Gestaltung.",
    "url": "https://www.karriere.at/jobs/10037087",
    "source": "karriere.at",
    "keyword": "Virtual Production",
@@ -1152,7 +1212,7 @@
   },
   {
    "title": "Assistant to the Board*",
-   "snippet": "Assistant to the Board* KTM AG vor 3 Tagen veröffentlicht Mattighofen Vollzeit Homeoffice ab 54.359,08 € jährlich Unterstützung des Vorstands bei Organisation und Administration. Verwaltung komplexer Kalender und Reiseplanung. Fließende Englischkenntnisse erforderlich. Flexible Arbeitszeitmodelle und Homeoffice-Möglichkeit. Mehr anzeigen Merken",
+   "snippet": "Assistant to the Board* KTM AG vor 4 Tagen veröffentlicht Mattighofen Vollzeit Homeoffice ab 54.359,08 € jährlich Unterstützung des Vorstands bei Organisation und Administration. Verwaltung komplexer Kalender und Reiseplanung. Fließende Englischkenntnisse erforderlich. Flexible Arbeitszeitmodelle und Homeoffice-Möglichkeit. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7907165",
    "source": "karriere.at",
    "keyword": "Virtual Production",
@@ -1160,7 +1220,7 @@
   },
   {
    "title": "Landscape Architect / 3D Visualization Specialist (w/m/d), Österreich",
-   "snippet": "Landscape Architect / 3D Visualization Specialist (w/m/d), Österreich KOMPAN Austria GmbH Heute veröffentlichtGesponsert Wien und Umgebung Vollzeit 45.000 € – 55.000 € jährlich Erstellung professioneller 2D- und 3D-Planungen sowie Visualisierungen für Spiel-, Sport- und Bewegungsräume. Erfordert sehr gute Fähigkeiten in 2D- und 3D-Planung und Visualisierung. Bietet hohe Eigenverantwortung und Gest",
+   "snippet": "Landscape Architect / 3D Visualization Specialist (w/m/d), Österreich KOMPAN Austria GmbH Gestern veröffentlichtGesponsert Wien und Umgebung Vollzeit 45.000 € – 55.000 € jährlich Erstellung professioneller 2D- und 3D-Planungen sowie Visualisierungen für Spiel-, Sport- und Bewegungsräume. Erfordert sehr gute Fähigkeiten in 2D- und 3D-Planung und Visualisierung. Bietet hohe Eigenverantwortung und Ge",
    "url": "https://www.karriere.at/jobs/10039104",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1168,7 +1228,7 @@
   },
   {
    "title": "Produktionsmitarbeiter 3D-Druck (w/m/d)",
-   "snippet": "Einblicke Produktionsmitarbeiter 3D-Druck (w/m/d) Pankl Racing Systems AG Heute veröffentlichtGesponsert Kapfenberg Vollzeit ab 3.009,80 € monatlich Merken",
+   "snippet": "Einblicke Produktionsmitarbeiter 3D-Druck (w/m/d) Pankl Racing Systems AG Gestern veröffentlicht Kapfenberg Vollzeit ab 3.009,80 € monatlich Merken",
    "url": "https://www.karriere.at/jobs/7901476",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1176,7 +1236,7 @@
   },
   {
    "title": "Lehrlinge Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrlinge Einrichtungsberater (m/w/d) XXXLutz KG Heute veröffentlicht Spittal an der Drau Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Erforderlich ist Freude am Umgang mit Menschen. Bietet Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
+   "snippet": "Einblicke Videos Lehrlinge Einrichtungsberater (m/w/d) XXXLutz KG Gestern veröffentlicht Spittal an der Drau Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Erforderlich ist Freude am Umgang mit Menschen. Bietet Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7864621",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1184,7 +1244,7 @@
   },
   {
    "title": "Creative Marketing Manager (m/w/d)",
-   "snippet": "Creative Marketing Manager (m/w/d) Plaspack Netze GmbH Heute veröffentlicht Schwanenstadt Vollzeit 1.900 € – 4.000 € monatlich Konzeption, Gestaltung und Umsetzung von Printmaterialien und internationalen Werbekampagnen. Mehrjährige Berufserfahrung in Grafikdesign oder Marketing. Einsatz moderner KI-Tools. Eigenverantwortliches Arbeiten mit Raum für eigene Ideen. Mehr anzeigen Merken",
+   "snippet": "Creative Marketing Manager (m/w/d) Plaspack Netze GmbH Gestern veröffentlicht Schwanenstadt Vollzeit 1.900 € – 4.000 € monatlich Konzeption, Gestaltung und Umsetzung von Printmaterialien und internationalen Werbekampagnen. Mehrjährige Berufserfahrung in Grafikdesign oder Marketing. Einsatz moderner KI-Tools. Eigenverantwortliches Arbeiten mit Raum für eigene Ideen. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/10038461",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1192,7 +1252,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG Gestern veröffentlicht Spittal Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Erwerb von Fachkenntnissen über Möbel, Materialien, Farben und Trends. Freude am Umgang mit Menschen ist erforderlich. Bietet spannende Lehre mit moderner Technik und Karrierechancen. Me",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 2 Tagen veröffentlicht Spittal Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Erwerb von Fachkenntnissen über Möbel, Materialien, Farben und Trends. Freude am Umgang mit Menschen ist erforderlich. Bietet spannende Lehre mit moderner Technik und Karrierechancen",
    "url": "https://www.karriere.at/jobs/7918610",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1200,7 +1260,7 @@
   },
   {
    "title": "CMF Designer (f/m/d)",
-   "snippet": "CMF Designer (f/m/d) woom GmbH Gestern veröffentlicht Wien Vollzeit ab 3.800 € monatlich Entwickeln Sie CMF-Vorschläge, erstellen Sie Design-Narrative und Spezifikationen. Mindestens 3 Jahre CMF-Erfahrung. Möglichkeit zur Weiterentwicklung von Materialien und Farben. Mehr anzeigen Merken",
+   "snippet": "CMF Designer (f/m/d) woom GmbH vor 2 Tagen veröffentlicht Wien Vollzeit ab 3.800 € monatlich Entwickeln Sie CMF-Vorschläge, erstellen Sie Design-Narrative und Spezifikationen. Mindestens 3 Jahre CMF-Erfahrung. Möglichkeit zur Weiterentwicklung von Materialien und Farben. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/10040916",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1208,7 +1268,7 @@
   },
   {
    "title": "Model Mechanical Designer (m/f/d)",
-   "snippet": "Einblicke Videos Model Mechanical Designer (m/f/d) ANDRITZ vor 2 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.117,04 € monatlich Konstruktion hydraulischer Modelle und Bauteile für Prüfstände mit 3D-CAD-Systemen sowie Erstellung fertigungsgerechter Zeichnungen und technischer Dokumentation. Vorausgesetzt wird eine abgeschlossene Ausbildung im Bereich Konstruktion oder Maschinenbau sowie Beru",
+   "snippet": "Einblicke Videos Model Mechanical Designer (m/f/d) ANDRITZ vor 3 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.117,04 € monatlich Konstruktion hydraulischer Modelle und Bauteile für Prüfstände mit 3D-CAD-Systemen sowie Erstellung fertigungsgerechter Zeichnungen und technischer Dokumentation. Vorausgesetzt wird eine abgeschlossene Ausbildung im Bereich Konstruktion oder Maschinenbau sowie Beru",
    "url": "https://www.karriere.at/jobs/7928573",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1216,7 +1276,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 2 Tagen veröffentlicht Going Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Fachkenntnisse über Möbel, Materialien, Farben und Trends sind erforderlich. Bietet Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 3 Tagen veröffentlicht Going Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software, Kundenberatung und Entwicklung individueller Lösungen. Fachkenntnisse über Möbel, Materialien, Farben und Trends sind erforderlich. Bietet Lehre mit moderner Technik und Karrierechancen. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7909595",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1224,7 +1284,7 @@
   },
   {
    "title": "Video & Motion Designer - mit KI Kompetenz (m/w/d)",
-   "snippet": "Einblicke Video & Motion Designer - mit KI Kompetenz (m/w/d) AD Consult GmbH vor 4 Tagen veröffentlicht Wien 1. Bezirk (Innere Stadt) Vollzeit ab 55.000 € jährlich Erstellung von Videos für verschiedene Kanäle, inklusive KI-Tools. Mindestens 3 Jahre Erfahrung in Videoproduktion und sicherer Umgang mit Adobe Premiere Pro und After Effects sind erforderlich. Eigenverantwortliche Position mit kreativ",
+   "snippet": "Einblicke Video & Motion Designer - mit KI Kompetenz (m/w/d) AD Consult GmbH vor 5 Tagen veröffentlicht Wien 1. Bezirk (Innere Stadt) Vollzeit ab 55.000 € jährlich Erstellung von Videos für verschiedene Kanäle, inklusive KI-Tools. Mindestens 3 Jahre Erfahrung in Videoproduktion und sicherer Umgang mit Adobe Premiere Pro und After Effects sind erforderlich. Eigenverantwortliche Position mit kreativ",
    "url": "https://www.karriere.at/jobs/10041363",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1232,7 +1292,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 5 Tagen veröffentlicht Wien 3. Bezirk (Landstraße) Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software, Kundenberatung sowie Entwicklung individueller Lösungen. Voraussetzung ist Interesse am Einrichten und Gestalten. Geboten wird die Arbeit mit moderner Technik in Planung und Organisation sowie persönliche Bet",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 6 Tagen veröffentlicht Wien 3. Bezirk (Landstraße) Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software, Kundenberatung sowie Entwicklung individueller Lösungen. Voraussetzung ist Interesse am Einrichten und Gestalten. Geboten wird die Arbeit mit moderner Technik in Planung und Organisation sowie persönliche Bet",
    "url": "https://www.karriere.at/jobs/7924718",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1240,7 +1300,7 @@
   },
   {
    "title": "Software Entwickler:in (w/m/d)",
-   "snippet": "Software Entwickler:in (w/m/d) PREFA Aluminiumprodukte Gesellschaft m.b.H. vor 5 Tagen veröffentlicht Lilienfeld Vollzeit ab 3.010 € monatlich Entwicklung von Rhinoceros-3D-Plugins in C# und Webentwicklung mit Angular. Vorausgesetzt werden gute Kenntnisse in C#, Python oder JavaScript sowie eine abgeschlossene Ausbildung im IT-Bereich. Geboten werden flexible Arbeitszeiten, Weiterbildungen und ein",
+   "snippet": "Software Entwickler:in (w/m/d) PREFA Aluminiumprodukte Gesellschaft m.b.H. vor 6 Tagen veröffentlicht Lilienfeld Vollzeit ab 3.010 € monatlich Entwicklung von Rhinoceros-3D-Plugins in C# und Webentwicklung mit Angular. Vorausgesetzt werden gute Kenntnisse in C#, Python oder JavaScript sowie eine abgeschlossene Ausbildung im IT-Bereich. Geboten werden flexible Arbeitszeiten, Weiterbildungen und ein",
    "url": "https://www.karriere.at/jobs/10041935",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1272,7 +1332,7 @@
   },
   {
    "title": "Mathematiker in der Spieleentwicklung (w/m/x)",
-   "snippet": "Einblicke Mathematiker in der Spieleentwicklung (w/m/x) NOVOMATIC AG vor 5 Tagen veröffentlicht Gumpoldskirchen Vollzeit Homeoffice ab 52.000 € jährlich Modellierung von Spielkonzepten in Excel/VBA und KI-Tools. Analyse von Software-Implementierungen. Sehr gute Kenntnisse in Excel, Visual Basic, Python oder C++. Flexible Arbeitszeiten und Home Office. Mehr anzeigen Merken",
+   "snippet": "Einblicke Mathematiker in der Spieleentwicklung (w/m/x) NOVOMATIC AG vor 6 Tagen veröffentlicht Gumpoldskirchen Vollzeit Homeoffice ab 52.000 € jährlich Modellierung von Spielkonzepten in Excel/VBA und KI-Tools. Analyse von Software-Implementierungen. Sehr gute Kenntnisse in Excel, Visual Basic, Python oder C++. Flexible Arbeitszeiten und Home Office. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7916201",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1280,7 +1340,7 @@
   },
   {
    "title": "Software Engineer - Game Mathematics (f/m/d)",
-   "snippet": "Einblicke Software Engineer - Game Mathematics (f/m/d) Greentube GmbH Heute veröffentlicht Wien Vollzeit Homeoffice ab 46.000 € jährlich Überprüfung mathematischer Implementierungen auf Codequalität, Performance und Exploits. 3+ Jahre Erfahrung in Softwareentwicklung mit C#. Flexible Arbeitszeiten und Weiterbildungsbudget. Mehr anzeigen Merken",
+   "snippet": "Einblicke Software Engineer - Game Mathematics (f/m/d) Greentube GmbH Gestern veröffentlicht Wien Vollzeit Homeoffice ab 46.000 € jährlich Überprüfung mathematischer Implementierungen auf Codequalität, Performance und Exploits. 3+ Jahre Erfahrung in Softwareentwicklung mit C#. Flexible Arbeitszeiten und Weiterbildungsbudget. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7903690",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1288,7 +1348,7 @@
   },
   {
    "title": "Intern Game Studio AT (f/m/d)",
-   "snippet": "Einblicke Intern Game Studio AT (f/m/d) Greentube GmbH Heute veröffentlicht Wien Praktika 1.280 € monatlich Erstellung von Game Design Dokumenten, Marktanalyse und Präsentation von Ergebnissen. Sehr gute Englischkenntnisse sind erforderlich. Bietet flexible Arbeitszeiten und ein Schulungsbudget. Mehr anzeigen Merken",
+   "snippet": "Einblicke Intern Game Studio AT (f/m/d) Greentube GmbH Gestern veröffentlicht Wien Praktika 1.280 € monatlich Erstellung von Game Design Dokumenten, Marktanalyse und Präsentation von Ergebnissen. Sehr gute Englischkenntnisse sind erforderlich. Bietet flexible Arbeitszeiten und ein Schulungsbudget. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7918529",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1296,15 +1356,23 @@
   },
   {
    "title": "Software Engineer - Mathematics (f/m/d)",
-   "snippet": "Einblicke Software Engineer - Mathematics (f/m/d) Greentube GmbH vor 6 Tagen veröffentlicht Wien Vollzeit Homeoffice ab 46.000 € jährlich Reviewen Sie mathematische Implementierungen und entwickeln Sie Server-Side SDKs für Automatenspiele. Vorausgesetzt werden 3+ Jahre Erfahrung in der Softwareentwicklung mit C#. Profitieren Sie von flexiblen Arbeitszeiten, einem Weiterbildungsbudget und gesundhei",
+   "snippet": "Einblicke Software Engineer - Mathematics (f/m/d) Greentube GmbH vor 7 Tagen veröffentlicht Wien Vollzeit Homeoffice ab 46.000 € jährlich Reviewen Sie mathematische Implementierungen und entwickeln Sie Server-Side SDKs für Automatenspiele. Vorausgesetzt werden 3+ Jahre Erfahrung in der Softwareentwicklung mit C#. Profitieren Sie von flexiblen Arbeitszeiten, einem Weiterbildungsbudget und gesundhei",
    "url": "https://www.karriere.at/jobs/7924001",
    "source": "karriere.at",
    "keyword": "Game Design",
    "first_seen": "2026-12-14"
   },
   {
+   "title": "Internship - System Application Engineer (f/m/div)",
+   "snippet": "Internship - System Application Engineer (f/m/div) Infineon Technologies Austria AG Heute veröffentlicht Villach Praktika Merken",
+   "url": "https://www.karriere.at/jobs/7929431",
+   "source": "karriere.at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Staff Engineer Analog Layout (f/m/dv)",
-   "snippet": "Staff Engineer Analog Layout (f/m/dv) Infineon Technologies Austria AG vor 1 Tagen veröffentlicht Linz Vollzeit Planen Sie Mixed-Signal-Floorplans und steuern Sie die analoge Full-Custom-Layout-Implementierung. Vorausgesetzt wird ein HTL- oder Universitätsabschluss in Elektrotechnik. Profitieren Sie von der Arbeit in Forschung und Entwicklung mit fundierten Kenntnissen im analogen IC-Layout. Mehr ",
+   "snippet": "Staff Engineer Analog Layout (f/m/dv) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Linz Vollzeit Planen Sie Mixed-Signal-Floorplans und steuern Sie die analoge Full-Custom-Layout-Implementierung. Vorausgesetzt wird ein HTL- oder Universitätsabschluss in Elektrotechnik. Profitieren Sie von der Arbeit in Forschung und Entwicklung mit fundierten Kenntnissen im analogen IC-Layout. Mehr ",
    "url": "https://www.karriere.at/jobs/7929161",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1312,7 +1380,7 @@
   },
   {
    "title": "Senior Staff Engineer Verification (f/m/div)",
-   "snippet": "Senior Staff Engineer Verification (f/m/div) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Villach Vollzeit Erstellung von Verifikationsplänen für Mixed-Signal-Designs. Entwicklung von Verifikationsumgebungen mit SystemVerilog und UVM. Ausführung von RTL- und Gate-Level-Simulationen. Mindestens 6 Jahre Erfahrung in der digitalen Verifikation. Möglichkeit zur Weiterentwicklung von Ver",
+   "snippet": "Senior Staff Engineer Verification (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Vollzeit Erstellung von Verifikationsplänen für Mixed-Signal-Designs. Entwicklung von Verifikationsumgebungen mit SystemVerilog und UVM. Ausführung von RTL- und Gate-Level-Simulationen. Mindestens 6 Jahre Erfahrung in der digitalen Verifikation. Möglichkeit zur Weiterentwicklung von Ver",
    "url": "https://www.karriere.at/jobs/7911839",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1320,7 +1388,7 @@
   },
   {
    "title": "Lead Principal System Application Engineer Power Conversion (f/m/div)",
-   "snippet": "Lead Principal System Application Engineer Power Conversion (f/m/div) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Villach Vollzeit Technische Leitung der Entwicklung von Stromversorgungs- und USV-Wandlern, von der Machbarkeitsstudie bis zur Board-Realisierung. 15+ Jahre Erfahrung in der technischen Leitung von PSU/BBU-Wandlerentwicklung. Fließende Englischkenntnisse. Mehr anzeigen ",
+   "snippet": "Lead Principal System Application Engineer Power Conversion (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Vollzeit Technische Leitung der Entwicklung von Stromversorgungs- und USV-Wandlern, von der Machbarkeitsstudie bis zur Board-Realisierung. 15+ Jahre Erfahrung in der technischen Leitung von PSU/BBU-Wandlerentwicklung. Fließende Englischkenntnisse. Mehr anzeigen ",
    "url": "https://www.karriere.at/jobs/7911836",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1328,7 +1396,7 @@
   },
   {
    "title": "Internship - High Speed and RF LAB Validation Engineer in Development Center (f/m/div)",
-   "snippet": "Internship - High Speed and RF LAB Validation Engineer in Development Center (f/m/div) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Villach Praktika Erfahrung mit Mixed-Signal, High-Speed und RF-Messungen, Datenverarbeitung für digitale Kommunikation und Radar. Kenntnisse in Matlab und Oszilloskopen sind erforderlich. Praktische Erfahrung in der Validierung und Debugging. Mehr anzei",
+   "snippet": "Internship - High Speed and RF LAB Validation Engineer in Development Center (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Praktika Erfahrung mit Mixed-Signal, High-Speed und RF-Messungen, Datenverarbeitung für digitale Kommunikation und Radar. Kenntnisse in Matlab und Oszilloskopen sind erforderlich. Praktische Erfahrung in der Validierung und Debugging. Mehr anzei",
    "url": "https://www.karriere.at/jobs/7897870",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1336,7 +1404,7 @@
   },
   {
    "title": "Staff Engineer Layout and Mask Design (f/m/div)",
-   "snippet": "Staff Engineer Layout and Mask Design (f/m/div) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Villach Vollzeit Durchführung von Full-Custom-IC-Layouts für analoge/Mixed-Signal-Power-IPs. Mindestens 5 Jahre Erfahrung im IC-Layout und hohe Kenntnisse in EDA-Tools (Cadence Virtuoso, Siemens Calibre) sind erforderlich. Bietet die Möglichkeit zur technischen Führung und Mentoring. Mehr an",
+   "snippet": "Staff Engineer Layout and Mask Design (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Vollzeit Durchführung von Full-Custom-IC-Layouts für analoge/Mixed-Signal-Power-IPs. Mindestens 5 Jahre Erfahrung im IC-Layout und hohe Kenntnisse in EDA-Tools (Cadence Virtuoso, Siemens Calibre) sind erforderlich. Bietet die Möglichkeit zur technischen Führung und Mentoring. Mehr an",
    "url": "https://www.karriere.at/jobs/7913276",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1344,7 +1412,7 @@
   },
   {
    "title": "Senior Staff Engineer Digital Verification (f/m/div)",
-   "snippet": "Senior Staff Engineer Digital Verification (f/m/div) Infineon Technologies Austria AG vor 2 Tagen veröffentlicht Villach Vollzeit Erstellen von Verifikationsplänen für digitale Designs, Entwicklung von UVM-Umgebungen sowie Testausführung. Erforderlich sind ein Universitätsabschluss in Elektrotechnik und mindestens 6 Jahre Berufserfahrung in der digitalen Verifikation. Geboten wird eine anspruchsvo",
+   "snippet": "Senior Staff Engineer Digital Verification (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Vollzeit Erstellen von Verifikationsplänen für digitale Designs, Entwicklung von UVM-Umgebungen sowie Testausführung. Erforderlich sind ein Universitätsabschluss in Elektrotechnik und mindestens 6 Jahre Berufserfahrung in der digitalen Verifikation. Geboten wird eine anspruchsvo",
    "url": "https://www.karriere.at/jobs/7897801",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1352,7 +1420,7 @@
   },
   {
    "title": "Senior Staff Engineer Analog Mixed-Signal Design (f/m/div)",
-   "snippet": "Senior Staff Engineer Analog Mixed-Signal Design (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach, Padua Vollzeit 50.400 € – 69.300 € jährlich Entwurf von Hochleistungs-ADCs, analoge/Mixed-Signal-Blöcke, Verifikation, Modellierung mit Python/MATLAB. Mindestens 5 Jahre Erfahrung im IC-Design, EDA-Tools (Cadence). Mentoring von Ingenieuren. Mehr anzeigen Merken",
+   "snippet": "Senior Staff Engineer Analog Mixed-Signal Design (f/m/div) Infineon Technologies Austria AG vor 4 Tagen veröffentlicht Villach, Padua Vollzeit 50.400 € – 69.300 € jährlich Entwurf von Hochleistungs-ADCs, analoge/Mixed-Signal-Blöcke, Verifikation, Modellierung mit Python/MATLAB. Mindestens 5 Jahre Erfahrung im IC-Design, EDA-Tools (Cadence). Mentoring von Ingenieuren. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7897810",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1360,16 +1428,8 @@
   },
   {
    "title": "Senior Staff Engineer Radio Frequency Design (f/m/div)",
-   "snippet": "Senior Staff Engineer Radio Frequency Design (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach, Padua Vollzeit Entwicklung und Modellierung von RF Digital PLL Konzepten und Architekturen. 5+ Jahre Erfahrung in RF PLL Design und Simulationstools wie Cadence Spectre. Mitarbeit an innovativen Transceiver-Architekturen. Mehr anzeigen Merken",
+   "snippet": "Senior Staff Engineer Radio Frequency Design (f/m/div) Infineon Technologies Austria AG vor 4 Tagen veröffentlicht Villach, Padua Vollzeit Entwicklung und Modellierung von RF Digital PLL Konzepten und Architekturen. 5+ Jahre Erfahrung in RF PLL Design und Simulationstools wie Cadence Spectre. Mitarbeit an innovativen Transceiver-Architekturen. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7897723",
-   "source": "karriere.at",
-   "keyword": "Game Design",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "title": "Senior Staff Engineer Verification (f/m/div)",
-   "snippet": "Senior Staff Engineer Verification (f/m/div) Infineon Technologies Austria AG vor 3 Tagen veröffentlicht Villach Vollzeit Erstellung und Definition von Verifikationsplänen für digitale Mixed-Signal-Designs. SystemVerilog, UVM und 6+ Jahre Erfahrung in Digital Verification sind erforderlich. Universitätsabschluss in Elektrotechnik oder ähnlichem. Mehr anzeigen Merken",
-   "url": "https://www.karriere.at/jobs/7897774",
    "source": "karriere.at",
    "keyword": "Game Design",
    "first_seen": "2026-10-30"
@@ -1447,6 +1507,14 @@
    "first_seen": "2026-11-17"
   },
   {
+   "title": "Praktikant Marketing - Schwerpunkt Grafik",
+   "snippet": "Praktikant Marketing - Schwerpunkt Grafik bei SES-WEBERZEILE Ried Unternehmen: SES-WEBERZEILE Ried Arbeitsort: 4910, Ried im Innkreis Anstellungsverhältnis: Vollzeit, 1 Monat ab Februar | Fachbereich: Marketing Unternehmen: WEBERZEILE Ried | Standort: Ried im Innkreis, Österreich Ihre Aufgaben: -) Support: Sie unterstützen die Marketing Leitung in allen marketingrelevanten Belangen... Berufsgruppe",
+   "url": "https://jobs.ams.at/public/emps/jobs/3b3646e3-7108-3e90-8b35-091c29c82528",
+   "source": "ams-allejobs",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Lehrling für die Ausbildung: Reprograf/in oder Medienfachmann/-frau",
    "snippet": "Lehrling für die Ausbildung: Reprograf/in oder Medienfachmann/-frau bei Druck Copy Service Villach Unternehmen: Druck Copy Service Villach Arbeitsort: 9500, Villach-Innere Stadt, Villach AUFGABENGEBIETE - Typische Copyshop / Druckerei Arbeiten: -) Kopier- und Druckarbeiten (Kopierer, Drucker, Plotter, Schneideplotter...) -) Druckweiterverarbeitung (Falten, Heften, Binden, Bohren etc...) -) Arbeite",
    "url": "https://jobs.ams.at/public/emps/jobs/7244c9ce-8f2b-3591-af8c-315309383e90",
@@ -1477,14 +1545,6 @@
    "source": "ams-allejobs",
    "keyword": "Illustrator",
    "first_seen": "2026-11-06"
-  },
-  {
-   "title": "Technische_r Redakteur_in (m/w/d)",
-   "snippet": "Technische_r Redakteur_in (m/w/d) bei ER Personalberatung Unternehmen: ER Personalberatung Arbeitsort: 5020, Salzburg Arbeitsort: Salzburg Stadt I Vollzeit I ab sofort Deine Aufgaben: -) Aufbereitung und Strukturierung technischer Informationen für unterschiedliche Zielgruppen -) Erstellung, Pflege und Qualitätssicherung technischer Dokumentationen (z. B. Bedienungs... Berufsgruppe: TechnischeR Re",
-   "url": "https://jobs.ams.at/public/emps/jobs/ea93898e-062e-3a45-93a7-a81b7f13269a",
-   "source": "ams-allejobs",
-   "keyword": "Illustrator",
-   "first_seen": "2026-09-26"
   },
   {
    "title": "(Junior) Konstrukteur:in für 3D Anlagen- und Rohrleitungsplanung",
@@ -1623,6 +1683,14 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "SOUS-CHEF (M/​W/​D) - be our culinary artist",
+   "snippet": "SOUS-CHEF (M/​W/​D) - be our culinary artist HERMITAGE Luzern 80-100% per Januar 2027 Anstellungsart: Vollzeit vor 4 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--SOUS-CHEF-M-%E2%80%8BW-%E2%80%8BD-be-our-culinary-artist-Luzern-HERMITAGE--1017009-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-21"
+  },
+  {
    "title": "Messtechniker (m/w/d) 3D-Scanning & Qualitätssicherung",
    "snippet": "Messtechniker (m/w/d) 3D-Scanning & Qualitätssicherung Andritz AG Weiz Teilweise Home-Office Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr v",
    "url": "https://www.stepstone.at/stellenangebote--Messtechniker-m-w-d-3D-Scanning-Qualitaetssicherung-Weiz-Andritz-AG--1017930-inline.html",
@@ -1663,16 +1731,8 @@
    "first_seen": "2026-12-10"
   },
   {
-   "title": "SOUS-CHEF (M/​W/​D) - be our culinary artist",
-   "snippet": "SOUS-CHEF (M/​W/​D) - be our culinary artist HERMITAGE Luzern 80-100% per Januar 2027 Anstellungsart: Vollzeit vor 2 Wochen",
-   "url": "https://www.stepstone.at/stellenangebote--SOUS-CHEF-M-%E2%80%8BW-%E2%80%8BD-be-our-culinary-artist-Luzern-HERMITAGE--1017009-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-11-21"
-  },
-  {
    "title": "Technischer Projektmitarbeiter (w/m/d)",
-   "snippet": "Technischer Projektmitarbeiter (w/m/d) MANPOWER Salzburg Unser Auftraggeber ist ein international tätiges Industrieunternehmen in Salzburg und sucht zur Verstärkung des Teams einen technischen Projektmitarbeiter/ Applikation Engineer (m/w/d). Ihre Aufgaben: Technische Prüfung und Bewertung von Kundenanforderungen Entwicklung und Optimierung technisc mehr vor 4 Tagen",
+   "snippet": "Technischer Projektmitarbeiter (w/m/d) MANPOWER Salzburg Unser Auftraggeber ist ein international tätiges Industrieunternehmen in Salzburg und sucht zur Verstärkung des Teams einen technischen Projektmitarbeiter/ Applikation Engineer (m/w/d). Ihre Aufgaben: Technische Prüfung und Bewertung von Kundenanforderungen Entwicklung und Optimierung technisc mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technischer-Projektmitarbeiter-w-m-d-Salzburg-MANPOWER--1018517-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1680,7 +1740,7 @@
   },
   {
    "title": "Badberater (m/w/d) - Schwerpunkt Beratung, Planung & Verkauf in Wels",
-   "snippet": "Badberater (m/w/d) - Schwerpunkt Beratung, Planung & Verkauf in Wels WAGNER Haustechnik KG Wels Die Wagner Haustechnik KG arbeitet als Fachgroßhandel für Haustechnik mit den Installateuren und Industriepartnern zusammen. Einfach persönlich, einfach verlässlich beliefern wir unsere Kunden mit Sanitär- und Heizungsprodukten. Handschlagqualität, Verlässlichkeit und bester Service zeichn mehr vor 3 Ta",
+   "snippet": "Badberater (m/w/d) - Schwerpunkt Beratung, Planung & Verkauf in Wels WAGNER Haustechnik KG Wels Die Wagner Haustechnik KG arbeitet als Fachgroßhandel für Haustechnik mit den Installateuren und Industriepartnern zusammen. Einfach persönlich, einfach verlässlich beliefern wir unsere Kunden mit Sanitär- und Heizungsprodukten. Handschlagqualität, Verlässlichkeit und bester Service zeichn mehr vor 4 Ta",
    "url": "https://www.stepstone.at/stellenangebote--Badberater-m-w-d-Schwerpunkt-Beratung-Planung-Verkauf-in-Wels-Wels-WAGNER-Haustechnik-KG--1019916-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1688,7 +1748,7 @@
   },
   {
    "title": "Design Engineer Hydro Turbines (m/w/d)",
-   "snippet": "Design Engineer Hydro Turbines (m/w/d) Andritz AG Linz Teilweise Home-Office Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 2 Tagen",
+   "snippet": "Design Engineer Hydro Turbines (m/w/d) Andritz AG Linz Teilweise Home-Office Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Design-Engineer-Hydro-Turbines-m-w-d-Linz-Andritz-AG--1017962-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1696,7 +1756,7 @@
   },
   {
    "title": "Lehre - Maschinenbautechnik (m/w/d)",
-   "snippet": "Lehre - Maschinenbautechnik (m/w/d) Andritz AG Linz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 2 Tagen",
+   "snippet": "Lehre - Maschinenbautechnik (m/w/d) Andritz AG Linz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Lehre-Maschinenbautechnik-m-w-d-Linz-Andritz-AG--1017903-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1712,11 +1772,27 @@
   },
   {
    "title": "Bautechniker(in) Tekla (m/w/d)",
-   "snippet": "Bautechniker(in) Tekla (m/w/d) Zorn & Nowy ZT-GmbH Vienna Schnelle Bewerbung Zur Verstärkung unseres Teams suchen wir einen engagierten Mitarbeiter zur Planung von Stahlbauten in den Bereichen Industrie- und Ingenieurbau mehr vor 4 Tagen",
+   "snippet": "Bautechniker(in) Tekla (m/w/d) Zorn & Nowy ZT-GmbH Vienna Schnelle Bewerbung Zur Verstärkung unseres Teams suchen wir einen engagierten Mitarbeiter zur Planung von Stahlbauten in den Bereichen Industrie- und Ingenieurbau mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Bautechnikerin-Tekla-m-w-d-Vienna-Zorn-Nowy-ZT-GmbH--965727-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
    "first_seen": "2026-09-30"
+  },
+  {
+   "title": "Projektingenieur mit Option zum Projektleiter (m/w/d) Eisenbahnplanung",
+   "snippet": "Projektingenieur mit Option zum Projektleiter (m/w/d) Eisenbahnplanung BERNARD Gruppe ZT GmbH Graz, Hall in Tirol, München, Wien Teilweise Home-Office Die Veränderung ist konstant, ständig stellen wir uns neuen Herausforderungen. Dafür brauchen wir kluge Köpfe, die mit Engagement dabei sind. Die BERNARD Gruppe ist ein familiengeführtes, fachlich spezialisiertes Unternehmen für Ingenieurdienstleist",
+   "url": "https://www.stepstone.at/stellenangebote--Projektingenieur-mit-Option-zum-Projektleiter-m-w-d-Eisenbahnplanung-Graz-Hall-in-Tirol-Muenchen-Wien-BERNARD-Gruppe-ZT-GmbH--983397-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-10-06"
+  },
+  {
+   "title": "Kalkulant im Technischen Innendienst m/w/d",
+   "snippet": "Kalkulant im Technischen Innendienst m/w/d KNIERZINGER Industrieisolierungen GmbH Marchtrenk Schnelle Bewerbung Wir haben uns seit unserer Gründung im Jahr 1998 als kompetenter Anbieter von Dämmarbeiten in der Haustechnik und Industrie einen Namen gemacht und decken den gesamten Sektor der WKSB (Wärme, Kälte, Schall und Brandschutz) ab. Unser Augenmerk liegt auf umweltbewussten Lösungen, die dabei",
+   "url": "https://www.stepstone.at/stellenangebote--Kalkulant-im-Technischen-Innendienst-m-w-d-Marchtrenk-KNIERZINGER-Industrieisolierungen-GmbH--1016949-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-11-21"
   },
   {
    "title": "Techniker, Technische Zeichner (m/w/d) Metallbau/Stahlbau/Bauschlosserei",
@@ -1727,6 +1803,14 @@
    "first_seen": "2026-12-04"
   },
   {
+   "title": "Projektingenieur mit Option zum Projektleiter (m/w/d) Verkehrsanlagen",
+   "snippet": "Projektingenieur mit Option zum Projektleiter (m/w/d) Verkehrsanlagen BERNARD Gruppe ZT GmbH Aalen, Graz, Hall in Tirol, Köln, Magdeburg, München, Wien Teilweise Home-Office Die Veränderung ist konstant, ständig stellen wir uns neuen Herausforderungen. Dafür brauchen wir kluge Köpfe, die mit Engagement dabei sind. Die BERNARD Gruppe ist ein familiengeführtes, fachlich spezialisiertes Unternehmen f",
+   "url": "https://www.stepstone.at/stellenangebote--Projektingenieur-mit-Option-zum-Projektleiter-m-w-d-Verkehrsanlagen-Aalen-Graz-Hall-in-Tirol-Koeln-Magdeburg-Muenchen-Wien-BERNARD-Gruppe-ZT-GmbH--983388-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-10-06"
+  },
+  {
    "title": "Konstrukteur / Entwicklungsingenieur Fahrzeugbau / Mechanical Engineer (m/w/d)",
    "snippet": "Konstrukteur / Entwicklungsingenieur Fahrzeugbau / Mechanical Engineer (m/w/d) Peischl Fahrzeugbau GmbH Stegersbach Schnelle Bewerbung Peischl Fahrzeugbau entwickelt und produziert Schubbodenfahrzeuge und individuelle Spezialauflieger für Kunden in ganz Europa. Zur Verstärkung unseres Teams suchen wir einen Konstrukteur, der Verantwortung übernimmt und eigene Ideen einbringt. Du möchtest nicht nur",
    "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-Entwicklungsingenieur-Fahrzeugbau-Mechanical-Engineer-m-w-d-Stegersbach-Peischl-Fahrzeugbau-GmbH--993461-inline.html",
@@ -1735,8 +1819,16 @@
    "first_seen": "2026-09-29"
   },
   {
+   "title": "Werkstudent für technisches Recruiting (m/w/d)",
+   "snippet": "Werkstudent für technisches Recruiting (m/w/d) Enova GmbH St. Florian Wir bringen konstruktive Entlastung in Engineering Projekte, stellen hochqualifiziertes technisches Personal zur Verfügung und realisieren Schulungs- u. Trainingslösungen für die Sicherheit von Unternehmen. Unsere spezialisierten Teams im Konstruktionsbüro ENOVA, in St. Florian bei Linz – Oberöster mehr vor 1 Stunde NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Werkstudent-fuer-technisches-Recruiting-m-w-d-St-Florian-Enova-GmbH--1014390-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Konstrukteur*in (m/w/d) - Turbinen",
-   "snippet": "Konstrukteur*in (m/w/d) - Turbinen IVM Technical Consultants Linz IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 2 Tagen",
+   "snippet": "Konstrukteur*in (m/w/d) - Turbinen IVM Technical Consultants Linz IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Konstrukteurin-m-w-d-Turbinen-Linz-IVM-Technical-Consultants--1016297-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1751,12 +1843,12 @@
    "first_seen": "2026-09-29"
   },
   {
-   "title": "Fachkraft für die Reinigung (m/w/d)",
-   "snippet": "Fachkraft für die Reinigung (m/w/d) mechatronic systemtechnik gmbh Fürnitz mechatronic systemtechnik gmbh mit Firmensitz in Fürnitz ist ein weltweit führendes High Tech Unternehmen im Bereich der Entwicklung und Produktion von Spezialmaschinen für die Halbleiterindustrie und Teil der Accuron Gruppe aus Singapur. Unsere Kunden sind einerseits Hersteller von modernen Halblei mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--Fachkraft-fuer-die-Reinigung-m-w-d-Fuernitz-mechatronic-systemtechnik-gmbh--1014392-inline.html",
+   "title": "Mitarbeiter Arbeitsvorbereitung Metall m/w/d",
+   "snippet": "Mitarbeiter Arbeitsvorbereitung Metall m/w/d F. YACHTING GMBH Thomasberg Teilweise Home-Office Wir revolutionieren eine Branche. 47.6006° N, 16.1219° O – diese Koordinaten markieren unseren Heimathafen, Thomasberg im südlichen Niederösterreich. Seit 1992 stehen wir für höchste Qualität und Verlässlichkeit in der Yachteinrichtung und Yachtausstattung. Mit F/YACHTING gehen wir nun den nächsten mehr ",
+   "url": "https://www.stepstone.at/stellenangebote--Mitarbeiter-Arbeitsvorbereitung-Metall-m-w-d-Thomasberg-F-YACHTING-GMBH--1018388-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
-   "first_seen": "2026-11-15"
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Konstrukteurin (m/w/d) Maschinen - und Anlagenbau Internationaler Anlagenbau für die Nahrungs­mittel­industrie",
@@ -1767,76 +1859,36 @@
    "first_seen": "2026-10-31"
   },
   {
-   "title": "Konstrukteur Maschinenbau (m/w/d)",
-   "snippet": "Konstrukteur Maschinenbau (m/w/d) efinio IT&Engineering Linz Teilweise Home-Office Du begeisterst dich für technische Lösungen, innovative Konstruktionen und die Entwicklung moderner Maschinen? Du möchtest deine Ideen von der ersten Konzeptphase bis zur Umsetzung einbringen und an abwechslungsreichen Engineering-Projekten arbeiten? Dann bist du bei uns genau richtig! Efinio IT &a mehr vor 2 Tagen",
-   "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-Maschinenbau-m-w-d-Linz-efinio-ITEngineering--1016279-inline.html",
+   "title": "Fachkraft für die Reinigung (m/w/d)",
+   "snippet": "Fachkraft für die Reinigung (m/w/d) mechatronic systemtechnik gmbh Fürnitz mechatronic systemtechnik gmbh mit Firmensitz in Fürnitz ist ein weltweit führendes High Tech Unternehmen im Bereich der Entwicklung und Produktion von Spezialmaschinen für die Halbleiterindustrie und Teil der Accuron Gruppe aus Singapur. Unsere Kunden sind einerseits Hersteller von modernen Halblei mehr vor 2 Tagen",
+   "url": "https://www.stepstone.at/stellenangebote--Fachkraft-fuer-die-Reinigung-m-w-d-Fuernitz-mechatronic-systemtechnik-gmbh--1014392-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "title": "Konstrukteur (m/w) Elektrotechnik",
-   "snippet": "Konstrukteur (m/w) Elektrotechnik MAATech GmbH Traun Neu- und Weiterentwicklungen im Maschinenbau, Fahrzeug-, oder Anlagenbau Entwicklung und Konzeptionierung von elektrischen Systemen im Industrieumfeld sowie im Fahrzeugbau als auch in der Automation Erstellung von Schaltplänen und Systemarchitektur Entwurfs- und Detailkonstruktionen Erstellung a mehr vor 5 Tagen",
-   "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-m-w-Elektrotechnik-Traun-MAATech-GmbH--987466-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-09-29"
-  },
-  {
-   "title": "Radiologietechnologin/Radiologietechnologe im Herzkatheterlabor (m/w/x)",
-   "snippet": "Radiologietechnologin/Radiologietechnologe im Herzkatheterlabor (m/w/x) Kepler Universitätsklinikum GmbH Linz Das Kepler Universitätsklinikum ist mit rund 7.000 Mitarbeiterinnen und Mitarbeitern Österreichs zweitgrößtes Krankenhaus. Durch ein exzellentes Zusammenspiel von medizinischer Spitzenversorgung, kompetenter Pflege sowie zukunftsorientierter Forschung und Lehre entwickeln wir eine wegweise",
-   "url": "https://www.stepstone.at/stellenangebote--Radiologietechnologin-Radiologietechnologe-im-Herzkatheterlabor-m-w-x-Linz-Kepler-Universitaetsklinikum-GmbH--1016236-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "title": "Entwicklungsingenieur Elektrotechnik (m/w/d)",
-   "snippet": "Entwicklungsingenieur Elektrotechnik (m/w/d) Rheinmetall MAN Military Vehicles Österreich GesmbH Wien Die Rheinmetall AG steht als integrierter Technologiekonzern für ein ebenso substanzstarkes wie international erfolgreiches Unternehmen. Als domänenübergreifendes Systemhaus der Sicherheits- und Verteidigungsindustrie bieten wir ein innovatives Produkt- und Leistungsspektrum für den Einsatz zu Lan",
-   "url": "https://www.stepstone.at/stellenangebote--Entwicklungsingenieur-Elektrotechnik-m-w-d-Wien-Rheinmetall-MAN-Military-Vehicles-Oesterreich-GesmbH--1016735-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "title": "Konstrukteur*in (m/w/d)",
-   "snippet": "Konstrukteur*in (m/w/d) IVM Technical Consultants Oststeiermark IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 1 Woche",
-   "url": "https://www.stepstone.at/stellenangebote--Konstrukteurin-m-w-d-Oststeiermark-IVM-Technical-Consultants--1020241-inline.html",
-   "source": "stepstone",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-11-15"
   },
   {
    "title": "Grafikdesigner & Marketing-Projektkoordination (m/w/d)",
-   "snippet": "Grafikdesigner & Marketing-Projektkoordination (m/w/d) Egger Getränke GmbH & Co OG Tiroler Straße 20, 3105 St. Pölten-Unterradlberg Egger Getränke ist ein österreichisches Unternehmen im Familienbesitz. Mit dem Sitz in Unterradlberg bei St. Pölten, ca. 80 Kilometer von Wien entfernt, beliefert Egger Getränke ganz Österreich, große Teile Europas sowie einige internationale Standorte. mehr vor 19 Mi",
+   "snippet": "Grafikdesigner & Marketing-Projektkoordination (m/w/d) Egger Getränke GmbH & Co OG Tiroler Straße 20, 3105 St. Pölten-Unterradlberg Egger Getränke ist ein österreichisches Unternehmen im Familienbesitz. Mit dem Sitz in Unterradlberg bei St. Pölten, ca. 80 Kilometer von Wien entfernt, beliefert Egger Getränke ganz Österreich, große Teile Europas sowie einige internationale Standorte. mehr vor 1 Tag",
    "url": "https://www.stepstone.at/stellenangebote--Grafikdesigner-Marketing-Projektkoordination-m-w-d-Tiroler-Strasse-20-3105-St-Poelten-Unterradlberg-Egger-Getraenke-GmbH-Co-OG--1014033-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
    "first_seen": "2026-11-06"
   },
   {
-   "title": "Möbel-Monteur",
-   "snippet": "Möbel-Monteur Möbel Ludwig Wien Schnelle Bewerbung Sie suchen eine neue berufliche Herausforderung? Sie möchten einen sicheren Job in einer attraktiven Branche? Wir sind einer der größten und erfolgreichsten Möbelhändler Österreichs. Als Familienunternehmen legen wir besonderen Wert auf gute Beratung, Qualität und Service. Unser Ziel sind zufrie mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--Moebel-Monteur-Wien-Moebel-Ludwig--895281-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-10-02"
-  },
-  {
    "title": "Grafiker*in - Teilzeit oder Vollzeit",
-   "snippet": "Grafiker*in - Teilzeit oder Vollzeit Schnelle Bewerbung Für unsere Firmenzentrale in Wiener Neudorf suchen wir eine engagierte Persönlichkeit im Bereich Grafik zur Verstärkung unseres Teams. GRAFIKER*IN TEILZEIT ODER VOLLZEIT mehr vor 2 Tagen",
+   "snippet": "Grafiker*in - Teilzeit oder Vollzeit Schnelle Bewerbung Für unsere Firmenzentrale in Wiener Neudorf suchen wir eine engagierte Persönlichkeit im Bereich Grafik zur Verstärkung unseres Teams. GRAFIKER*IN TEILZEIT ODER VOLLZEIT mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Grafikerin-Teilzeit-oder-Vollzeit-Firma-nicht-bekannt-gegeben--1019208-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
    "first_seen": "2026-12-04"
   },
   {
-   "title": "Leiter Health, Safety & Environment (w/m/d)",
-   "snippet": "Leiter Health, Safety & Environment (w/m/d) A. Loacker Konfekt Ges. mbH Heinfels Teilweise Home-Office Für unseren Produktionsstandort in Heinfels suchen wir eine erfahrene Führungspersönlichkeit, die Health, Safety & Environment strategisch und organisatorisch weiterentwickelt als Leiter Health, Safety & Environment (w/m/d) In dieser Schlüsselposition übernimmst du die Gesamtverantwortung mehr vo",
-   "url": "https://www.stepstone.at/stellenangebote--Leiter-Health-Safety-Environment-w-m-d-Heinfels-A-Loacker-Konfekt-Ges-mbH--1018681-inline.html",
+   "title": "Möbel-Monteur",
+   "snippet": "Möbel-Monteur Möbel Ludwig Wien Schnelle Bewerbung Sie suchen eine neue berufliche Herausforderung? Sie möchten einen sicheren Job in einer attraktiven Branche? Wir sind einer der größten und erfolgreichsten Möbelhändler Österreichs. Als Familienunternehmen legen wir besonderen Wert auf gute Beratung, Qualität und Service. Unser Ziel sind zufrie mehr vor 2 Tagen",
+   "url": "https://www.stepstone.at/stellenangebote--Moebel-Monteur-Wien-Moebel-Ludwig--895281-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-10-02"
   },
   {
    "title": "Teamleitung Grafik (m/w/d)",
@@ -1845,6 +1897,14 @@
    "source": "stepstone",
    "keyword": "Environment Artist",
    "first_seen": "2026-09-26"
+  },
+  {
+   "title": "Leiter Health, Safety & Environment (w/m/d)",
+   "snippet": "Leiter Health, Safety & Environment (w/m/d) A. Loacker Konfekt Ges. mbH Heinfels Teilweise Home-Office Für unseren Produktionsstandort in Heinfels suchen wir eine erfahrene Führungspersönlichkeit, die Health, Safety & Environment strategisch und organisatorisch weiterentwickelt als Leiter Health, Safety & Environment (w/m/d) In dieser Schlüsselposition übernimmst du die Gesamtverantwortung mehr vo",
+   "url": "https://www.stepstone.at/stellenangebote--Leiter-Health-Safety-Environment-w-m-d-Heinfels-A-Loacker-Konfekt-Ges-mbH--1018681-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-04"
   },
   {
    "title": "Studentenjob: Podcaster/in (m/w/d)",
@@ -1887,20 +1947,68 @@
    "first_seen": "2026-12-08"
   },
   {
+   "title": "Project Manager BA ESH",
+   "snippet": "Project Manager BA ESH AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 1 Tag",
+   "url": "https://www.stepstone.at/stellenangebote--Project-Manager-BA-ESH-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1019541-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-05"
+  },
+  {
    "title": "HR Business Partner",
-   "snippet": "HR Business Partner AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 1 Tag",
+   "snippet": "HR Business Partner AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--HR-Business-Partner-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1019158-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
    "first_seen": "2026-12-04"
   },
   {
+   "title": "BSP Engineer",
+   "snippet": "BSP Engineer StreamUnlimited Engineering GmbH Vienna You probably have never heard of us – but we’re sure you’ve listened through us. StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For over mehr vor 18 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--BSP-Engineer-Vienna-StreamUnlimited-Engineering-GmbH--1019545-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "C/C++ Software Developer (all genders)",
+   "snippet": "C/C++ Software Developer (all genders) StreamUnlimited Engineering GmbH Vienna StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For over 20 years, we have delivered what we promise because we genuinely care about our p mehr vor 18 Stunden ",
+   "url": "https://www.stepstone.at/stellenangebote--C-C-Software-Developer-all-genders-Vienna-StreamUnlimited-Engineering-GmbH--1019544-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-06"
+  },
+  {
    "title": "Junior Souschef (m/w)",
-   "snippet": "Junior Souschef (m/w) IBIS Styles & Adagio Zurich City Center Zürich The new Accor Group hotels, ibis Styles and Adagio, were recently built in the heart of Zurich, a four-minute walk from Zurich Central Station. The hotel combo has a total of 268 rooms, divided into two brands in the 3- and 4-star categories. The hotel's large communal areas offer our customers ev mehr vor 3 Stunden NEU",
+   "snippet": "Junior Souschef (m/w) IBIS Styles & Adagio Zurich City Center Zürich The new Accor Group hotels, ibis Styles and Adagio, were recently built in the heart of Zurich, a four-minute walk from Zurich Central Station. The hotel combo has a total of 268 rooms, divided into two brands in the 3- and 4-star categories. The hotel's large communal areas offer our customers ev mehr vor 1 Tag",
    "url": "https://www.stepstone.at/stellenangebote--Junior-Souschef-m-w-Zuerich-IBIS-Styles-Adagio-Zurich-City-Center--890520-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
    "first_seen": "2026-11-20"
+  },
+  {
+   "title": "Flight Operations Officer (m/f/d)",
+   "snippet": "Flight Operations Officer (m/f/d) SPARFELL Luftfahrt GmbH Flughafen Wien - Schwechat Schnelle Bewerbung SPARFELL is a leading, family-owned group offering a wide range of high-end services across business aviation, yachting, helicopters, properties, and design. Headquartered in Geneva and supported by several AOCs, the group operates through strategic entities in Paris, Vienna, San Marino, Malta, ",
+   "url": "https://www.stepstone.at/stellenangebote--Flight-Operations-Officer-m-f-d-Flughafen-Wien-Schwechat-SPARFELL-Luftfahrt-GmbH--1014069-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-11-06"
+  },
+  {
+   "title": "Automation & Integration Systems Engineer",
+   "snippet": "Automation & Integration Systems Engineer AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 10 Stunden NE",
+   "url": "https://www.stepstone.at/stellenangebote--Automation-Integration-Systems-Engineer-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--983300-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-10-06"
+  },
+  {
+   "title": "Data Centre Associate (m/f/d)",
+   "snippet": "Data Centre Associate (m/f/d) Arvato Austria GmbH Kronstorf Arvato is an innovative and leading global 3PL service provider in supply chain management and e-commerce. With 20,000 team members at over 100 locations, we focus on the Consumer Products, Tech, Healthcare, Automotive and Publisher industries. You will work in an environment built on collaboration mehr vor 2 Tagen",
+   "url": "https://www.stepstone.at/stellenangebote--Data-Centre-Associate-m-f-d-Kronstorf-Arvato-Austria-GmbH--1021321-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "Control Systems & Fieldbus Integration Expert (all gender)",
@@ -1911,88 +2019,56 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "Data Centre Associate (m/f/d)",
-   "snippet": "Data Centre Associate (m/f/d) Arvato Austria GmbH Kronstorf Arvato is an innovative and leading global 3PL service provider in supply chain management and e-commerce. With 20,000 team members at over 100 locations, we focus on the Consumer Products, Tech, Healthcare, Automotive and Publisher industries. You will work in an environment built on collaboration mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--Data-Centre-Associate-m-f-d-Kronstorf-Arvato-Austria-GmbH--1021321-inline.html",
+   "title": "DevOps Engineer (m/f/x)",
+   "snippet": "DevOps Engineer (m/f/x) Innerspace GmbH Innsbruck Schnelle Bewerbung The DevOps Engineer is responsible for designing, maintaining, and improving the infrastructure, deployment pipelines, and security frameworks that power our cloud-based software products. The role focuses on automation, reliability, and security across all environments to ensure consistent and effi mehr vor 10 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--DevOps-Engineer-m-f-x-Innsbruck-Innerspace-GmbH--994010-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-11-22"
   },
   {
-   "title": "INSIDE SALES SPECIALIST with French Language Skills (m/f/x)",
-   "snippet": "INSIDE SALES SPECIALIST with French Language Skills (m/f/x) PROCHEMA GmbH Vienna Schnelle Bewerbung Import and distribution of chemical materials for customer industries throughout Europe is competence and business of our privately owned group. We are growing on our own. Our multinational team - currently situated in fifteen locations in Europe and Asia - belongs to the best performing sales organ",
-   "url": "https://www.stepstone.at/stellenangebote--INSIDE-SALES-SPECIALIST-with-French-Language-Skills-m-f-x-Vienna-PROCHEMA-GmbH--1014022-inline.html",
+   "title": "QA Engineer (all genders)",
+   "snippet": "QA Engineer (all genders) StreamUnlimited Engineering GmbH Vienna You probably have never heard of us – but we’re sure you’ve listened through us. StreamUnlimited is a passionate team of 120 music lovers and tech geeks across Vienna (HQ), Bratislava, Boston, Shenzhen, and Osaka, on a mission to make the global home streaming experience downright awesome. For ov mehr vor 18 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--QA-Engineer-all-genders-Vienna-StreamUnlimited-Engineering-GmbH--1019546-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "title": "Software Engineer - Cloud Services (m/f/d)",
-   "snippet": "Software Engineer - Cloud Services (m/f/d) SKIDATA GmbH 5071 Wals, Austria Teilweise Home-Office World market-leading access solutions are looking for an innovative vor 9 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Software-Engineer-Cloud-Services-m-f-d-5071-Wals-Austria-SKIDATA-GmbH--969844-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Senior Recruiting Specialist & Talent Acquisition Partner",
-   "snippet": "Senior Recruiting Specialist & Talent Acquisition Partner AT&S Austria Technologie & Systemtechnik AG Leoben Teilweise Home-Office AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance com",
-   "url": "https://www.stepstone.at/stellenangebote--Senior-Recruiting-Specialist-Talent-Acquisition-Partner-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--964566-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "title": "Specialist Internal Control & Insurance",
-   "snippet": "Specialist Internal Control & Insurance AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 1 Woche",
-   "url": "https://www.stepstone.at/stellenangebote--Specialist-Internal-Control-Insurance-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1020046-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "title": "Global Logistics Expert (m/f/d)",
-   "snippet": "Global Logistics Expert (m/f/d) Andritz AG Raaba-Grambach Teilweise Home-Office Every day, ANDRITZ continues to deliver successful innovative solutions to our customers globally. Because we are passionate and love what we do! We are at the forefront of future engineering technologies, with solutions that ensure the success of our clients in key industries that are shaping the f mehr vor 2 Tagen",
-   "url": "https://www.stepstone.at/stellenangebote--Global-Logistics-Expert-m-f-d-Raaba-Grambach-Andritz-AG--1017916-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "title": "Technical Operator || Plant Operations & Maintenance (m/f/d)",
-   "snippet": "Technical Operator || Plant Operations & Maintenance (m/f/d) sequestra FlexCo Attnang-Puchheim Schnelle Bewerbung Do you want to get hands-on as one of the most promising climate technologies of our time makes the leap into practice? At sequestra, we develop cutting-edge technology to permanently store CO₂ in industrial mineral residues, turning waste into high-value, climate-friendly materials. O",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Operator-Plant-Operations-Maintenance-m-f-d-Attnang-Puchheim-sequestra-FlexCo--1016907-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "title": "Project Manager BA ESH",
-   "snippet": "Project Manager BA ESH AT&S Austria Technologie & Systemtechnik AG Leoben AT&S is a leading global manufacturer of high-end IC substrates and printed circuit boards. AT&S industrializes leading-edge technologies for its core business segments Mobile Devices & Substrates, Automotive & Aerospace, Industrial and Medical and high-performance computing for AI a mehr vor 2 Wochen",
-   "url": "https://www.stepstone.at/stellenangebote--Project-Manager-BA-ESH-Leoben-ATS-Austria-Technologie-Systemtechnik-AG--1019541-inline.html",
-   "source": "stepstone",
-   "keyword": "Environment Artist",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Senior Grid Solutions Engineer - Technical Sales (m/w/d)",
-   "snippet": "Senior Grid Solutions Engineer - Technical Sales (m/w/d) Andritz AG Vienna Every day, ANDRITZ continues to deliver successful innovative solutions to our customers globally. Because we are passionate and love what we do! With our innovative solutions in the field of future engineering technologies, we are leading the way to secure the success of our customers in key indust mehr vor 2 Tagen",
+   "snippet": "Senior Grid Solutions Engineer - Technical Sales (m/w/d) Andritz AG Vienna Every day, ANDRITZ continues to deliver successful innovative solutions to our customers globally. Because we are passionate and love what we do! With our innovative solutions in the field of future engineering technologies, we are leading the way to secure the success of our customers in key indust mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Senior-Grid-Solutions-Engineer-Technical-Sales-m-w-d-Vienna-Andritz-AG--1017896-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
    "first_seen": "2026-11-27"
   },
   {
-   "title": "Technical Procurement Expert (m/w/d) - Services/Civil/Ind. Material/Installation",
-   "snippet": "Technical Procurement Expert (m/w/d) - Services/Civil/Ind. Material/Installation Andritz AG Weiz Teilweise Home-Office Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien ste",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Procurement-Expert-m-w-d-Services-Civil-Ind-Material-Installation-Weiz-Andritz-AG--1017943-inline.html",
+   "title": "Technical Specialist - Patents & Research Funding (m/w/d) (ab 32 Std.)",
+   "snippet": "Technical Specialist - Patents & Research Funding (m/w/d) (ab 32 Std.) F. LIST GMBH Thomasberg Als Handwerksbetrieb und Familienunternehmen liegen uns zwei Dinge besonders am Herzen: Die Handwerkskunst und die Menschen. Mit mehr als 1000 Mitarbeiter:innen weltweit fertigen wir hochwertige Innenausstattung für Business- & Privatjets und Residenzen. Vom Vertrieb über die Projektierung bis z mehr vor",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Specialist-Patents-Research-Funding-m-w-d-ab-32-Std-Thomasberg-F-LIST-GMBH--1005736-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-10-02"
+  },
+  {
+   "title": "Technical Operator || Plant Operations & Maintenance (m/f/d)",
+   "snippet": "Technical Operator || Plant Operations & Maintenance (m/f/d) sequestra FlexCo Attnang-Puchheim Schnelle Bewerbung Do you want to get hands-on as one of the most promising climate technologies of our time makes the leap into practice? At sequestra, we develop cutting-edge technology to permanently store CO₂ in industrial mineral residues, turning waste into high-value, climate-friendly materials. O",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Operator-Plant-Operations-Maintenance-m-f-d-Attnang-Puchheim-sequestra-FlexCo--1016907-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "title": "Technical Project Lead & IoT / Edge Integration Engineer (m/w/d)",
+   "snippet": "Technical Project Lead & IoT / Edge Integration Engineer (m/w/d) RAUCH Fruchtsäfte GmbH & Co OG Rankweil Teilweise Home-Office Bei RAUCH setzen wir unsere Vision um, bis 2035 weltweit die erste Wahl für nachhaltig erfolgreiche Getränkelösungen zu sein. Mit einer starken Marktposition gestalten wir die Getränkewelt als Familienunternehmen bereits seit 1919. Seit unserer Gründung ist Rankweil der St",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Project-Lead-IoT-Edge-Integration-Engineer-m-w-d-Rankweil-RAUCH-Fruchtsaefte-GmbH-Co-OG--1019543-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-05"
   },
   {
    "title": "Technical Consultant (all gender)",
-   "snippet": "Technical Consultant (all gender) ALTEN Austria GmbH Graz Schnelle Bewerbung Wir sind die Gestalter von heute für die Welt von morgen. Als einer der weltweit führender Entwicklungsdienstleister setzen wir uns bei ALTEN dafür ein, die Zukunft unserer Partner, die Karrieren unserer Mitarbeiter und die Herausforderungen für unsere Gesellschaft und Umwelt positiv zu gestalten. M mehr vor 1 Tag",
+   "snippet": "Technical Consultant (all gender) ALTEN Austria GmbH Graz Schnelle Bewerbung Wir sind die Gestalter von heute für die Welt von morgen. Als einer der weltweit führender Entwicklungsdienstleister setzen wir uns bei ALTEN dafür ein, die Zukunft unserer Partner, die Karrieren unserer Mitarbeiter und die Herausforderungen für unsere Gesellschaft und Umwelt positiv zu gestalten. M mehr vor 2 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Consultant-all-gender-Graz-ALTEN-Austria-GmbH--995952-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2000,7 +2076,7 @@
   },
   {
    "title": "Technical Sales Support Engineer Gebäudeautomation (m/w/d)",
-   "snippet": "Technical Sales Support Engineer Gebäudeautomation (m/w/d) JOHNSON CONTROLS, INC. Wien Gemeinsam schaffen wir eine Welt, die sicher, komfortabel und nachhaltig ist. Unser vielfältiges globales Team von 100.000 Mitarbeiter in mehr als 150 Ländern entwickelt innovative, integrierte Heizung-, Klima-, Lüftung-, industrielle Kältetechnik, Gebäudeautomations-, Brandschutz- und Sicherheitslö mehr vor 1 T",
+   "snippet": "Technical Sales Support Engineer Gebäudeautomation (m/w/d) JOHNSON CONTROLS, INC. Wien Gemeinsam schaffen wir eine Welt, die sicher, komfortabel und nachhaltig ist. Unser vielfältiges globales Team von 100.000 Mitarbeiter in mehr als 150 Ländern entwickelt innovative, integrierte Heizung-, Klima-, Lüftung-, industrielle Kältetechnik, Gebäudeautomations-, Brandschutz- und Sicherheitslö mehr vor 2 T",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Sales-Support-Engineer-Gebaeudeautomation-m-w-d-Wien-JOHNSON-CONTROLS-INC--1010516-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2008,7 +2084,7 @@
   },
   {
    "title": "Technical Consultant (all gender)",
-   "snippet": "Technical Consultant (all gender) ALTEN Austria GmbH Schwaz Schnelle Bewerbung Wir sind die Gestalter von heute für die Welt von morgen. Als einer der weltweit führender Entwicklungsdienstleister setzen wir uns bei ALTEN dafür ein, die Zukunft unserer Partner, die Karrieren unserer Mitarbeiter und die Herausforderungen für unsere Gesellschaft und Umwelt positiv zu gestalten. M mehr vor 3 Tagen",
+   "snippet": "Technical Consultant (all gender) ALTEN Austria GmbH Schwaz Schnelle Bewerbung Wir sind die Gestalter von heute für die Welt von morgen. Als einer der weltweit führender Entwicklungsdienstleister setzen wir uns bei ALTEN dafür ein, die Zukunft unserer Partner, die Karrieren unserer Mitarbeiter und die Herausforderungen für unsere Gesellschaft und Umwelt positiv zu gestalten. M mehr vor 4 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Consultant-all-gender-Schwaz-ALTEN-Austria-GmbH--987767-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2023,12 +2099,12 @@
    "first_seen": "2026-11-27"
   },
   {
-   "title": "Technical Project Lead & IoT / Edge Integration Engineer (m/w/d)",
-   "snippet": "Technical Project Lead & IoT / Edge Integration Engineer (m/w/d) RAUCH Fruchtsäfte GmbH & Co OG Rankweil Teilweise Home-Office Bei RAUCH setzen wir unsere Vision um, bis 2035 weltweit die erste Wahl für nachhaltig erfolgreiche Getränkelösungen zu sein. Mit einer starken Marktposition gestalten wir die Getränkewelt als Familienunternehmen bereits seit 1919. Seit unserer Gründung ist Rankweil der St",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Project-Lead-IoT-Edge-Integration-Engineer-m-w-d-Rankweil-RAUCH-Fruchtsaefte-GmbH-Co-OG--1019543-inline.html",
+   "title": "Technical Procurement Expert (m/w/d) - Services/Civil/Ind. Material/Installation",
+   "snippet": "Technical Procurement Expert (m/w/d) - Services/Civil/Ind. Material/Installation Andritz AG Weiz Teilweise Home-Office Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien ste",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Procurement-Expert-m-w-d-Services-Civil-Ind-Material-Installation-Weiz-Andritz-AG--1017943-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-11-27"
   },
   {
    "title": "Technical Sales Consultant - Bauwerksmonitoring (m/w/d) Monitoring und Sensorik - Presales & Product",
@@ -2037,14 +2113,6 @@
    "source": "stepstone",
    "keyword": "Technical Artist",
    "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Technical Specialist - Patents & Research Funding (m/w/d) (ab 32 Std.)",
-   "snippet": "Technical Specialist - Patents & Research Funding (m/w/d) (ab 32 Std.) F. LIST GMBH Thomasberg Als Handwerksbetrieb und Familienunternehmen liegen uns zwei Dinge besonders am Herzen: Die Handwerkskunst und die Menschen. Mit mehr als 1000 Mitarbeiter:innen weltweit fertigen wir hochwertige Innenausstattung für Business- & Privatjets und Residenzen. Vom Vertrieb über die Projektierung bis z mehr vor",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Specialist-Patents-Research-Funding-m-w-d-ab-32-Std-Thomasberg-F-LIST-GMBH--1005736-inline.html",
-   "source": "stepstone",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-10-02"
   },
   {
    "title": "Technical Systems Consultant Rail / Train IT (all gender)",
@@ -2064,7 +2132,7 @@
   },
   {
    "title": "Junior / Trainee Technical Specifications Representative",
-   "snippet": "Junior / Trainee Technical Specifications Representative ISG Personalmanagement GmbH Fürnitz Junior / Trainee Technical Specifications Representative Vollzeit | Fürnitz Knauf Insulation ist der Dämmstoffspezialist der Knauf Unternehmensgruppe. Als weltweit führender Hersteller von Dämmlösungen verfügt Knauf Insulation über ein einzigartig breites Produk mehr vor 6 Tagen",
+   "snippet": "Junior / Trainee Technical Specifications Representative ISG Personalmanagement GmbH Fürnitz Junior / Trainee Technical Specifications Representative Vollzeit | Fürnitz Knauf Insulation ist der Dämmstoffspezialist der Knauf Unternehmensgruppe. Als weltweit führender Hersteller von Dämmlösungen verfügt Knauf Insulation über ein einzigartig breites Produk mehr vor 1 Woche",
    "url": "https://www.stepstone.at/stellenangebote--Junior-Trainee-Technical-Specifications-Representative-Fuernitz-ISG-Personalmanagement-GmbH--1015753-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2080,7 +2148,7 @@
   },
   {
    "title": "Business IT Consultant | Technical Consultant (m/w/d)",
-   "snippet": "Business IT Consultant | Technical Consultant (m/w/d) Senacor Technologies AG Wien Als agile IT-Beratung mit mehr als 1.100 Mitarbeitenden gestalten wir IT-Transformation, Digitalisierung und individuelle Softwareentwicklung von morgen. Das #TeamSenacor arbeitet dort, wo die digitale Zukunft entsteht: direkt an der Schnittstelle von Business und IT, quer durch die wichtigsten Bran mehr vor 1 Woche",
+   "snippet": "Business IT Consultant | Technical Consultant (m/w/d) Senacor Technologies AG Wien Als agile IT-Beratung mit mehr als 1.100 Mitarbeitenden gestalten wir IT-Transformation, Digitalisierung und individuelle Softwareentwicklung von morgen. Das #TeamSenacor arbeitet dort, wo die digitale Zukunft entsteht: direkt an der Schnittstelle von Business und IT, quer durch die wichtigsten Bran mehr vor 2 Woche",
    "url": "https://www.stepstone.at/stellenangebote--Business-IT-Consultant-Technical-Consultant-m-w-d-Wien-Senacor-Technologies-AG--810564-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2095,12 +2163,28 @@
    "first_seen": "2026-10-23"
   },
   {
+   "title": "Senior Technical Sales Engineer:in (m/w/d) – Vollzeit",
+   "snippet": "Senior Technical Sales Engineer:in (m/w/d) – Vollzeit Fb Industry Automation GmbH Gleisdorf Wir liefern maßgeschneiderte All-In-One Gesamtsysteme für Ihre Lagerlogistik aus einer Hand. Als strategischer Partner liefern wir Ihnen skalierbare und effiziente Lösungen für die intralogistischen Produktionsanforderungen der Zukunft. mehr vor 1 Tag",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-Technical-Sales-Engineer-in-m-w-d-Vollzeit-Gleisdorf-Fb-Industry-Automation-GmbH--1013686-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-11-12"
+  },
+  {
    "title": "Abteilungsleitung Technical Service",
-   "snippet": "Abteilungsleitung Technical Service Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 5 Tagen",
+   "snippet": "Abteilungsleitung Technical Service Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 6 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Abteilungsleitung-Technical-Service-Weiz-Andritz-AG--1018555-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
    "first_seen": "2026-12-01"
+  },
+  {
+   "title": "(Senior) Technical Expert SAP (m/w/d)",
+   "snippet": "(Senior) Technical Expert SAP (m/w/d) SCC EDV-Beratung AG Österreich Wer bei scc arbeitet, nimmt mehr mit als den Monatslohn. Die Expertise von scc, das Know-how und die Kompetenzen unserer Mitarbeiter:innen sind nicht nur unser Kapital, sondern auch die Säulen unserer Marke. Wir pflegen einen sehr offenen und wertschätzenden Umgang und legen Wert darauf, dass das Ge mehr vor 10 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-Technical-Expert-SAP-m-w-d-Oesterreich-SCC-EDV-Beratung-AG--952898-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-09-26"
   },
   {
    "title": "Technical Facilities Manager (in Germany)",
@@ -2109,14 +2193,6 @@
    "source": "stepstone",
    "keyword": "Technical Artist",
    "first_seen": "2026-09-26"
-  },
-  {
-   "title": "Senior Technical Sales Engineer:in (m/w/d) – Vollzeit",
-   "snippet": "Senior Technical Sales Engineer:in (m/w/d) – Vollzeit Fb Industry Automation GmbH Gleisdorf Wir liefern maßgeschneiderte All-In-One Gesamtsysteme für Ihre Lagerlogistik aus einer Hand. Als strategischer Partner liefern wir Ihnen skalierbare und effiziente Lösungen für die intralogistischen Produktionsanforderungen der Zukunft. mehr vor 2 Stunden NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Senior-Technical-Sales-Engineer-in-m-w-d-Vollzeit-Gleisdorf-Fb-Industry-Automation-GmbH--1013686-inline.html",
-   "source": "stepstone",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-11-12"
   },
   {
    "title": "Technical Pre Sales Manager (m/f/d)",
@@ -2128,7 +2204,7 @@
   },
   {
    "title": "Technical Program Manager - Engineering (all genders)",
-   "snippet": "Technical Program Manager - Engineering (all genders) Lam Research Villach At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 1 Woche",
+   "snippet": "Technical Program Manager - Engineering (all genders) Lam Research Villach At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 2 Wochen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Program-Manager-Engineering-all-genders-Villach-Lam-Research--1007071-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -2141,14 +2217,6 @@
    "source": "stepstone",
    "keyword": "Technical Artist",
    "first_seen": "2026-09-29"
-  },
-  {
-   "title": "Technical & Commercial Project Manager (w/m/x) – Elektrotechnik",
-   "snippet": "Technical & Commercial Project Manager (w/m/x) – Elektrotechnik Talentra Wien Teilweise Home-Office Als HR-Dienstleister und Berater in der Personalbranche begeistert Talentra Kunden und Kandidaten (w/m/x) in drei Kernbereichen durch flache Hierarchien, eine branchenunübliche Empathie & Innovationswille sowie den Einsatz modernster digitaler Mittel.Dadurch schafft Talentra ein Ökosystem für Ka meh",
-   "url": "https://www.stepstone.at/stellenangebote--Technical-Commercial-Project-Manager-w-m-x-Elektrotechnik-Wien-Talentra--1015500-inline.html",
-   "source": "stepstone",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-19"
   },
   {
    "title": "Unity Developer - PC/Xbox – 100% Remote (UK / within UTC+2)",
@@ -2285,6 +2353,22 @@
    "source": "gamesindustry.biz",
    "keyword": "3D Artist",
    "first_seen": "2026-09-27"
+  },
+  {
+   "title": "KrashKurs is hiring a Mid/Sr Environment & 3D Artist (Low Poly) to join their team in CET ± 3 hours Learn More",
+   "snippet": "KrashKurs is hiring a Mid/Sr Environment & 3D Artist (Low Poly) to join their team in CET ± 3 hours Learn More",
+   "url": "https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Zeitgeist Studio is hiring a 2D Game Animator to join their team in ET ± 3 hours Learn More",
+   "snippet": "Zeitgeist Studio is hiring a 2D Game Animator to join their team in ET ± 3 hours Learn More",
+   "url": "https://www.workwithindies.com/careers/zeitgeist-studio-2d-game-animator",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Perfect Garbage is hiring a UI / UX Designer (Technical) to join their team in NA, SA, or EU Learn More",
@@ -2807,30 +2891,12 @@
    "first_seen": "2026-09-27"
   },
   {
-   "title": "UI Artist for Games",
-   "snippet": "PL Playson EUROPE UI Artist for Games Remote — European Union Full-time Any level 1 week ago Art & Animation Salary not disclosed",
-   "url": "https://gamejobsremote.com/jobs/playson-ui-artist-for-games-e4788c01",
-   "source": "gamejobsremote",
-   "keyword": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Senior Software Engineer (Game Engine)",
-   "snippet": "PL Playson EUROPE Senior Software Engineer (Game Engine) Remote — European Union Full-time Senior 1 week ago Programming Salary not disclosed",
-   "url": "https://gamejobsremote.com/jobs/playson-senior-software-engineer-game-engine-61e033b9",
+   "title": "Senior 2D Artist",
+   "snippet": "PL Playson EUROPE Senior 2D Artist Remote — European Union Full-time Senior 1 week ago Art & Animation Salary not disclosed",
+   "url": "https://gamejobsremote.com/jobs/playson-senior-2d-artist-2cbe7f31",
    "source": "gamejobsremote",
    "keyword": "",
    "first_seen": "2026-12-10"
-  },
-  {
-   "title": "Frontend Developer (Data Visualisation) (English and French)",
-   "company": "Intetics 2",
-   "location": "Remote – France",
-   "posted": "2026-12-19",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-   "source": "arbeitnow",
-   "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our ",
-   "first_seen": "2026-12-20"
   },
   {
    "title": "Pflichtpraktikum als Grafikdesigner (gn)",
@@ -2843,14 +2909,14 @@
    "first_seen": "2026-12-19"
   },
   {
-   "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
-   "company": "Keywords Intl1",
+   "title": "Frontend Developer (Data Visualisation) (English and French)",
+   "company": "Intetics 2",
    "location": "Remote – France",
-   "posted": "2026-12-17",
-   "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048",
+   "posted": "2026-12-19",
+   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
    "source": "arbeitnow",
-   "snippet": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several othe",
-   "first_seen": "2026-12-18"
+   "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our ",
+   "first_seen": "2026-12-20"
   },
   {
    "title": "Grimlore Games Munich, Germany View Open Positions →",
