@@ -1,44 +1,34 @@
-<b>🎯 Wochenstart · Job-Update · 21.12.</b>
-2 neue passende Stellen (1 × sehr passend 🟢)
-<i>aus 10 neuen Anzeigen</i>
+<b>🎯 Job-Update · 22.12.</b>
+5 neue passende Stellen (1 × sehr passend 🟢)
+<i>aus 29 neuen Anzeigen</i>
 
-💬 <i>Low-Poly-Welten leben von starker Lichtstimmung und sauberer Formsprache. Zeige bei Environment-Bewerbungen gerne Vorher-Nachher-Einblicke und Wireframe-Breakdowns! 🕹️</i>
+💬 <i>Von Retro-Charme im PS1-Look bis hin zu lebendigen Sprites: Zeige bei Indie-Studios ruhig deine spielbaren Prototypen und Skizzen – individuelle Handschrift sticht hier sofort hervor! 🎮</i>
 
-<b>🌍 Remote</b>  ·  2
+<b>🇦🇹 Österreich</b>  ·  1
 
-🟢 <b><a href="https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly">Mid/Sr Environment &amp; 3D Artist (Low Poly)</a></b>
-KrashKurs · Remote (CET ± 3h)
-<i>Environment- und Low-Poly-3D-Art im Indie-Bereich passt ideal zu dir.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/ui-ux-design-m-w-d-at-copa-data-4505144565">UI/UX Design</a></b>
+COPA-DATA · Salzburg, Österreich
+<i>Passend zu deiner Interface- und Grafikexpertise; Standort Salzburg.</i>
 
-🟡 <b><a href="https://de.linkedin.com/jobs/view/motion-designer-in-2d-3d-all-gender-at-btf-gmbh-4500705476">Motion Designer:in 2D &amp; 3D</a></b>
-btf GmbH · Köln
-<i>Renommiertes Kreativstudio mit Games-Bezug; 2D/3D-Skills passen gut.</i>
+<b>🌍 Remote</b>  ·  1
 
-<b>⭐ Wochenrückblick · noch offen</b>  ·  20
-<i>Die attraktivsten Funde der letzten zwei Wochen, die noch online sind</i>
-🟢 <a href="https://www.karriere.at/jobs/10041363">Video &amp; Motion Designer</a> – AD Consult GmbH · Wien
-🟢 <a href="https://jobs.ams.at/public/emps/jobs/29186514-8e2b-332c-bcff-ac95f7cecb11">3D Game Artist</a> – Stranded Beast FlexCo · Wien, Österreich
-🟢 <a href="https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments">3D Artist (Characters &amp; Environments)</a> – TakaHouse · Riad / Remote
-🟢 <a href="https://www.workwithindies.com/careers/takahouse-concept-artist">Concept Artist</a> – TakaHouse · Riad / Remote
-🟢 <a href="https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds">Game Artist (UI, Assets &amp; Backgrounds)</a> – Marula Games · Remote
-🟢 <a href="https://remotegamejobs.com/jobs/sheepish-media-2d-generalist-remote-job-1d38a02d-187a-4e9a-bc4c-4ea9de7f0a6c">2D Generalist</a> – Sheepish Media · Worldwide (Remote)
-🟢 <a href="https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4502520993">Technical Artist / Animator</a> – HOLOGATE · München
-🟡 <a href="https://at.linkedin.com/jobs/view/projektmitarbeiterin-teilzeit-studentin-18-24-wochenstunden-at-architektur-aktuell-4501956843">ProjektmitarbeiterIn (Teilzeit)</a> – architektur.aktuell · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795">Digital Content Creation &amp; Social Media Intern</a> – International Cultural Diversity Organization (ICDO) · Wien
-🟡 <a href="https://www.karriere.at/jobs/10042477">Specialist Graphic Design &amp; Artwork Management</a> – MAM Baby Österreich · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/content-creator-video-visual-m-w-d-at-axess-4499342991">Content Creator Video &amp; Visual</a> – Axess · Anif, Salzburg
-🟡 <a href="https://at.linkedin.com/jobs/view/digital-designer%C2%B7in-m-w-x-at-solid-bold-4499911214">Digital Designer·in</a> – Solid &amp; Bold · Salzburg
-🟡 <a href="https://at.linkedin.com/jobs/view/3d-visualisierer-in-at-comm-ag-4501669248">3D-Visualisierer:in</a> – COMM AG · Innsbruck, Tirol, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/grafik-motion-designer-in-m-w-d-at-comm-ag-4501664324">Grafik- &amp; Motion-Designer:in</a> – COMM AG · Innsbruck, Tirol, Österreich
-🟡 <a href="https://www.karriere.at/jobs/7927151">Marketing Koordinator:in</a> – Raiffeisen · Reutte, Zams, Tirol, Österreich
-🟡 <a href="https://www.karriere.at/jobs/10042488">Mitarbeiter Produktentwicklung &amp; Produktionsbegleitung</a> – Scoot &amp; Ride Vertriebs GmbH · Linz
-🟡 <a href="https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0">Unity VFX Artist</a> – Midow Studios · Remote
-🟡 <a href="https://de.linkedin.com/jobs/view/unreal-engine-%E2%80%93-environment-artist-m-w-d-at-rheinmetall-4498741408">Unreal Engine – Environment Artist</a> – Rheinmetall · Bremen, Deutschland
+🟢 <b><a href="https://www.workwithindies.com/careers/first-bite-games-sprite-artist">Sprite Artist</a></b>
+First Bite Games · Anywhere
+<i>Perfekt für deine 2D-Game-Art- und Character-Skills; ortsunabhängig remote.</i>
 
-=====
+<b>✈️ Ausland</b>  ·  3
 
-🟡 <a href="https://www.workwithindies.com/careers/blank-house-character-artist">Character Artist</a> – (BLANK) HOUSE · Remote
-🟡 <a href="https://www.workwithindies.com/careers/perfect-garbage-ui-ux-designer-technical">UI / UX Designer (Technical)</a> – Perfect Garbage · Remote (EU)
+🟡 <b><a href="https://www.workwithindies.com/careers/critical-path-studios-2d-artist-designer">2D Artist / Designer</a></b>
+Critical Path Studios · United Kingdom
+<i>Toller Match für 2D-Asset-Design und Indie-Projekte; Remote-Option klären.</i>
+
+🟡 <b><a href="https://www.workwithindies.com/careers/critical-path-studios-3d-artist-ps1-style">3D Artist (PS1 Style)</a></b>
+Critical Path Studios · United Kingdom
+<i>Stilistisch ideal für deine Low-Poly- und 3D-Erfahrung; Remote-Option klären.</i>
+
+🟡 <b><a href="https://nl.linkedin.com/jobs/view/level-designer-at-sony-interactive-entertainment-4503110585">Level Designer</a></b>
+Sony Interactive Entertainment · Utrecht, Niederlande
+<i>Top AAA-Studio; passt zu deinen Kenntnissen in Level Art und Raumgestaltung.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
