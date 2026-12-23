@@ -1,34 +1,40 @@
-<b>🎯 Job-Update · 22.12.</b>
-5 neue passende Stellen (1 × sehr passend 🟢)
-<i>aus 29 neuen Anzeigen</i>
+<b>🎯 Job-Update · 23.12.</b>
+7 neue passende Stellen (1 × sehr passend 🟢)
+<i>aus 18 neuen Anzeigen</i>
 
-💬 <i>Von Retro-Charme im PS1-Look bis hin zu lebendigen Sprites: Zeige bei Indie-Studios ruhig deine spielbaren Prototypen und Skizzen – individuelle Handschrift sticht hier sofort hervor! 🎮</i>
+💬 <i>Egal ob 3D-Game-Art oder kreative Projekte direkt in Wien: Deine Vielseitigkeit ist dein größter Trumpf. Zeige in Bewerbungen ruhig auch deine Skills in Echtzeit-Visualisierung und Motion! 🎨</i>
 
-<b>🇦🇹 Österreich</b>  ·  1
+<b>📍 Wien</b>  ·  2
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/ui-ux-design-m-w-d-at-copa-data-4505144565">UI/UX Design</a></b>
-COPA-DATA · Salzburg, Österreich
-<i>Passend zu deiner Interface- und Grafikexpertise; Standort Salzburg.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/artist-consultant-all-genders-at-the-amp-4503106037">Artist Consultant</a></b>
+the amp. · Wien, Österreich
+<i>Passt zu deinem Hintergrund in Kulturmanagement und kreativer Projektarbeit.</i>
 
-<b>🌍 Remote</b>  ·  1
+🟡 <b><a href="https://at.linkedin.com/jobs/view/bildbearbeiterin-retuscheurin-und-fotografin-vollzeit-at-auktionshaus-im-kinsky-4503510801">Bildbearbeiter / Retuscheur und Fotograf</a></b>
+Auktionshaus im Kinsky · Wien, Österreich
+<i>Nutzt deine Photoshop-Skills im Wiener Kunst- und Auktionsumfeld.</i>
 
-🟢 <b><a href="https://www.workwithindies.com/careers/first-bite-games-sprite-artist">Sprite Artist</a></b>
-First Bite Games · Anywhere
-<i>Perfekt für deine 2D-Game-Art- und Character-Skills; ortsunabhängig remote.</i>
+<b>🌍 Remote</b>  ·  5
 
-<b>✈️ Ausland</b>  ·  3
+🟢 <b><a href="https://pt.linkedin.com/jobs/view/junior-3d-artist-%E2%80%94-games-at-dark-cloud-games-4505178648">Junior 3D Artist — Games</a></b>
+Dark Cloud Games · Lissabon (Remote)
+<i>Starke Übereinstimmung mit deinen 3D-Game-Art-Skills und Unreal-Erfahrung.</i>
 
-🟡 <b><a href="https://www.workwithindies.com/careers/critical-path-studios-2d-artist-designer">2D Artist / Designer</a></b>
-Critical Path Studios · United Kingdom
-<i>Toller Match für 2D-Asset-Design und Indie-Projekte; Remote-Option klären.</i>
+🟡 <b><a href="https://es.linkedin.com/jobs/view/3d-designer-para-eventos-at-roman-4505404977">3D Designer für Eventos</a></b>
+Roman · Madrid (Remote)
+<i>3D-Visualisierung im Eventbereich; gute Ergänzung zu deinen 3D-Skills.</i>
 
-🟡 <b><a href="https://www.workwithindies.com/careers/critical-path-studios-3d-artist-ps1-style">3D Artist (PS1 Style)</a></b>
-Critical Path Studios · United Kingdom
-<i>Stilistisch ideal für deine Low-Poly- und 3D-Erfahrung; Remote-Option klären.</i>
+🟡 <b><a href="https://it.linkedin.com/jobs/view/3d-motion-designer-specializzato-in-video-mapping-architetturale-at-catanzaro-partners-4505495058">3D Motion Designer für Video Mapping</a></b>
+Catanzaro &amp; Partners · Bagheria (Remote)
+<i>Spannende 3D-Visualisierung und Projection Mapping im Raumkontext.</i>
 
-🟡 <b><a href="https://nl.linkedin.com/jobs/view/level-designer-at-sony-interactive-entertainment-4503110585">Level Designer</a></b>
-Sony Interactive Entertainment · Utrecht, Niederlande
-<i>Top AAA-Studio; passt zu deinen Kenntnissen in Level Art und Raumgestaltung.</i>
+🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646">Mediengestalter – Webdesign &amp; E-Commerce</a></b>
+Sectionheroes · Remote – Berlin
+<i>Nutzt deine fundierten Adobe- und Graphic-Design-Kenntnisse im Remote-Setting.</i>
+
+🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675">UX/UI Designer – E-Commerce &amp; CRO</a></b>
+Sectionheroes · Remote – Berlin
+<i>Remote-Möglichkeit für 2D/UI-Design; nutzt deine Grafik-Design-Skills.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
