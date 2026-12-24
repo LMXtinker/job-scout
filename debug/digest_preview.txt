@@ -1,40 +1,32 @@
-<b>🎯 Job-Update · 23.12.</b>
-7 neue passende Stellen (1 × sehr passend 🟢)
-<i>aus 18 neuen Anzeigen</i>
+<b>🎯 Job-Update · 24.12.</b>
+5 neue passende Stellen (0 × sehr passend 🟢)
+<i>aus 15 neuen Anzeigen</i>
 
-💬 <i>Egal ob 3D-Game-Art oder kreative Projekte direkt in Wien: Deine Vielseitigkeit ist dein größter Trumpf. Zeige in Bewerbungen ruhig auch deine Skills in Echtzeit-Visualisierung und Motion! 🎨</i>
+💬 <i>Nutze deinen starken Mix aus 3D-Art und Didaktik auch für spannende Lehraufträge! Zeige in deinen Unterlagen deine Vielseitigkeit zwischen Visualisierung und Design.</i>
 
-<b>📍 Wien</b>  ·  2
+<b>📍 Wien</b>  ·  1
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/artist-consultant-all-genders-at-the-amp-4503106037">Artist Consultant</a></b>
-the amp. · Wien, Österreich
-<i>Passt zu deinem Hintergrund in Kulturmanagement und kreativer Projektarbeit.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/junior-marketingmanager-in-at-ista-%C3%B6sterreich-4504025233">Junior-Marketingmanager:in</a></b>
+ista Österreich · Wien, Österreich
+<i>Kreative Junior-Rolle in Wien für Content und Kommunikation.</i>
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/bildbearbeiterin-retuscheurin-und-fotografin-vollzeit-at-auktionshaus-im-kinsky-4503510801">Bildbearbeiter / Retuscheur und Fotograf</a></b>
-Auktionshaus im Kinsky · Wien, Österreich
-<i>Nutzt deine Photoshop-Skills im Wiener Kunst- und Auktionsumfeld.</i>
+<b>🇦🇹 Österreich</b>  ·  4
 
-<b>🌍 Remote</b>  ·  5
+🟡 <b><a href="https://www.karriere.at/jobs/7932635">Grafikdesigner*in für unsere Kommunikationsabteilung</a></b>
+Caritasverband Salzburg · Salzburg, Österreich
+<i>Grafikdesign-Stelle für Visuelles &amp; Kommunikation in Salzburg.</i>
 
-🟢 <b><a href="https://pt.linkedin.com/jobs/view/junior-3d-artist-%E2%80%94-games-at-dark-cloud-games-4505178648">Junior 3D Artist — Games</a></b>
-Dark Cloud Games · Lissabon (Remote)
-<i>Starke Übereinstimmung mit deinen 3D-Game-Art-Skills und Unreal-Erfahrung.</i>
+🟡 <b><a href="https://at.linkedin.com/jobs/view/junior-professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504678385">Junior Professor GenAI Workflows in Video Production</a></b>
+USTP – University of Applied Sciences St. Pölten · St. Pölten, Niederösterreich, Österreich
+<i>Spannende Lehrstelle im Bereich Videoproduktion &amp; KI nahe Wien.</i>
 
-🟡 <b><a href="https://es.linkedin.com/jobs/view/3d-designer-para-eventos-at-roman-4505404977">3D Designer für Eventos</a></b>
-Roman · Madrid (Remote)
-<i>3D-Visualisierung im Eventbereich; gute Ergänzung zu deinen 3D-Skills.</i>
+🟡 <b><a href="https://www.karriere.at/jobs/7932551">Lehrling Einrichtungsberater</a></b>
+XXXLutz KG · Lauterach, Österreich
+<i>3D-Software-gestützte Raumplanung und Kundenberatung.</i>
 
-🟡 <b><a href="https://it.linkedin.com/jobs/view/3d-motion-designer-specializzato-in-video-mapping-architetturale-at-catanzaro-partners-4505495058">3D Motion Designer für Video Mapping</a></b>
-Catanzaro &amp; Partners · Bagheria (Remote)
-<i>Spannende 3D-Visualisierung und Projection Mapping im Raumkontext.</i>
-
-🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646">Mediengestalter – Webdesign &amp; E-Commerce</a></b>
-Sectionheroes · Remote – Berlin
-<i>Nutzt deine fundierten Adobe- und Graphic-Design-Kenntnisse im Remote-Setting.</i>
-
-🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675">UX/UI Designer – E-Commerce &amp; CRO</a></b>
-Sectionheroes · Remote – Berlin
-<i>Remote-Möglichkeit für 2D/UI-Design; nutzt deine Grafik-Design-Skills.</i>
+🟡 <b><a href="https://www.stepstone.at/stellenangebote--Mitarbeiter-Badplanung-Back-Office-all-genders-Linz-Fritz-Holter-GmbH--1022045-inline.html">Mitarbeiter Badplanung &amp; Back Office</a></b>
+Fritz Holter GmbH · Linz, Österreich
+<i>3D-Badplanung und Raumgestaltung im Fachbereich Sanitär.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 

@@ -1,31 +1,4 @@
 {
- "https://www.workwithindies.com/careers/ride-the-lion-studios-environment-artist-ue4": {
-  "date": "2026-10-24",
-  "title": "Environment Artist (UE4)",
-  "company": "Ride the Lion Studios",
-  "location": "Remote",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Perfekter Match für deine Unreal-Engine- und Environment-Design-Skills."
- },
- "https://www.workwithindies.com/careers/topdeck-productions-experienced-2d-environment-artist": {
-  "date": "2026-10-24",
-  "title": "Experienced 2D Environment Artist",
-  "company": "Topdeck Productions",
-  "location": "Remote (EU/UK)",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Starke Chance für deinen Mix aus 2D-Concept-Art und Environment-Verständnis."
- },
- "https://www.workwithindies.com/careers/ride-the-lion-studios-lighting-artist-ue4": {
-  "date": "2026-10-24",
-  "title": "Lighting Artist (UE4)",
-  "company": "Ride the Lion Studios",
-  "location": "Remote",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Trifft genau deine Unreal-Expertise und deinen Master in Realtime Art & VFX."
- },
  "https://www.workwithindies.com/careers/lightconstruct-3d-environment-artist": {
   "date": "2026-10-25",
   "title": "3D Environment Artist",
@@ -3643,5 +3616,50 @@
   "region": "remote",
   "fit": "mittel",
   "reason": "Remote-Möglichkeit für 2D/UI-Design; nutzt deine Grafik-Design-Skills."
+ },
+ "https://www.karriere.at/jobs/7932635": {
+  "date": "2026-12-24",
+  "title": "Grafikdesigner*in für unsere Kommunikationsabteilung",
+  "company": "Caritasverband Salzburg",
+  "location": "Salzburg, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Grafikdesign-Stelle für Visuelles & Kommunikation in Salzburg."
+ },
+ "https://at.linkedin.com/jobs/view/junior-professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504678385": {
+  "date": "2026-12-24",
+  "title": "Junior Professor GenAI Workflows in Video Production",
+  "company": "USTP – University of Applied Sciences St. Pölten",
+  "location": "St. Pölten, Niederösterreich, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Spannende Lehrstelle im Bereich Videoproduktion & KI nahe Wien."
+ },
+ "https://at.linkedin.com/jobs/view/junior-marketingmanager-in-at-ista-%C3%B6sterreich-4504025233": {
+  "date": "2026-12-24",
+  "title": "Junior-Marketingmanager:in",
+  "company": "ista Österreich",
+  "location": "Wien, Österreich",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Kreative Junior-Rolle in Wien für Content und Kommunikation."
+ },
+ "https://www.karriere.at/jobs/7932551": {
+  "date": "2026-12-24",
+  "title": "Lehrling Einrichtungsberater",
+  "company": "XXXLutz KG",
+  "location": "Lauterach, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "3D-Software-gestützte Raumplanung und Kundenberatung."
+ },
+ "https://www.stepstone.at/stellenangebote--Mitarbeiter-Badplanung-Back-Office-all-genders-Linz-Fritz-Holter-GmbH--1022045-inline.html": {
+  "date": "2026-12-24",
+  "title": "Mitarbeiter Badplanung & Back Office",
+  "company": "Fritz Holter GmbH",
+  "location": "Linz, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "3D-Badplanung und Raumgestaltung im Fachbereich Sanitär."
  }
 }
