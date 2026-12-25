@@ -1,13 +1,4 @@
 {
- "https://www.workwithindies.com/careers/lightconstruct-3d-environment-artist": {
-  "date": "2026-10-25",
-  "title": "3D Environment Artist",
-  "company": "lightconstruct",
-  "location": "Remote (CET ± 3h)",
-  "region": "remote",
-  "fit": "hoch",
-  "reason": "Perfekter Match: 3D Environment Artist remote in deiner Zeitzone."
- },
  "https://be.linkedin.com/jobs/view/3d-artist-at-keystone-solutions-4481358610": {
   "date": "2026-10-26",
   "title": "3D Artist",
@@ -3661,5 +3652,23 @@
   "region": "oesterreich",
   "fit": "mittel",
   "reason": "3D-Badplanung und Raumgestaltung im Fachbereich Sanitär."
+ },
+ "https://at.linkedin.com/jobs/view/ui-ux-designer-w-m-d-at-flughafen-wien-vienna-airport-4504958206": {
+  "date": "2026-12-25",
+  "title": "UI/UX Designer",
+  "company": "Flughafen Wien - Vienna Airport",
+  "location": "Schwechat, Niederösterreich, Österreich",
+  "region": "oesterreich",
+  "fit": "mittel",
+  "reason": "Deine 2D-, UI- und Interaction-Erfahrung aus Serious Games ist hier gefragt."
+ },
+ "https://at.linkedin.com/jobs/view/elearning-specialist-all-genders-at-don-group-4496928350": {
+  "date": "2026-12-25",
+  "title": "eLearning Specialist",
+  "company": "DoN group",
+  "location": "Wien, Wien, Österreich",
+  "region": "wien",
+  "fit": "mittel",
+  "reason": "Spannende Schnittstelle aus digitaler Content-Erstellung und Wissensvermittlung."
  }
 }
