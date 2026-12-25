@@ -1,8 +1,96 @@
 {
- "generated": "2026-12-24T08:58:25+00:00",
+ "generated": "2026-12-25T09:09:08+00:00",
  "days": 8,
- "count": 351,
+ "count": 360,
  "jobs": [
+  {
+   "title": "Head of Tech & AI @ kugellager-online GmbH & Co. KG",
+   "company": "DEVjobs",
+   "location": "Linz (Stadt), Oberösterreich, Österreich",
+   "posted": "2026-12-25",
+   "url": "https://at.linkedin.com/jobs/view/head-of-tech-ai-%40-kugellager-online-gmbh-co-kg-at-devjobs-4505241371",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Senior Solution Engineer – Simulation and 3D, Europe",
+   "company": "blackshark.ai",
+   "location": "St.Pölten und Umgebung",
+   "posted": "2026-12-24",
+   "url": "https://at.linkedin.com/jobs/view/senior-solution-engineer-%E2%80%93-simulation-and-3d-europe-at-blackshark-ai-4506302031",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Saisonbedienstete*r",
+   "company": "Stadt Wien",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-25",
+   "url": "https://at.linkedin.com/jobs/view/saisonbedienstete-r-at-city-of-vienna-4504252269",
+   "source": "linkedin-at",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "University Assistant Post-Doc (all genders)",
+   "company": "dib, deutscher ingenieurinnenbund",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-21",
+   "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4504599544",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Broadcast & Production Project Manager",
+   "company": "CANAL+ Group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-23",
+   "url": "https://at.linkedin.com/jobs/view/broadcast-production-project-manager-at-canal%2B-group-4505975173",
+   "source": "linkedin-at",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Konstrukteur (m/w/d)",
+   "company": "Avito Behälterbau und Systemtechnik GmbH",
+   "location": "Pramet, Oberösterreich, Österreich",
+   "posted": "2026-12-22",
+   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-d-at-avito-beh%C3%A4lterbau-und-systemtechnik-gmbh-4504473936",
+   "source": "linkedin-at",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "UI/UX Designer (w/m/d)",
+   "company": "Flughafen Wien - Vienna Airport",
+   "location": "Schwechat, Niederösterreich, Österreich",
+   "posted": "2026-12-24",
+   "url": "https://at.linkedin.com/jobs/view/ui-ux-designer-w-m-d-at-flughafen-wien-vienna-airport-4504958206",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "eLearning Specialist (all genders)",
+   "company": "DoN group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-24",
+   "url": "https://at.linkedin.com/jobs/view/elearning-specialist-all-genders-at-don-group-4496928350",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d)",
+   "snippet": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d) Berndorf Band Machinery GmbH Berndorf Teilweise Home-Office Die Berndorf Band Group ist weltweit führend in der Herstellung von Stahlbändern und Bandanlagen. Mit Standorten in Asien, Europa sowie Nord- und Südamerika umfasst die Gruppe das Mutterunternehmen Berndorf Band, internationale Tochtergesellschaften und globale Partnernetzw",
+   "url": "https://www.stepstone.at/stellenangebote--Project-Engineer-Konstruktion-Maschinen-und-Anlagenbau-m-w-d-Berndorf-Berndorf-Band-Machinery-GmbH--1019940-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-25"
+  },
   {
    "title": "Aerodynamiker*",
    "company": "KTM AG",
@@ -40,7 +128,7 @@
    "posted": "2026-12-23",
    "url": "https://at.linkedin.com/jobs/view/junior-professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504678385",
    "source": "linkedin-at",
-   "keyword": "Technical Artist",
+   "keyword": "Virtual Production",
    "first_seen": "2026-12-24"
   },
   {
@@ -60,7 +148,7 @@
    "posted": "2026-12-23",
    "url": "https://at.linkedin.com/jobs/view/studentische-anstellung-im-bereich-application-engineering-w-m-d-at-knorr-bremse-ag-4504691715",
    "source": "linkedin-at",
-   "keyword": "Technical Artist",
+   "keyword": "Game Design",
    "first_seen": "2026-12-24"
   },
   {
@@ -155,7 +243,7 @@
   },
   {
    "title": "Marketing- / Social Media Manager (m/w/d) - Teilzeit",
-   "snippet": "Einblicke Marketing- / Social Media Manager (m/w/d) - Teilzeit LIT Solutions & Services GmbH Gestern veröffentlicht Neuhofen an der Krems Teilzeit 35.658 € – 44.800 € jährlich Erstellung von Foto- und Videocontent, Videoschnitt, Contentplänen sowie Betreuung der Social-Media-Kanäle. Voraussetzung ist Erfahrung im Marketing, Social Media oder Content Creation. Benefit wird nicht angeboten. Mehr anz",
+   "snippet": "Einblicke Marketing- / Social Media Manager (m/w/d) - Teilzeit LIT Solutions & Services GmbH vor 1 Tagen veröffentlicht Neuhofen an der Krems Teilzeit 35.658 € – 44.800 € jährlich Erstellung von Foto- und Videocontent, Videoschnitt, Contentplänen sowie Betreuung der Social-Media-Kanäle. Voraussetzung ist Erfahrung im Marketing, Social Media oder Content Creation. Benefit wird nicht angeboten. Mehr",
    "url": "https://www.karriere.at/jobs/10043298",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -163,7 +251,7 @@
   },
   {
    "title": "Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d)",
-   "snippet": "Einblicke Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d) Caritasverband Salzburg Gestern veröffentlicht Salzburg Vollzeit, Teilzeit Homeoffice 3.190,50 € – 3.910,20 € monatlich Merken",
+   "snippet": "Einblicke Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d) Caritasverband Salzburg vor 1 Tagen veröffentlicht Salzburg Vollzeit, Teilzeit Homeoffice 3.190,50 € – 3.910,20 € monatlich Merken",
    "url": "https://www.karriere.at/jobs/7932635",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -171,7 +259,7 @@
   },
   {
    "title": "Art Director (w/m/d)",
-   "snippet": "Einblicke Art Director (w/m/d) W1 OMNICHANNEL MARKETING GMBH Gestern veröffentlicht Wien Vollzeit Homeoffice ab 3.600 € monatlich Konzeptionierung von 360°-Omnichannel-Kampagnen, grafische Ausarbeitung für alle Kanäle sowie Entwicklung von UI/UX-Konzepten inklusive Klickdummies. Vorausgesetzt wird der routinierte Umgang mit Adobe Creative Cloud. Geboten werden flexible Arbeitszeiten. Mehr anzeigen",
+   "snippet": "Einblicke Art Director (w/m/d) W1 OMNICHANNEL MARKETING GMBH vor 1 Tagen veröffentlicht Wien Vollzeit Homeoffice ab 3.600 € monatlich Konzeptionierung von 360°-Omnichannel-Kampagnen, grafische Ausarbeitung für alle Kanäle sowie Entwicklung von UI/UX-Konzepten inklusive Klickdummies. Vorausgesetzt wird der routinierte Umgang mit Adobe Creative Cloud. Geboten werden flexible Arbeitszeiten. Mehr anze",
    "url": "https://www.karriere.at/jobs/10043214",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -179,7 +267,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG Gestern veröffentlicht Lauterach Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software sowie Kundenberatung und Entwicklung individueller Lösungen. Voraussetzung ist Freude am Umgang mit Menschen. Profitieren Sie von persönlicher Betreuung durch Profis und dem Arbeiten mit moderner Technik in Planung und Organisation",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 1 Tagen veröffentlicht Lauterach Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software sowie Kundenberatung und Entwicklung individueller Lösungen. Voraussetzung ist Freude am Umgang mit Menschen. Profitieren Sie von persönlicher Betreuung durch Profis und dem Arbeiten mit moderner Technik in Planung und Organisa",
    "url": "https://www.karriere.at/jobs/7932551",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -187,7 +275,7 @@
   },
   {
    "title": "Internship - System Engineering (f/m/div)",
-   "snippet": "Internship - System Engineering (f/m/div) Infineon Technologies Austria AG Gestern veröffentlicht Villach Praktika Hauptaufgabe: Dashboard Design, Dashboard Maintenance sowie Sensor Support im Bereich Information Technology und Data Science. Voraussetzung ist ein laufendes Studium in Information Technology oder Mechatronics. Benefits umfassen flexible working hours von Montag bis Freitag. Mehr anz",
+   "snippet": "Internship - System Engineering (f/m/div) Infineon Technologies Austria AG vor 1 Tagen veröffentlicht Villach Praktika Hauptaufgabe: Dashboard Design, Dashboard Maintenance sowie Sensor Support im Bereich Information Technology und Data Science. Voraussetzung ist ein laufendes Studium in Information Technology oder Mechatronics. Benefits umfassen flexible working hours von Montag bis Freitag. Mehr",
    "url": "https://www.karriere.at/jobs/7932224",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -195,7 +283,7 @@
   },
   {
    "title": "Mitarbeiter Badplanung & Back Office (all genders)",
-   "snippet": "Mitarbeiter Badplanung & Back Office (all genders) Fritz Holter GmbH Linz HOLTER macht´s einfach - Der Sanitär- und Heizungsgroßhändler sorgt seit über 150 Jahren für innovative Lösungen rund ums Haus. Von Sanitär über Heizung und Klima bis zur gesamten Haustechnik: Wir unterstützen unsere Kunden mit durchdachten Produkten, fundierter Beratung und kompetentem Service. In mehr vor 1 Stunde NEU",
+   "snippet": "Mitarbeiter Badplanung & Back Office (all genders) Fritz Holter GmbH Linz HOLTER macht´s einfach - Der Sanitär- und Heizungsgroßhändler sorgt seit über 150 Jahren für innovative Lösungen rund ums Haus. Von Sanitär über Heizung und Klima bis zur gesamten Haustechnik: Wir unterstützen unsere Kunden mit durchdachten Produkten, fundierter Beratung und kompetentem Service. In mehr vor 1 Tag",
    "url": "https://www.stepstone.at/stellenangebote--Mitarbeiter-Badplanung-Back-Office-all-genders-Linz-Fritz-Holter-GmbH--1022045-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -513,7 +601,7 @@
   },
   {
    "title": "Marketing Mitarbeiter (m/w/d)",
-   "snippet": "Marketing Mitarbeiter (m/w/d) i-Alarmsysteme GmbH vor 1 Tagen veröffentlicht Weikersdorf am Steinfelde Vollzeit, Teilzeit ab 2.500 € monatlich Sie planen Content über alle Kanäle, verwalten den Webshop und betreuen Social-Media-Kanäle. Voraussetzung sind 2-4 Jahre Berufserfahrung im digitalen und Print-Marketing. Geboten werden flexible Arbeitszeiten sowie ein Essenszuschuss für Mittagessen. Mehr ",
+   "snippet": "Marketing Mitarbeiter (m/w/d) i-Alarmsysteme GmbH vor 2 Tagen veröffentlicht Weikersdorf am Steinfelde Vollzeit, Teilzeit ab 2.500 € monatlich Sie planen Content über alle Kanäle, verwalten den Webshop und betreuen Social-Media-Kanäle. Voraussetzung sind 2-4 Jahre Berufserfahrung im digitalen und Print-Marketing. Geboten werden flexible Arbeitszeiten sowie ein Essenszuschuss für Mittagessen. Mehr ",
    "url": "https://www.karriere.at/jobs/10042951",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -521,7 +609,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG Gestern veröffentlicht Steyr Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software sowie Kundenberatung und Entwicklung individueller Raumlösungen. Voraussetzung ist Freude am Umgang mit Menschen. Geboten wird Arbeiten mit moderner Technik in Planung und Organisation sowie persönliche Betreuung. Mehr anzeigen Merken",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 2 Tagen veröffentlicht Steyr Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software sowie Kundenberatung und Entwicklung individueller Raumlösungen. Voraussetzung ist Freude am Umgang mit Menschen. Geboten wird Arbeiten mit moderner Technik in Planung und Organisation sowie persönliche Betreuung. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7931630",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -586,7 +674,7 @@
    "posted": "2026-12-21",
    "url": "https://at.linkedin.com/jobs/view/techniker-in-at-konrad-sonnensegel-4502875405",
    "source": "linkedin-at",
-   "keyword": "3D Artist",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-22"
   },
   {
@@ -636,7 +724,7 @@
    "posted": "2026-12-21",
    "url": "https://at.linkedin.com/jobs/view/design-lead-at-head-4504578842",
    "source": "linkedin-at",
-   "keyword": "3D Artist",
+   "keyword": "Concept Artist",
    "first_seen": "2026-12-22"
   },
   {
@@ -931,7 +1019,7 @@
   },
   {
    "title": "Model Mechanical Designer (m/f/d)",
-   "snippet": "Einblicke Videos Model Mechanical Designer (m/f/d) ANDRITZ Heute veröffentlicht Graz Vollzeit Homeoffice ab 3.117,04 € monatlich Du konstruierst hydraulische Modelle und Prüfstandskomponenten mit 3D-CAD-Systemen und erstellst fertigungsgerechte Zeichnungen. Voraussetzung ist eine abgeschlossene Ausbildung im Bereich Konstruktion oder Maschinenbau mit mindestens zwei Jahren Berufserfahrung. Dich er",
+   "snippet": "Einblicke Videos Model Mechanical Designer (m/f/d) ANDRITZ vor 3 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.117,04 € monatlich Du konstruierst hydraulische Modelle und Prüfstandskomponenten mit 3D-CAD-Systemen und erstellst fertigungsgerechte Zeichnungen. Voraussetzung ist eine abgeschlossene Ausbildung im Bereich Konstruktion oder Maschinenbau mit mindestens zwei Jahren Berufserfahrung. D",
    "url": "https://www.karriere.at/jobs/7930760",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -939,7 +1027,7 @@
   },
   {
    "title": "Senior Grafik Designer (w/m/x)",
-   "snippet": "Senior Grafik Designer (w/m/x) APEX Gaming Technology GmbH vor 2 Tagen veröffentlicht Hagenberg im Mühlkreis Vollzeit Homeoffice ab 45.738 € jährlich Erstellung von animierten Grafiken, Game-Interfaces und einer AI-gestützten Content-Pipeline gehören zu deinen Aufgaben. Vorausgesetzt wird eine Ausbildung im Bereich Grafik/Medien Design sowie Erfahrung mit der Adobe Creative Suite. Profitiere von k",
+   "snippet": "Senior Grafik Designer (w/m/x) APEX Gaming Technology GmbH vor 3 Tagen veröffentlicht Hagenberg im Mühlkreis Vollzeit Homeoffice ab 45.738 € jährlich Erstellung von animierten Grafiken, Game-Interfaces und einer AI-gestützten Content-Pipeline gehören zu deinen Aufgaben. Vorausgesetzt wird eine Ausbildung im Bereich Grafik/Medien Design sowie Erfahrung mit der Adobe Creative Suite. Profitiere von k",
    "url": "https://www.karriere.at/jobs/10042880",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -955,7 +1043,7 @@
   },
   {
    "title": "Konstrukteur (m/w/d)",
-   "snippet": "Konstrukteur (m/w/d) Lindner-Recyclingtech GmbH Spittal an der Drau Lindner steht für Innovation, Technik und nachhaltige Lösungen in der Recyclingbranche. Als international erfolgreiches Familienunternehmen verbinden wir regionale Verbundenheit mit globalem Denken – und Menschen, die etwas bewegen wollen. Bist du bereit, die Zukunft der Recyclingtechnik aktiv mitz mehr vor 2 Tagen",
+   "snippet": "Konstrukteur (m/w/d) Lindner-Recyclingtech GmbH Spittal an der Drau Lindner steht für Innovation, Technik und nachhaltige Lösungen in der Recyclingbranche. Als international erfolgreiches Familienunternehmen verbinden wir regionale Verbundenheit mit globalem Denken – und Menschen, die etwas bewegen wollen. Bist du bereit, die Zukunft der Recyclingtechnik aktiv mitz mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-m-w-d-Spittal-an-der-Drau-Lindner-Recyclingtech-GmbH--1021700-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -971,7 +1059,7 @@
   },
   {
    "title": "Facharbeiter Molding (M/W/D)",
-   "snippet": "Facharbeiter Molding (M/W/D) DB Dynamic Personaldienste GmbH 1110 Wien Schnelle Bewerbung Dynamic Personaldienste blickt auf über 40 Jahre Erfahrung in der Personaldienstleistung zurück. Die hohe Arbeitszufriedenheit und die lange Zugehörigkeitsdauer unserer MitarbeiterInnen hebt uns vom Mitbewerb ab. Für unseren Partner, welcher hochwertige Medizinprodukte, wie Prothesen, mehr vor 2 Tagen",
+   "snippet": "Facharbeiter Molding (M/W/D) DB Dynamic Personaldienste GmbH 1110 Wien Schnelle Bewerbung Dynamic Personaldienste blickt auf über 40 Jahre Erfahrung in der Personaldienstleistung zurück. Die hohe Arbeitszufriedenheit und die lange Zugehörigkeitsdauer unserer MitarbeiterInnen hebt uns vom Mitbewerb ab. Für unseren Partner, welcher hochwertige Medizinprodukte, wie Prothesen, mehr vor 3 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Facharbeiter-Molding-M-W-D-1110-Wien-DB-Dynamic-Personaldienste-GmbH--899800-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
@@ -1063,7 +1151,7 @@
   },
   {
    "title": "Mediengestalter:in",
-   "snippet": "Mediengestalter:in Stadt Graz - Personalamt vor 3 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.178 € monatlich Gestalten Sie Print- und Digitalmedien mit Schwerpunkt Editorial Design und entwickeln Sie Infografiken sowie Präsentationen. Vorausgesetzt wird eine abgeschlossene Ausbildung im Grafikdesign. Profitieren Sie von flexiblen Arbeitszeiten und kostenloser Weiterbildung. Mehr anzeigen M",
+   "snippet": "Mediengestalter:in Stadt Graz - Personalamt vor 4 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.178 € monatlich Gestalten Sie Print- und Digitalmedien mit Schwerpunkt Editorial Design und entwickeln Sie Infografiken sowie Präsentationen. Vorausgesetzt wird eine abgeschlossene Ausbildung im Grafikdesign. Profitieren Sie von flexiblen Arbeitszeiten und kostenloser Weiterbildung. Mehr anzeigen M",
    "url": "https://www.karriere.at/jobs/7928867",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1198,7 +1286,7 @@
    "posted": "2026-12-18",
    "url": "https://at.linkedin.com/jobs/view/architekt-in-im-holzsystembau-m-w-d-at-woodrocks-bau-gmbh-4502529962",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-19"
   },
   {
@@ -1268,7 +1356,7 @@
    "posted": "2026-12-18",
    "url": "https://at.linkedin.com/jobs/view/senior-sound-designer-at-igt-4502513670",
    "source": "linkedin-at",
-   "keyword": "Unreal Engine",
+   "keyword": "Realtime Artist",
    "first_seen": "2026-12-19"
   },
   {
@@ -1278,7 +1366,7 @@
    "posted": "2026-12-18",
    "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4503923065",
    "source": "linkedin-at",
-   "keyword": "Realtime Artist",
+   "keyword": "Unreal Engine",
    "first_seen": "2026-12-19"
   },
   {
@@ -2593,7 +2681,7 @@
   },
   {
    "title": "Expert Trends & Collections (m/w/d)",
-   "snippet": "Expert Trends & Collections (m/w/d) MAM Baby Österreich vor 5 Tagen veröffentlicht Wien Vollzeit, Teilzeit Verantwortung für den globalen Kollektionsprozess von der Trendanalyse bis zur Markteinführung und Entwicklung von Farben und Mustern. Vorausgesetzt wird ein abgeschlossenes Studium in Design sowie sehr gute Kenntnisse in Adobe Illustrator und InDesign. Profitieren Sie von der Zusammenarbeit ",
+   "snippet": "Expert Trends & Collections (m/w/d) MAM Baby Österreich vor 6 Tagen veröffentlicht Wien Vollzeit, Teilzeit Verantwortung für den globalen Kollektionsprozess von der Trendanalyse bis zur Markteinführung und Entwicklung von Farben und Mustern. Vorausgesetzt wird ein abgeschlossenes Studium in Design sowie sehr gute Kenntnisse in Adobe Illustrator und InDesign. Profitieren Sie von der Zusammenarbeit ",
    "url": "https://www.karriere.at/jobs/10042476",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -2738,8 +2826,8 @@
    "first_seen": "2026-12-19"
   },
   {
-   "title": "Wien Neu (Senior) Lecturer/Researcher für Kreislaufwirtschaft und sozial-ökologische Transformation (m/w/d) Fakultät Industrial Engineering",
-   "snippet": "Wien Neu (Senior) Lecturer/Researcher für Kreislaufwirtschaft und sozial-ökologische Transformation (m/w/d) Fakultät Industrial Engineering",
+   "title": "Wien (Senior) Lecturer/Researcher für Kreislaufwirtschaft und sozial-ökologische Transformation (m/w/d) Fakultät Industrial Engineering",
+   "snippet": "Wien (Senior) Lecturer/Researcher für Kreislaufwirtschaft und sozial-ökologische Transformation (m/w/d) Fakultät Industrial Engineering",
    "url": "https://technikum-wien.softgarden.io/job/69490118/-Senior-Lecturer-Researcher-f-r-Kreislaufwirtschaft-und-sozial-kologische-Transformation-m-w-d-?jobDbPVId=293958693",
    "source": "technikum-wien",
    "keyword": "",
@@ -2795,7 +2883,7 @@
   },
   {
    "title": "Marketing Designer",
-   "snippet": "PL Playson EUROPE Marketing Designer Remote — European Union Full-time Any level 1 week ago Art & Animation Salary not disclosed",
+   "snippet": "PL Playson EUROPE Marketing Designer Remote — European Union Full-time Any level 2 weeks ago Art & Animation Salary not disclosed",
    "url": "https://gamejobsremote.com/jobs/playson-marketing-designer-bc40b62a",
    "source": "gamejobsremote",
    "keyword": "",
@@ -2858,7 +2946,7 @@
    "posted": "2026-12-17",
    "url": "https://at.linkedin.com/jobs/view/3d-visualisierer-in-at-comm-ag-4501669248",
    "source": "linkedin-at",
-   "keyword": "3D Artist",
+   "keyword": "Environment Artist",
    "first_seen": "2026-12-17"
   },
   {
@@ -2868,7 +2956,7 @@
    "posted": "2026-12-17",
    "url": "https://at.linkedin.com/jobs/view/grafik-motion-designer-in-m-w-d-at-comm-ag-4501664324",
    "source": "linkedin-at",
-   "keyword": "3D Artist",
+   "keyword": "Concept Artist",
    "first_seen": "2026-12-17"
   },
   {
@@ -3098,7 +3186,7 @@
    "posted": "2026-12-14",
    "url": "https://at.linkedin.com/jobs/view/studentische-r-mitarbeiter-in-at-research-unit-water-quality-management-4503433273",
    "source": "linkedin-at",
-   "keyword": "Technical Artist",
+   "keyword": "Realtime Artist",
    "first_seen": "2026-12-17"
   },
   {
@@ -3233,7 +3321,7 @@
   },
   {
    "title": "Marketing Koordinator:in",
-   "snippet": "Marketing Koordinator:in Raiffeisen in Tirol vor 6 Tagen veröffentlicht Reutte, Zams Vollzeit, Teilzeit ab 42.000 € jährlich Steuerung von Content, grafische Gestaltung von Marketingmaterialien, Website-Pflege sowie Organisation von Kampagnen und Events. Voraussetzung sind sichere Kenntnisse in Adobe InDesign, Photoshop, Illustrator und Canva. Geboten wird eine langfristige Perspektive mit flexibl",
+   "snippet": "Marketing Koordinator:in Raiffeisen in Tirol Heute veröffentlicht Reutte, Zams Vollzeit, Teilzeit ab 42.000 € jährlich Steuerung von Content, grafische Gestaltung von Marketingmaterialien, Website-Pflege sowie Organisation von Kampagnen und Events. Voraussetzung sind sichere Kenntnisse in Adobe InDesign, Photoshop, Illustrator und Canva. Geboten wird eine langfristige Perspektive mit flexiblen Arb",
    "url": "https://www.karriere.at/jobs/7927151",
    "source": "karriere.at",
    "keyword": "Illustrator",

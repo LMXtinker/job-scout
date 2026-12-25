@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T08:58:25+00:00",
- "jobs": 324,
- "new": 24,
- "recent": 351,
+ "generated": "2026-12-25T09:09:08+00:00",
+ "jobs": 305,
+ "new": 9,
+ "recent": 360,
  "sources": {
   "linkedin-at": {
-   "jobs": 120,
-   "errors": 9
+   "jobs": 103,
+   "errors": 17
   },
   "linkedin-remote-eu": {
    "jobs": 0,
@@ -29,7 +29,7 @@
    "errors": 0
   },
   "gamesindustry.biz": {
-   "jobs": 16,
+   "jobs": 15,
    "errors": 0
   },
   "workwithindies": {
@@ -37,7 +37,7 @@
    "errors": 0
   },
   "remotegamejobs": {
-   "jobs": 13,
+   "jobs": 12,
    "errors": 0
   },
   "gamejobsremote": {

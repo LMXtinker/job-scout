@@ -1,234 +1,94 @@
 {
- "generated": "2026-12-24T08:58:25+00:00",
- "count": 24,
+ "generated": "2026-12-25T09:09:08+00:00",
+ "count": 9,
  "jobs": [
   {
-   "title": "Aerodynamiker*",
-   "company": "KTM AG",
-   "location": "Munderfing, Oberösterreich, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/aerodynamiker-at-ktm-ag-4505972805",
-   "source": "linkedin-at",
-   "keyword": "3D Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Professor GenAI Workflows in Video Production (f/m/d)",
-   "company": "USTP – University of Applied Sciences St. Pölten",
-   "location": "St. Pölten, Niederösterreich, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504666973",
+   "title": "Head of Tech & AI @ kugellager-online GmbH & Co. KG",
+   "company": "DEVjobs",
+   "location": "Linz (Stadt), Oberösterreich, Österreich",
+   "posted": "2026-12-25",
+   "url": "https://at.linkedin.com/jobs/view/head-of-tech-ai-%40-kugellager-online-gmbh-co-kg-at-devjobs-4505241371",
    "source": "linkedin-at",
    "keyword": "Technical Artist",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Digital Solution Architect – AI & Business Innovation (w/m/d)",
-   "company": "Pankl Aerospace Systems",
-   "location": "Kapfenberg, Steiermark, Österreich",
-   "posted": "2026-12-22",
-   "url": "https://at.linkedin.com/jobs/view/digital-solution-architect-%E2%80%93-ai-business-innovation-w-m-d-at-pankl-aerospace-systems-4505110645",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Junior Professor GenAI Workflows in Video Production (f/m/d)",
-   "company": "USTP – University of Applied Sciences St. Pölten",
-   "location": "St. Pölten, Niederösterreich, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/junior-professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504678385",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Senior SharePoint Online Developer, Power Apps & UX/UI – Hybrid Vienna",
-   "company": "All European Careers",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/senior-sharepoint-online-developer-power-apps-ux-ui-%E2%80%93-hybrid-vienna-at-all-european-careers-4504672149",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Studentische Anstellung im Bereich Application Engineering (w/m/d)",
-   "company": "Knorr-Bremse",
-   "location": "Mödling, Niederösterreich, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/studentische-anstellung-im-bereich-application-engineering-w-m-d-at-knorr-bremse-ag-4504691715",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "2 positions as University Assistant without Ph.D. (m/f/d)",
-   "company": "Universität Graz",
-   "location": "Graz, Steiermark, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/2-positions-as-university-assistant-without-ph-d-m-f-d-at-university-of-graz-4505685762",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "University Assistant Postdoctoral, Life Sciences",
-   "company": "Universität Wien",
-   "location": "Innere Stadt, Wien, Österreich",
-   "posted": "2026-12-20",
-   "url": "https://at.linkedin.com/jobs/view/university-assistant-postdoctoral-life-sciences-at-university-of-vienna-4504390370",
-   "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Marketing Assistenz (m/w/d)",
-   "company": "Wiesinger Bau GmbH",
-   "location": "Tumeltsham, Oberösterreich, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/marketing-assistenz-m-w-d-at-wiesinger-bau-gmbh-4503822027",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Marketing Specialist – Digital & Content (m/w/d)",
-   "company": "Raiffeisenbank Kitzbühel - St. Johann",
-   "location": "Kitzbühel, Tirol, Österreich",
+   "title": "Senior Solution Engineer – Simulation and 3D, Europe",
+   "company": "blackshark.ai",
+   "location": "St.Pölten und Umgebung",
    "posted": "2026-12-24",
-   "url": "https://at.linkedin.com/jobs/view/marketing-specialist-%E2%80%93-digital-content-m-w-d-at-raiffeisenbank-kitzb%C3%BChel-st-johann-4504966154",
+   "url": "https://at.linkedin.com/jobs/view/senior-solution-engineer-%E2%80%93-simulation-and-3d-europe-at-blackshark-ai-4506302031",
    "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Marketing Koordinator:in",
-   "company": "Raiffeisenbank Oberland-Reutte eGen",
-   "location": "Reutte, Tirol, Österreich",
-   "posted": "2026-12-24",
-   "url": "https://at.linkedin.com/jobs/view/marketing-koordinator-in-at-raiffeisenbank-oberland-reutte-egen-4504953694",
+   "title": "Saisonbedienstete*r",
+   "company": "Stadt Wien",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-25",
+   "url": "https://at.linkedin.com/jobs/view/saisonbedienstete-r-at-city-of-vienna-4504252269",
    "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Junior-Marketingmanager:in",
-   "company": "ista Österreich",
-   "location": "Wien, Österreich",
+   "title": "University Assistant Post-Doc (all genders)",
+   "company": "dib, deutscher ingenieurinnenbund",
+   "location": "Wien, Wien, Österreich",
    "posted": "2026-12-21",
-   "url": "https://at.linkedin.com/jobs/view/junior-marketingmanager-in-at-ista-%C3%B6sterreich-4504025233",
+   "url": "https://at.linkedin.com/jobs/view/university-assistant-post-doc-all-genders-at-german-association-of-women-engineers-dib-deutscher-ingenieurinnenbund-4504599544",
    "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Konstrukteur für Spritzgusswerkzeuge (m/w/d)",
-   "company": "FUSO - Joh. Fuchs & Sohn GmbH",
-   "location": "Ybbsitz, Niederösterreich, Österreich",
+   "title": "Broadcast & Production Project Manager",
+   "company": "CANAL+ Group",
+   "location": "Wien, Wien, Österreich",
    "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-f%C3%BCr-spritzgusswerkzeuge-m-w-d-at-fuso-joh-fuchs-sohn-gmbh-4505959761",
+   "url": "https://at.linkedin.com/jobs/view/broadcast-production-project-manager-at-canal%2B-group-4505975173",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-24"
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Konstrukteur Maschinen- und Anlagenbau (m/w/d) Schwerpunkt Stahlwasserbau und Druckrohrleitungen",
-   "company": "Bilfinger Region DACH",
-   "location": "Wels, Oberösterreich, Österreich",
+   "title": "Konstrukteur (m/w/d)",
+   "company": "Avito Behälterbau und Systemtechnik GmbH",
+   "location": "Pramet, Oberösterreich, Österreich",
    "posted": "2026-12-22",
-   "url": "https://at.linkedin.com/jobs/view/konstrukteur-maschinen-und-anlagenbau-m-w-d-schwerpunkt-stahlwasserbau-und-druckrohrleitungen-at-bilfinger-region-dach-4503181537",
+   "url": "https://at.linkedin.com/jobs/view/konstrukteur-m-w-d-at-avito-beh%C3%A4lterbau-und-systemtechnik-gmbh-4504473936",
    "source": "linkedin-at",
    "keyword": "3D Designer",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Senior CAD Konstrukteur (m/w/d)",
-   "company": "Employer Brand Anchor",
-   "location": "Hallein, Salzburg, Österreich",
-   "posted": "2026-12-22",
-   "url": "https://at.linkedin.com/jobs/view/senior-cad-konstrukteur-m-w-d-at-employer-brand-anchor-4505160612",
+   "title": "UI/UX Designer (w/m/d)",
+   "company": "Flughafen Wien - Vienna Airport",
+   "location": "Schwechat, Niederösterreich, Österreich",
+   "posted": "2026-12-24",
+   "url": "https://at.linkedin.com/jobs/view/ui-ux-designer-w-m-d-at-flughafen-wien-vienna-airport-4504958206",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Marketing- / Social Media Manager (m/w/d) - Teilzeit",
-   "snippet": "Einblicke Marketing- / Social Media Manager (m/w/d) - Teilzeit LIT Solutions & Services GmbH Gestern veröffentlicht Neuhofen an der Krems Teilzeit 35.658 € – 44.800 € jährlich Erstellung von Foto- und Videocontent, Videoschnitt, Contentplänen sowie Betreuung der Social-Media-Kanäle. Voraussetzung ist Erfahrung im Marketing, Social Media oder Content Creation. Benefit wird nicht angeboten. Mehr anz",
-   "url": "https://www.karriere.at/jobs/10043298",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d)",
-   "snippet": "Einblicke Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d) Caritasverband Salzburg Gestern veröffentlicht Salzburg Vollzeit, Teilzeit Homeoffice 3.190,50 € – 3.910,20 € monatlich Merken",
-   "url": "https://www.karriere.at/jobs/7932635",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Art Director (w/m/d)",
-   "snippet": "Einblicke Art Director (w/m/d) W1 OMNICHANNEL MARKETING GMBH Gestern veröffentlicht Wien Vollzeit Homeoffice ab 3.600 € monatlich Konzeptionierung von 360°-Omnichannel-Kampagnen, grafische Ausarbeitung für alle Kanäle sowie Entwicklung von UI/UX-Konzepten inklusive Klickdummies. Vorausgesetzt wird der routinierte Umgang mit Adobe Creative Cloud. Geboten werden flexible Arbeitszeiten. Mehr anzeigen",
-   "url": "https://www.karriere.at/jobs/10043214",
-   "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG Gestern veröffentlicht Lauterach Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software sowie Kundenberatung und Entwicklung individueller Lösungen. Voraussetzung ist Freude am Umgang mit Menschen. Profitieren Sie von persönlicher Betreuung durch Profis und dem Arbeiten mit moderner Technik in Planung und Organisation",
-   "url": "https://www.karriere.at/jobs/7932551",
-   "source": "karriere.at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Internship - System Engineering (f/m/div)",
-   "snippet": "Internship - System Engineering (f/m/div) Infineon Technologies Austria AG Gestern veröffentlicht Villach Praktika Hauptaufgabe: Dashboard Design, Dashboard Maintenance sowie Sensor Support im Bereich Information Technology und Data Science. Voraussetzung ist ein laufendes Studium in Information Technology oder Mechatronics. Benefits umfassen flexible working hours von Montag bis Freitag. Mehr anz",
-   "url": "https://www.karriere.at/jobs/7932224",
-   "source": "karriere.at",
    "keyword": "Game Design",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Mitarbeiter Badplanung & Back Office (all genders)",
-   "snippet": "Mitarbeiter Badplanung & Back Office (all genders) Fritz Holter GmbH Linz HOLTER macht´s einfach - Der Sanitär- und Heizungsgroßhändler sorgt seit über 150 Jahren für innovative Lösungen rund ums Haus. Von Sanitär über Heizung und Klima bis zur gesamten Haustechnik: Wir unterstützen unsere Kunden mit durchdachten Produkten, fundierter Beratung und kompetentem Service. In mehr vor 1 Stunde NEU",
-   "url": "https://www.stepstone.at/stellenangebote--Mitarbeiter-Badplanung-Back-Office-all-genders-Linz-Fritz-Holter-GmbH--1022045-inline.html",
+   "title": "eLearning Specialist (all genders)",
+   "company": "DoN group",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-24",
+   "url": "https://at.linkedin.com/jobs/view/elearning-specialist-all-genders-at-don-group-4496928350",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d)",
+   "snippet": "Project Engineer - Konstruktion Maschinen- und Anlagenbau (m/w/d) Berndorf Band Machinery GmbH Berndorf Teilweise Home-Office Die Berndorf Band Group ist weltweit führend in der Herstellung von Stahlbändern und Bandanlagen. Mit Standorten in Asien, Europa sowie Nord- und Südamerika umfasst die Gruppe das Mutterunternehmen Berndorf Band, internationale Tochtergesellschaften und globale Partnernetzw",
+   "url": "https://www.stepstone.at/stellenangebote--Project-Engineer-Konstruktion-Maschinen-und-Anlagenbau-m-w-d-Berndorf-Berndorf-Band-Machinery-GmbH--1019940-inline.html",
    "source": "stepstone",
    "keyword": "3D Artist",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "location": "Remote – Remote job",
-   "posted": "2026-12-23",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-   "source": "arbeitnow",
-   "snippet": "Geometry with consequences. Deep learning on 3D CAD data where correctness translates into steel and aluminum, not pixels. The ultimate tinkerer's playground. Physical machines, shop floors, and modern cloud architectures all in one stack. Tangible impact. Your work feeds the data pipelines that pow",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Staff Product Designer, AI Models",
-   "company": "gitlab",
-   "location": "Remote – Remote",
-   "posted": "2026-12-24",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
-   "source": "arbeitnow",
-   "snippet": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Staff Product Designer, AI Automations and Events",
-   "company": "gitlab",
-   "location": "Remote – Remote",
-   "posted": "2026-12-24",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
-   "source": "arbeitnow",
-   "snippet": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   }
  ]
 }
