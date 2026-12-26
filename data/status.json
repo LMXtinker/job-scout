@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-25T09:09:08+00:00",
- "jobs": 305,
- "new": 9,
- "recent": 360,
+ "generated": "2026-12-26T08:46:15+00:00",
+ "jobs": 483,
+ "new": 35,
+ "recent": 339,
  "sources": {
   "linkedin-at": {
-   "jobs": 103,
-   "errors": 17
+   "jobs": 81,
+   "errors": 19
   },
   "linkedin-remote-eu": {
-   "jobs": 0,
-   "errors": 36
+   "jobs": 19,
+   "errors": 34
   },
   "karriere.at": {
-   "jobs": 47,
+   "jobs": 49,
    "errors": 0
   },
   "ams-allejobs": {
@@ -21,7 +21,7 @@
    "errors": 0
   },
   "stepstone": {
-   "jobs": 25,
+   "jobs": 208,
    "errors": 0
   },
   "hitmarker": {
@@ -37,11 +37,11 @@
    "errors": 0
   },
   "remotegamejobs": {
-   "jobs": 12,
+   "jobs": 11,
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 1,
+   "jobs": 2,
    "errors": 0
   },
   "remotive": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 3,
+   "jobs": 1,
    "errors": 0
   },
   "moon-studios": {
