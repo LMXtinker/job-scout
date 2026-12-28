@@ -1,26 +1,204 @@
 {
- "generated": "2026-12-27T08:58:03+00:00",
- "count": 2,
+ "generated": "2026-12-28T09:55:42+00:00",
+ "count": 21,
  "jobs": [
   {
-   "title": "Head of Events and Experiences (m/f/d)",
-   "company": "zooom productions gmbh",
-   "location": "Fuschl am See, Salzburg, Österreich",
-   "posted": "2026-12-23",
-   "url": "https://at.linkedin.com/jobs/view/head-of-events-and-experiences-m-f-d-at-zooom-productions-gmbh-4505914619",
+   "title": "Internship Film Production (Technical + Postproduction Dept.)",
+   "company": "ATTIC Film",
+   "location": "Salzburg, Salzburg, Österreich",
+   "posted": "2026-12-26",
+   "url": "https://at.linkedin.com/jobs/view/internship-film-production-technical-%2B-postproduction-dept-at-attic-film-4504704609",
    "source": "linkedin-at",
-   "keyword": "Unreal Engine",
-   "first_seen": "2026-12-27"
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-28"
   },
   {
-   "title": "BIM Specialist (m/w/d)",
-   "company": "BHM INGENIEURE - Engineering & Consulting GmbH",
-   "location": "Graz, Steiermark, Österreich",
-   "posted": "2026-12-26",
-   "url": "https://at.linkedin.com/jobs/view/bim-specialist-m-w-d-at-bhm-ingenieure-engineering-consulting-gmbh-4504292487",
+   "title": "Acoustic Engineer (f/m/x)",
+   "company": "USound GmbH",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-28",
+   "url": "https://at.linkedin.com/jobs/view/acoustic-engineer-f-m-x-at-usound-gmbh-4504783419",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Senior Full Stack Developer (m/f/d)",
+   "company": "UBIMET Gruppe",
+   "location": "Wien, Österreich",
+   "posted": "2026-12-27",
+   "url": "https://at.linkedin.com/jobs/view/senior-full-stack-developer-m-f-d-at-ubimet-group-4506657485",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "B_solution Bautechnischer Zeichner (m/w/d)",
+   "company": "binderholz group",
+   "location": "Hallein, Salzburg, Österreich",
+   "posted": "2026-12-25",
+   "url": "https://at.linkedin.com/jobs/view/b-solution-bautechnischer-zeichner-m-w-d-at-binderholz-group-4504254348",
    "source": "linkedin-at",
    "keyword": "3D Generalist",
-   "first_seen": "2026-12-27"
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Robotics Perception Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark, Steiermark, Österreich",
+   "posted": "2026-12-27",
+   "url": "https://at.linkedin.com/jobs/view/robotics-perception-engineer-f-m-x-at-rosendahl-nextrom-gmbh-4504734819",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Playable Ads Creative Producer",
+   "company": "X-FLOW",
+   "location": "Warschau, Voivod Masowien, Polen",
+   "posted": "2026-12-23",
+   "url": "https://pl.linkedin.com/jobs/view/playable-ads-creative-producer-at-x-flow-4505989855",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Audio and Video Producer",
+   "company": "Acast",
+   "location": "Berlin",
+   "posted": "2026-12-15",
+   "url": "https://de.linkedin.com/jobs/view/audio-and-video-producer-at-acast-4501414670",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Modeleur·se Revit, niveau expert (h/f/x)",
+   "company": "BFF architectes",
+   "location": "Luxemburg, Luxemburg, Luxemburg",
+   "posted": "2026-12-26",
+   "url": "https://lu.linkedin.com/jobs/view/modeleur%C2%B7se-revit-niveau-expert-h-f-x-at-bff-architectes-4505277158",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Infrastructure BIM Modeller",
+   "company": "Arup",
+   "location": "Mailand, Lombardei, Italien",
+   "posted": "2026-12-21",
+   "url": "https://it.linkedin.com/jobs/view/infrastructure-bim-modeller-at-arup-4504592242",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Modelador Civil 3D",
+   "company": "CAD & BIM SERVICES",
+   "location": "Valencia, Valencia, Spanien",
+   "posted": "2026-12-22",
+   "url": "https://es.linkedin.com/jobs/view/modelador-civil-3d-at-cad-bim-services-4503183440",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "BIM Modeleur Ouvrages d’art",
+   "company": "Arcadis",
+   "location": "Straßburg, Großer Osten, Frankreich",
+   "posted": "2026-12-26",
+   "url": "https://fr.linkedin.com/jobs/view/bim-modeleur-ouvrages-d%E2%80%99art-at-arcadis-4502858927",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "BIM Modelleur | Almelo | Fulltime",
+   "company": "Ten Brinke",
+   "location": "Almelo, Overijssel, Niederlande",
+   "posted": "2026-12-25",
+   "url": "https://nl.linkedin.com/jobs/view/bim-modelleur-almelo-fulltime-at-ten-brinke-4439226510",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Dessinateur Concepteur CAO expérimenté SOLIDWORKS (H/F)",
+   "company": "ETUDE ET PROJET - Cabinet de recrutement",
+   "location": "Paris, Île-de-France, Frankreich",
+   "posted": "2026-12-22",
+   "url": "https://fr.linkedin.com/jobs/view/dessinateur-concepteur-cao-exp%C3%A9riment%C3%A9-solidworks-h-f-at-etude-et-projet-cabinet-de-recrutement-4505161784",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Lead Game Designer (Gameplay)",
+   "company": "Press Fire Games",
+   "location": "Vasa Kellakiou, Bezirk Limassol, Zypern",
+   "posted": "2026-12-23",
+   "url": "https://cy.linkedin.com/jobs/view/lead-game-designer-gameplay-at-press-fire-games-4506109380",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Senior Technical Game Designer",
+   "company": "Triband",
+   "location": "Kopenhagen, Hauptstadtregion, Dänemark",
+   "posted": "2026-12-22",
+   "url": "https://dk.linkedin.com/jobs/view/senior-technical-game-designer-at-triband-4503174708",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Technischer Zeichner (m/w/d)",
+   "snippet": "Technischer Zeichner (m/w/d) Standout GmbH vor 4 Tagen veröffentlichtGesponsert Salzburg (Stadt) Vollzeit Homeoffice ab 2.528,04 € monatlich Entwerfen Sie innovative Messestände und Eventflächen durch 3D-Konstruktionen sowie Visualisierungen. Vorausgesetzt wird eine fundierte technische Ausbildung im Holz-, Metall- oder Innenausbau. Profitieren Sie von einer offenen Arbeitsatmosphäre mit flachen H",
+   "url": "https://www.karriere.at/jobs/10043195",
+   "source": "karriere.at",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Hello World Studios is hiring a 3D Generalist (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "snippet": "Hello World Studios is hiring a 3D Generalist (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "url": "https://www.workwithindies.com/careers/hello-world-studios-3d-generalist-mid-senior",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Hello World Studios is hiring a 3D Artist (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "snippet": "Hello World Studios is hiring a 3D Artist (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "url": "https://www.workwithindies.com/careers/hello-world-studios-3d-artist-mid-senior",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Hello World Studios is hiring a 3D Animator (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "snippet": "Hello World Studios is hiring a 3D Animator (Mid/Senior) to join their team in Abu Dhabi, UAE Learn More",
+   "url": "https://www.workwithindies.com/careers/hello-world-studios-3d-animator-mid-senior",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Hello World Studios is hiring a Sound Designer (SFX & FMOD) to work from Anywhere Learn More",
+   "snippet": "Hello World Studios is hiring a Sound Designer (SFX & FMOD) to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/hello-world-studios-sound-designer-sfx-fmod",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "title": "Hello World Studios is hiring a Art Director to work from Anywhere Learn More",
+   "snippet": "Hello World Studios is hiring a Art Director to work from Anywhere Learn More",
+   "url": "https://www.workwithindies.com/careers/hello-world-studios-art-director",
+   "source": "workwithindies",
+   "keyword": "",
+   "first_seen": "2026-12-28"
   }
  ]
 }
