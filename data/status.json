@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-28T09:55:42+00:00",
- "jobs": 411,
- "new": 21,
- "recent": 190,
+ "generated": "2026-12-29T09:43:32+00:00",
+ "jobs": 541,
+ "new": 59,
+ "recent": 244,
  "sources": {
   "linkedin-at": {
-   "jobs": 115,
-   "errors": 11
+   "jobs": 122,
+   "errors": 9
   },
   "linkedin-remote-eu": {
-   "jobs": 30,
-   "errors": 33
+   "jobs": 157,
+   "errors": 14
   },
   "karriere.at": {
    "jobs": 48,
    "errors": 0
   },
   "ams-allejobs": {
-   "jobs": 31,
+   "jobs": 32,
    "errors": 0
   },
   "stepstone": {
@@ -33,7 +33,7 @@
    "errors": 0
   },
   "workwithindies": {
-   "jobs": 56,
+   "jobs": 53,
    "errors": 0
   },
   "remotegamejobs": {
@@ -49,7 +49,7 @@
    "errors": 0
   },
   "arbeitnow": {
-   "jobs": 1,
+   "jobs": 2,
    "errors": 0
   },
   "moon-studios": {
@@ -58,7 +58,7 @@
   },
   "purple-lamp": {
    "jobs": 0,
-   "errors": 0
+   "errors": 1
   },
   "thq-nordic": {
    "jobs": 7,

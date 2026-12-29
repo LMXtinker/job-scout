@@ -1,8 +1,594 @@
 {
- "generated": "2026-12-28T09:55:42+00:00",
+ "generated": "2026-12-29T09:43:32+00:00",
  "days": 8,
- "count": 190,
+ "count": 244,
  "jobs": [
+  {
+   "title": "CEO",
+   "company": "omis 4.0",
+   "location": "Geinberg, Oberösterreich, Österreich",
+   "posted": "2026-12-28",
+   "url": "https://at.linkedin.com/jobs/view/ceo-at-omis-gmbh-4505022634",
+   "source": "linkedin-at",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Media Creator (Grafik/Foto/Video) im Partnermanagement (m/w/d)",
+   "company": "go-e",
+   "location": "Feldkirchen, Kärnten, Österreich",
+   "posted": "2026-12-29",
+   "url": "https://at.linkedin.com/jobs/view/media-creator-grafik-foto-video-im-partnermanagement-m-w-d-at-go-e-4505076196",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Media Creator (Grafik/Foto/Video) im Partnermanagement (m/w/d)",
+   "company": "go-e",
+   "location": "Villach, Kärnten, Österreich",
+   "posted": "2026-12-29",
+   "url": "https://at.linkedin.com/jobs/view/media-creator-grafik-foto-video-im-partnermanagement-m-w-d-at-go-e-4505078079",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Media Creator (Grafik/Foto/Video) im Partnermanagement (m/w/d)",
+   "company": "go-e",
+   "location": "Sankt Veit an der Glan, Kärnten, Österreich",
+   "posted": "2026-12-29",
+   "url": "https://at.linkedin.com/jobs/view/media-creator-grafik-foto-video-im-partnermanagement-m-w-d-at-go-e-4505074322",
+   "source": "linkedin-at",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Media Creator (Grafik/Foto/Video) im Partnermanagement (m/w/d)",
+   "company": "go-e",
+   "location": "Klagenfurt am Wörthersee, Kärnten, Österreich",
+   "posted": "2026-12-29",
+   "url": "https://at.linkedin.com/jobs/view/media-creator-grafik-foto-video-im-partnermanagement-m-w-d-at-go-e-4505081020",
+   "source": "linkedin-at",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Engineer, Game Mathematician (m/f/d)",
+   "company": "Sportradar",
+   "location": "Wien, Wien, Österreich",
+   "posted": "2026-12-27",
+   "url": "https://at.linkedin.com/jobs/view/senior-engineer-game-mathematician-m-f-d-at-sportradar-4506642533",
+   "source": "linkedin-at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Technical Artist",
+   "company": "Vexynta",
+   "location": "Turin und Umgebung",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/senior-technical-artist-at-vexynta-4505999864",
+   "source": "linkedin-remote-eu",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Game Designer - Beyond Good & Evil 2 - M/F/NB",
+   "company": "Ubisoft Montpellier",
+   "location": "Montpellier, Okzitanien, Frankreich",
+   "posted": "2026-12-28",
+   "url": "https://fr.linkedin.com/jobs/view/senior-game-designer-beyond-good-evil-2-m-f-nb-at-ubisoft-montpellier-4505027298",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Technical Artist",
+   "company": "Gameloft Paris Studio",
+   "location": "Paris, Île-de-France, Frankreich",
+   "posted": "2026-12-23",
+   "url": "https://fr.linkedin.com/jobs/view/senior-technical-artist-at-gameloft-paris-studio-4503800301",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Principal C++ Engineer",
+   "company": "tobspr Games",
+   "location": "Deutschland",
+   "posted": "2026-12-22",
+   "url": "https://de.linkedin.com/jobs/view/principal-c%2B%2B-engineer-at-tobspr-games-4505198962",
+   "source": "linkedin-remote-eu",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Starszego Artysty UI",
+   "company": "Product Madness 📱🎮",
+   "location": "Danzig, Voivod Pommern, Polen",
+   "posted": "2026-12-22",
+   "url": "https://pl.linkedin.com/jobs/view/starszego-artysty-ui-at-product-madness-%F0%9F%93%B1%F0%9F%8E%AE-4504436976",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Associate Game Animator",
+   "company": "Light & Wonder - iGaming",
+   "location": "Sofia, Sofia, Bulgarien",
+   "posted": "2026-12-26",
+   "url": "https://bg.linkedin.com/jobs/view/associate-game-animator-at-light-wonder-igaming-4447022243",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Lead UI Artist - New IP",
+   "company": "Gameloft Barcelona",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-21",
+   "url": "https://es.linkedin.com/jobs/view/lead-ui-artist-new-ip-at-gameloft-barcelona-4504577715",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Animator",
+   "company": "Product Madness 📱🎮",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-22",
+   "url": "https://es.linkedin.com/jobs/view/animator-at-product-madness-%F0%9F%93%B1%F0%9F%8E%AE-4504437936",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior UX/UI Artist, Clash Royale",
+   "company": "Supercell",
+   "location": "Helsinki, Uusimaa, Finnland",
+   "posted": "2026-12-21",
+   "url": "https://fi.linkedin.com/jobs/view/senior-ux-ui-artist-clash-royale-at-supercell-4478273654",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Game Animator",
+   "company": "Amusnet",
+   "location": "Sofia, Sofia, Bulgarien",
+   "posted": "2026-12-28",
+   "url": "https://bg.linkedin.com/jobs/view/game-animator-at-amusnet-4254866246",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior VFX Artist [Tom Clancy's The Division 3]",
+   "company": "Massive Entertainment",
+   "location": "Malmö, Provinz Schonen, Schweden",
+   "posted": "2026-12-28",
+   "url": "https://se.linkedin.com/jobs/view/senior-vfx-artist-tom-clancy-s-the-division-3-at-massive-entertainment-4505014869",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Animator with gameplay focus",
+   "company": "People Can Fly Studio",
+   "location": "Warschau, Voivod Masowien, Polen",
+   "posted": "2026-12-22",
+   "url": "https://pl.linkedin.com/jobs/view/senior-animator-with-gameplay-focus-at-people-can-fly-studio-4505414278",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Art Lead",
+   "company": "GamblingCareers.com",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-29",
+   "url": "https://es.linkedin.com/jobs/view/art-lead-at-gamblingcareers-com-4506889472",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Designer (all genders)",
+   "company": "schleich®",
+   "location": "München",
+   "posted": "2026-12-22",
+   "url": "https://de.linkedin.com/jobs/view/designer-all-genders-at-schleich%C2%AE-4503180412",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior/Lead 2D Artist",
+   "company": "Art of Spin",
+   "location": "Europäische Union",
+   "posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/senior-lead-2d-artist-at-art-of-spin-4506352436",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Associate Concept Artist",
+   "company": "Vexynta",
+   "location": "Turin und Umgebung",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/associate-concept-artist-at-vexynta-4506113306",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Concept Artist",
+   "company": "Vexynta",
+   "location": "Turin und Umgebung",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/senior-concept-artist-at-vexynta-4506115195",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "CONCEPT DESIGNER",
+   "company": "MELLER",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-22",
+   "url": "https://es.linkedin.com/jobs/view/concept-designer-at-meller-4503193052",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "JUNIOR DESIGNER – FASHION, ACCESSOIRES & HUISTEXTIEL",
+   "company": "Textilia",
+   "location": "Amstelveen, Nordholland, Niederlande",
+   "posted": "2026-12-23",
+   "url": "https://nl.linkedin.com/jobs/view/junior-designer-%E2%80%93-fashion-accessoires-huistextiel-at-textilia-4505611556",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Art Lead",
+   "company": "Product Madness 📱🎮",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-24",
+   "url": "https://es.linkedin.com/jobs/view/art-lead-at-product-madness-%F0%9F%93%B1%F0%9F%8E%AE-4497128690",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Photo Editor & Graphic Designer",
+   "company": "Alpinestars",
+   "location": "Asolo, Venetien, Italien",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/photo-editor-graphic-designer-at-alpinestars-4503811882",
+   "source": "linkedin-remote-eu",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Addetto alla documentazione Tecnica e Grafica",
+   "company": "TALENT 4 FUTURE SRL Società Benefit",
+   "location": "Rom, Latium, Italien",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/addetto-alla-documentazione-tecnica-e-grafica-at-talent-4-future-srl-societ%C3%A0-benefit-4502911512",
+   "source": "linkedin-remote-eu",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Graphic Artwork Coordinator",
+   "company": "STADA Nordic",
+   "location": "Herlev, Hauptstadtregion, Dänemark",
+   "posted": "2026-12-23",
+   "url": "https://dk.linkedin.com/jobs/view/graphic-artwork-coordinator-at-stada-nordic-4503578853",
+   "source": "linkedin-remote-eu",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Mediengestalter:in Packaging",
+   "company": "Extra & Bold",
+   "location": "Deutschland",
+   "posted": "2026-12-21",
+   "url": "https://de.linkedin.com/jobs/view/mediengestalter-in-packaging-at-extra-bold-4502844402",
+   "source": "linkedin-remote-eu",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Graphic Designer (w/m/d)",
+   "company": "beeline Group (Fashion Accessories)",
+   "location": "Köln",
+   "posted": "2026-12-24",
+   "url": "https://de.linkedin.com/jobs/view/graphic-designer-w-m-d-at-beeline-group-fashion-accessories-4503866503",
+   "source": "linkedin-remote-eu",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "3D Game Artist - Core - Puzzle Unit",
+   "company": "Voodoo",
+   "location": "Paris, Île-de-France, Frankreich",
+   "posted": "2026-12-25",
+   "url": "https://fr.linkedin.com/jobs/view/3d-game-artist-core-puzzle-unit-at-voodoo-4473785460",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Renderista / Artista 3D",
+   "company": "LÁZARO ROSA-VIOLÁN STUDIO",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-28",
+   "url": "https://es.linkedin.com/jobs/view/renderista-artista-3d-at-l%C3%A1zaro-rosa-viol%C3%A1n-studio-4505021392",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Modelador/a 3D (HardSurface)",
+   "company": "Skylife Engineering",
+   "location": "Sevilla, Andalusien, Spanien",
+   "posted": "2026-12-23",
+   "url": "https://es.linkedin.com/jobs/view/modelador-a-3d-hardsurface-at-skylife-engineering-4503805268",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "3D Artist",
+   "company": "Volka",
+   "location": "Limassol, Bezirk Limassol, Zypern",
+   "posted": "2026-12-21",
+   "url": "https://cy.linkedin.com/jobs/view/3d-artist-at-volka-4504066703",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "3D Modeler",
+   "company": "Plyform Studio",
+   "location": "Frankfurt",
+   "posted": "2026-12-29",
+   "url": "https://de.linkedin.com/jobs/view/3d-modeler-at-plyform-studio-4505847413",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "| MODELLATORE/TRICE 3D ARCHITETTURALE | 169128 |",
+   "company": "Orienta Agenzia per il Lavoro",
+   "location": "Provincia di Milano, Lombardei, Italien",
+   "posted": "2026-12-22",
+   "url": "https://it.linkedin.com/jobs/view/modellatore-trice-3d-architetturale-169128-at-orienta-agenzia-per-il-lavoro-4503505202",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Architectural Modelleur",
+   "company": "Bilfinger",
+   "location": "IJmuiden, Nordholland, Niederlande",
+   "posted": "2026-12-24",
+   "url": "https://nl.linkedin.com/jobs/view/architectural-modelleur-at-bilfinger-4504223729",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "3D Web Visualization Developer (m/f/d/w)",
+   "company": "Liebherr Group",
+   "location": "Ulm",
+   "posted": "2026-12-23",
+   "url": "https://de.linkedin.com/jobs/view/3d-web-visualization-developer-m-f-d-w-at-liebherr-group-4504678464",
+   "source": "linkedin-remote-eu",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior 3D Environment Artist",
+   "company": "Vexynta",
+   "location": "Turin und Umgebung",
+   "posted": "2026-12-23",
+   "url": "https://it.linkedin.com/jobs/view/senior-3d-environment-artist-at-vexynta-4505996914",
+   "source": "linkedin-remote-eu",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "JUNIOR AI Gen & VFX Artist",
+   "company": "Chuck Studios",
+   "location": "Amsterdam, Nordholland, Niederlande",
+   "posted": "2026-12-21",
+   "url": "https://nl.linkedin.com/jobs/view/junior-ai-gen-vfx-artist-at-chuck-studios-4504581543",
+   "source": "linkedin-remote-eu",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Technical Artist",
+   "company": "Gameloft Barcelona",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-28",
+   "url": "https://es.linkedin.com/jobs/view/technical-artist-at-gameloft-barcelona-4505003018",
+   "source": "linkedin-remote-eu",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Graphics SW (Computer Vision)",
+   "company": "microTECH Global LTD",
+   "location": "Metropolregion Helsinki",
+   "posted": "2026-12-22",
+   "url": "https://fi.linkedin.com/jobs/view/graphics-sw-computer-vision-at-microtech-global-ltd-4505159927",
+   "source": "linkedin-remote-eu",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Creative 3D lead",
+   "company": "The Brink Agency",
+   "location": "Amsterdam, Nordholland, Niederlande",
+   "posted": "2026-12-28",
+   "url": "https://nl.linkedin.com/jobs/view/creative-3d-lead-at-the-brink-agency-4506809544",
+   "source": "linkedin-remote-eu",
+   "keyword": "Realtime Artist",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "senior technical specialist",
+   "company": "bright! studios",
+   "location": "Maintal",
+   "posted": "2026-12-29",
+   "url": "https://de.linkedin.com/jobs/view/senior-technical-specialist-at-bright%21-studios-4507008976",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "AI & TV Scheduling Specialist Ziggo Sport",
+   "company": "VodafoneZiggo",
+   "location": "Hilversum, Nordholland, Niederlande",
+   "posted": "2026-12-22",
+   "url": "https://nl.linkedin.com/jobs/view/ai-tv-scheduling-specialist-ziggo-sport-at-vodafoneziggo-4503526666",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "AV Engineer",
+   "company": "ICEYE",
+   "location": "Espoo, Uusimaa, Finnland",
+   "posted": "2026-12-21",
+   "url": "https://fi.linkedin.com/jobs/view/av-engineer-at-iceye-4504840282",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior AI Video Editor – High-End Commercials",
+   "company": "GTE",
+   "location": "Niederlande",
+   "posted": "2026-12-28",
+   "url": "https://nl.linkedin.com/jobs/view/senior-ai-video-editor-%E2%80%93-high-end-commercials-at-gte-4505815535",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "IT / system integrator – technical specialist",
+   "company": "bright! studios",
+   "location": "Maintal",
+   "posted": "2026-12-29",
+   "url": "https://de.linkedin.com/jobs/view/it-system-integrator-%E2%80%93-technical-specialist-at-bright%21-studios-4507009981",
+   "source": "linkedin-remote-eu",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Game Designer [The Division 2]",
+   "company": "Ubisoft Romania",
+   "location": "Bukarest, Bukarest, Rumänien",
+   "posted": "2026-12-28",
+   "url": "https://ro.linkedin.com/jobs/view/senior-game-designer-the-division-2-at-ubisoft-romania-4505030127",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Junior Technical Game Designer",
+   "company": "Nordcurrent",
+   "location": "Wilna, Bezirk Vilnius, Litauen",
+   "posted": "2026-12-23",
+   "url": "https://lt.linkedin.com/jobs/view/junior-technical-game-designer-at-nordcurrent-4503598348",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Game Designer (Mobile)",
+   "company": "Ubisoft Barcelona Mobile",
+   "location": "Barcelona, Cataluña, Spanien",
+   "posted": "2026-12-28",
+   "url": "https://es.linkedin.com/jobs/view/game-designer-mobile-at-ubisoft-barcelona-mobile-4505030129",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Lead Level Designer - BGE2 - (M/F/NB)",
+   "company": "Ubisoft Montpellier",
+   "location": "Montpellier, Okzitanien, Frankreich",
+   "posted": "2026-12-28",
+   "url": "https://fr.linkedin.com/jobs/view/lead-level-designer-bge2-m-f-nb-at-ubisoft-montpellier-4505024344",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Level Designer H/F (Projet narratif non annoncé)",
+   "company": "Asobo Studio",
+   "location": "Bordeaux, Neu-Aquitanien, Frankreich",
+   "posted": "2026-12-23",
+   "url": "https://fr.linkedin.com/jobs/view/level-designer-h-f-projet-narratif-non-annonc%C3%A9-at-asobo-studio-4497627950",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Lead Level Designer",
+   "company": "Cloud Imperium Games",
+   "location": "Frankfurt am Main",
+   "posted": "2026-12-23",
+   "url": "https://de.linkedin.com/jobs/view/lead-level-designer-at-cloud-imperium-games-4504625681",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Interactive Systems Designer - LEGO® DESiGN",
+   "company": "the LEGO Group",
+   "location": "Billund, Region Süddänemark, Dänemark",
+   "posted": "2026-12-23",
+   "url": "https://dk.linkedin.com/jobs/view/senior-interactive-systems-designer-lego%C2%AE-design-at-the-lego-group-4442824274",
+   "source": "linkedin-remote-eu",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Steuerungs- und Medientechniker (m/w/d)",
+   "snippet": "Einblicke Steuerungs- und Medientechniker (m/w/d) eurofunk Kappacher GmbH Gestern veröffentlicht Sankt Johann im Pongau, Salzburg (Stadt) Vollzeit Homeoffice ab 55.000 € jährlich Aufbau, Konfiguration und Inbetriebnahme von Medien- und Steuerungstechnik für Leitstellenlösungen sowie Erstellung technischer Unterlagen. Vorausgesetzt wird eine technische Ausbildung in Medien-, Elektro-, Informations-",
+   "url": "https://www.karriere.at/jobs/10043392",
+   "source": "karriere.at",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Saisonbedienstete*r",
+   "snippet": "Saisonbedienstete*r bei MA 41 Stadtvermessung Unternehmen: MA 41 Stadtvermessung Arbeitsort: 1190, Wien,Döbling Ihr Aufgabengebiet -) Sie arbeiten beim Betrieb (Konfiguration, Plugins, Versionsupgrade etc.) der 3D-Webapplikationen der MA41 (Geodaten3D, Stadtplan3D, Radwege3D, …) mit. -) Sie führen Programmierarbeiten/Skripting für 2D- und 3D-Webapplikationen d... Berufsgruppe: InformatikerIn Diens",
+   "url": "https://jobs.ams.at/public/emps/jobs/50c0274a-9f0e-31b9-af50-e723a1b7ca8c",
+   "source": "ams-allejobs",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
+   "company": "OODMOO",
+   "location": "Remote – Berlin",
+   "posted": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
+   "source": "arbeitnow",
+   "snippet": "OODMOO ist ein Online-Concept-Store für schöne Dinge. Jetzt sollen eigene Poster, Gravuren und Drucke dazukommen. Dafür suchen wir dich: im Minijob, zu 100 % von zu Hause, von überall in Deutschland. Mensch statt KI. Ein Bild ist heute in Sekunden generiert. Oft sieht man ihm das auch an. Für unsere",
+   "first_seen": "2026-12-29"
+  },
   {
    "title": "Internship Film Production (Technical + Postproduction Dept.)",
    "company": "ATTIC Film",
@@ -155,7 +741,7 @@
   },
   {
    "title": "Technischer Zeichner (m/w/d)",
-   "snippet": "Technischer Zeichner (m/w/d) Standout GmbH vor 4 Tagen veröffentlichtGesponsert Salzburg (Stadt) Vollzeit Homeoffice ab 2.528,04 € monatlich Entwerfen Sie innovative Messestände und Eventflächen durch 3D-Konstruktionen sowie Visualisierungen. Vorausgesetzt wird eine fundierte technische Ausbildung im Holz-, Metall- oder Innenausbau. Profitieren Sie von einer offenen Arbeitsatmosphäre mit flachen H",
+   "snippet": "Technischer Zeichner (m/w/d) Standout GmbH vor 5 Tagen veröffentlichtGesponsert Salzburg (Stadt) Vollzeit Homeoffice ab 2.528,04 € monatlich Entwerfen Sie innovative Messestände und Eventflächen durch 3D-Konstruktionen sowie Visualisierungen. Vorausgesetzt wird eine fundierte technische Ausbildung im Holz-, Metall- oder Innenausbau. Profitieren Sie von einer offenen Arbeitsatmosphäre mit flachen H",
    "url": "https://www.karriere.at/jobs/10043195",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -218,7 +804,7 @@
    "posted": "2026-12-26",
    "url": "https://at.linkedin.com/jobs/view/bim-specialist-m-w-d-at-bhm-ingenieure-engineering-consulting-gmbh-4504292487",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-27"
   },
   {
@@ -278,7 +864,7 @@
    "posted": "2026-12-23",
    "url": "https://it.linkedin.com/jobs/view/associate-3d-environment-artist-at-vexynta-4506102769",
    "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-26"
   },
   {
@@ -298,7 +884,7 @@
    "posted": "2026-12-23",
    "url": "https://it.linkedin.com/jobs/view/digital-graphic-e-3d-designer-at-lokhen-4503831266",
    "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-26"
   },
   {
@@ -308,7 +894,7 @@
    "posted": "2026-12-23",
    "url": "https://es.linkedin.com/jobs/view/motion-designer-3d-stripe-identity-at-stripe-4506109013",
    "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-26"
   },
   {
@@ -359,7 +945,7 @@
   },
   {
    "title": "Grafiker*in",
-   "snippet": "Grafiker*in hollu Systemhygiene GmbH Zirl Teilweise Home-Office Deine Gestaltung macht hollu erlebbar. Deine Ideen werden bei uns sichtbar – im Produktkatalog genauso wie auf einer Messe oder im Web. Im Marketingteam gestaltest du den Auftritt von hollu mit und begleitest deine Projekte vom ersten Entwurf bis zur Umsetzung. Du gestaltest Folder, Kataloge und E mehr vor 4 Tagen",
+   "snippet": "Grafiker*in hollu Systemhygiene GmbH Zirl Teilweise Home-Office Deine Gestaltung macht hollu erlebbar. Deine Ideen werden bei uns sichtbar – im Produktkatalog genauso wie auf einer Messe oder im Web. Im Marketingteam gestaltest du den Auftritt von hollu mit und begleitest deine Projekte vom ersten Entwurf bis zur Umsetzung. Du gestaltest Folder, Kataloge und E mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Grafikerin-Zirl-hollu-Systemhygiene-GmbH--1021906-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
@@ -375,7 +961,7 @@
   },
   {
    "title": "Technical Procurement Expert - Semi-finished & Raw Material",
-   "snippet": "Technical Procurement Expert - Semi-finished & Raw Material Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 3 Tagen",
+   "snippet": "Technical Procurement Expert - Semi-finished & Raw Material Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 4 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Procurement-Expert-Semi-finished-Raw-Material-Weiz-Andritz-AG--1017887-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -383,7 +969,7 @@
   },
   {
    "title": "Technical Program Manager (all gendas)",
-   "snippet": "Technical Program Manager (all gendas) Lam Research Villach Teilweise Home-Office At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 4 Tagen",
+   "snippet": "Technical Program Manager (all gendas) Lam Research Villach Teilweise Home-Office At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Program-Manager-all-gendas-Villach-Lam-Research--1022058-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -391,7 +977,7 @@
   },
   {
    "title": "Technical Sales Manager (m/w/d)",
-   "snippet": "Technical Sales Manager (m/w/d) Lindlpower Personalmanagement GmbH Mödling Sie bringen Erfahrung im technischen B2B-Vertrieb mit und kennen die Besonderheiten öffentlicher Ausschreibungen? Sie betreuen Ihre Kund:innen gerne persönlich, erkennen neue Geschäftsmöglichkeiten und haben Freude daran, technische Lösungen gemeinsam mit unterschiedlichen Fachbereichen zu entwickel mehr vor 4 Tagen",
+   "snippet": "Technical Sales Manager (m/w/d) Lindlpower Personalmanagement GmbH Mödling Sie bringen Erfahrung im technischen B2B-Vertrieb mit und kennen die Besonderheiten öffentlicher Ausschreibungen? Sie betreuen Ihre Kund:innen gerne persönlich, erkennen neue Geschäftsmöglichkeiten und haben Freude daran, technische Lösungen gemeinsam mit unterschiedlichen Fachbereichen zu entwickel mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Sales-Manager-m-w-d-Moedling-Lindlpower-Personalmanagement-GmbH--1021893-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -399,7 +985,7 @@
   },
   {
    "title": "Technical Project Manager (m/f/d) for Turbo Generators",
-   "snippet": "Technical Project Manager (m/f/d) for Turbo Generators Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 4 Tagen",
+   "snippet": "Technical Project Manager (m/f/d) for Turbo Generators Andritz AG Weiz Tagtäglich liefert ANDRITZ erfolgreiche und innovative Lösungen an Kunden auf der ganzen Welt. Warum sind wir so erfolgreich? Weil wir mit Begeisterung bei der Sache sind und lieben, was wir tun! Mit unseren wegweisenden Lösungen im Bereich zukünftiger Engineering-Technologien stehen wir ganz vorne, mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Technical-Project-Manager-m-f-d-for-Turbo-Generators-Weiz-Andritz-AG--1021916-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
@@ -407,7 +993,7 @@
   },
   {
    "title": "Sr. Mgr, Supply Chain (all genders)",
-   "snippet": "Sr. Mgr, Supply Chain (all genders) Lam Research Villach At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 4 Tagen",
+   "snippet": "Sr. Mgr, Supply Chain (all genders) Lam Research Villach At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 5 Tagen",
    "url": "https://www.stepstone.at/stellenangebote--Sr-Mgr-Supply-Chain-all-genders-Villach-Lam-Research--1022057-inline.html",
    "source": "stepstone",
    "keyword": "Unreal Engine",
@@ -765,7 +1351,7 @@
   },
   {
    "title": "Marketing- / Social Media Manager (m/w/d) - Teilzeit",
-   "snippet": "Einblicke Marketing- / Social Media Manager (m/w/d) - Teilzeit LIT Solutions & Services GmbH vor 4 Tagen veröffentlicht Neuhofen an der Krems Teilzeit 35.658 € – 44.800 € jährlich Erstellung von Foto- und Videocontent, Videoschnitt, Contentplänen sowie Betreuung der Social-Media-Kanäle. Voraussetzung ist Erfahrung im Marketing, Social Media oder Content Creation. Benefit wird nicht angeboten. Mehr",
+   "snippet": "Einblicke Marketing- / Social Media Manager (m/w/d) - Teilzeit LIT Solutions & Services GmbH vor 5 Tagen veröffentlicht Neuhofen an der Krems Teilzeit 35.658 € – 44.800 € jährlich Erstellung von Foto- und Videocontent, Videoschnitt, Contentplänen sowie Betreuung der Social-Media-Kanäle. Voraussetzung ist Erfahrung im Marketing, Social Media oder Content Creation. Benefit wird nicht angeboten. Mehr",
    "url": "https://www.karriere.at/jobs/10043298",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -773,7 +1359,7 @@
   },
   {
    "title": "Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d)",
-   "snippet": "Einblicke Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d) Caritasverband Salzburg vor 4 Tagen veröffentlicht Salzburg Vollzeit, Teilzeit Homeoffice 3.190,50 € – 3.910,20 € monatlich Merken",
+   "snippet": "Einblicke Grafikdesigner*in für unsere Kommunikationsabteilung (m/w/d) Caritasverband Salzburg vor 5 Tagen veröffentlicht Salzburg Vollzeit, Teilzeit Homeoffice 3.190,50 € – 3.910,20 € monatlich Merken",
    "url": "https://www.karriere.at/jobs/7932635",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -781,7 +1367,7 @@
   },
   {
    "title": "Art Director (w/m/d)",
-   "snippet": "Einblicke Art Director (w/m/d) W1 OMNICHANNEL MARKETING GMBH vor 4 Tagen veröffentlichtGesponsert Wien Vollzeit Homeoffice ab 3.600 € monatlich Konzeptionierung von 360°-Omnichannel-Kampagnen, grafische Ausarbeitung für alle Kanäle sowie Entwicklung von UI/UX-Konzepten inklusive Klickdummies. Vorausgesetzt wird der routinierte Umgang mit Adobe Creative Cloud. Geboten werden flexible Arbeitszeiten.",
+   "snippet": "Einblicke Art Director (w/m/d) W1 OMNICHANNEL MARKETING GMBH vor 5 Tagen veröffentlichtGesponsert Wien Vollzeit Homeoffice ab 3.600 € monatlich Konzeptionierung von 360°-Omnichannel-Kampagnen, grafische Ausarbeitung für alle Kanäle sowie Entwicklung von UI/UX-Konzepten inklusive Klickdummies. Vorausgesetzt wird der routinierte Umgang mit Adobe Creative Cloud. Geboten werden flexible Arbeitszeiten.",
    "url": "https://www.karriere.at/jobs/10043214",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -789,7 +1375,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 4 Tagen veröffentlicht Lauterach Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software sowie Kundenberatung und Entwicklung individueller Lösungen. Voraussetzung ist Freude am Umgang mit Menschen. Profitieren Sie von persönlicher Betreuung durch Profis und dem Arbeiten mit moderner Technik in Planung und Organisa",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 5 Tagen veröffentlicht Lauterach Lehre 1.026 € monatlich Planung von Wohnideen mit moderner 3D-Software sowie Kundenberatung und Entwicklung individueller Lösungen. Voraussetzung ist Freude am Umgang mit Menschen. Profitieren Sie von persönlicher Betreuung durch Profis und dem Arbeiten mit moderner Technik in Planung und Organisa",
    "url": "https://www.karriere.at/jobs/7932551",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -848,7 +1434,7 @@
    "posted": "2026-12-22",
    "url": "https://at.linkedin.com/jobs/view/konstrukteur-in-all-genders-at-xal-4503517951",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-23"
   },
   {
@@ -1038,7 +1624,7 @@
    "posted": "2026-12-22",
    "url": "https://pt.linkedin.com/jobs/view/junior-3d-artist-%E2%80%94-games-at-dark-cloud-games-4505178648",
    "source": "linkedin-remote-eu",
-   "keyword": "Virtual Production",
+   "keyword": "Technical Artist",
    "first_seen": "2026-12-23"
   },
   {
@@ -1058,7 +1644,7 @@
    "posted": "2026-12-22",
    "url": "https://es.linkedin.com/jobs/view/3d-designer-para-eventos-at-roman-4505404977",
    "source": "linkedin-remote-eu",
-   "keyword": "3D Artist",
+   "keyword": "3D Generalist",
    "first_seen": "2026-12-23"
   },
   {
@@ -1123,7 +1709,7 @@
   },
   {
    "title": "Marketing Mitarbeiter (m/w/d)",
-   "snippet": "Marketing Mitarbeiter (m/w/d) i-Alarmsysteme GmbH vor 5 Tagen veröffentlichtGesponsert Weikersdorf am Steinfelde Vollzeit, Teilzeit ab 2.500 € monatlich Sie planen Content über alle Kanäle, verwalten den Webshop und betreuen Social-Media-Kanäle. Voraussetzung sind 2-4 Jahre Berufserfahrung im digitalen und Print-Marketing. Geboten werden flexible Arbeitszeiten sowie ein Essenszuschuss für Mittages",
+   "snippet": "Marketing Mitarbeiter (m/w/d) i-Alarmsysteme GmbH Heute veröffentlicht Weikersdorf am Steinfelde Vollzeit, Teilzeit ab 2.500 € monatlich Sie planen Content über alle Kanäle, verwalten den Webshop und betreuen Social-Media-Kanäle. Voraussetzung sind 2-4 Jahre Berufserfahrung im digitalen und Print-Marketing. Geboten werden flexible Arbeitszeiten sowie ein Essenszuschuss für Mittagessen. Mehr anzeig",
    "url": "https://www.karriere.at/jobs/10042951",
    "source": "karriere.at",
    "keyword": "Illustrator",
@@ -1131,7 +1717,7 @@
   },
   {
    "title": "Lehrling Einrichtungsberater (m/w/d)",
-   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 5 Tagen veröffentlicht Steyr Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software sowie Kundenberatung und Entwicklung individueller Raumlösungen. Voraussetzung ist Freude am Umgang mit Menschen. Geboten wird Arbeiten mit moderner Technik in Planung und Organisation sowie persönliche Betreuung. Mehr anzeigen Merken",
+   "snippet": "Einblicke Videos Lehrling Einrichtungsberater (m/w/d) XXXLutz KG vor 6 Tagen veröffentlicht Steyr Lehre 1.026 € monatlich Planung von Wohnideen mit 3D-Software sowie Kundenberatung und Entwicklung individueller Raumlösungen. Voraussetzung ist Freude am Umgang mit Menschen. Geboten wird Arbeiten mit moderner Technik in Planung und Organisation sowie persönliche Betreuung. Mehr anzeigen Merken",
    "url": "https://www.karriere.at/jobs/7931630",
    "source": "karriere.at",
    "keyword": "3D Designer",
@@ -1326,7 +1912,7 @@
    "posted": "2026-12-21",
    "url": "https://at.linkedin.com/jobs/view/bim-lead-at-mercury-4504047528",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-22"
   },
   {
@@ -1376,7 +1962,7 @@
    "posted": "2026-12-21",
    "url": "https://at.linkedin.com/jobs/view/techniker-hkls-elektrotechnik-%E2%80%93-cad-bim-m-w-d-at-bimexperts-4502892299",
    "source": "linkedin-at",
-   "keyword": "3D Generalist",
+   "keyword": "3D Designer",
    "first_seen": "2026-12-22"
   },
   {
@@ -1436,7 +2022,7 @@
    "posted": "2026-12-21",
    "url": "https://nl.linkedin.com/jobs/view/ontwerper-en-tekenaar-at-beroepsorganisatie-nederlandse-ontwerpers-bno-4502860420",
    "source": "linkedin-remote-eu",
-   "keyword": "Illustrator",
+   "keyword": "Concept Artist",
    "first_seen": "2026-12-22"
   },
   {
@@ -1446,7 +2032,7 @@
    "posted": "2026-12-21",
    "url": "https://ie.linkedin.com/jobs/view/group-development-director-at-virtuos-4502883076",
    "source": "linkedin-remote-eu",
-   "keyword": "Virtual Production",
+   "keyword": "Unreal Engine",
    "first_seen": "2026-12-22"
   },
   {
@@ -1549,7 +2135,7 @@
   },
   {
    "title": "Senior Grafik Designer (w/m/x)",
-   "snippet": "Senior Grafik Designer (w/m/x) APEX Gaming Technology GmbH vor 6 Tagen veröffentlicht Hagenberg im Mühlkreis Vollzeit Homeoffice ab 45.738 € jährlich Erstellung von animierten Grafiken, Game-Interfaces und einer AI-gestützten Content-Pipeline gehören zu deinen Aufgaben. Vorausgesetzt wird eine Ausbildung im Bereich Grafik/Medien Design sowie Erfahrung mit der Adobe Creative Suite. Profitiere von k",
+   "snippet": "Senior Grafik Designer (w/m/x) APEX Gaming Technology GmbH vor 7 Tagen veröffentlicht Hagenberg im Mühlkreis Vollzeit Homeoffice ab 45.738 € jährlich Erstellung von animierten Grafiken, Game-Interfaces und einer AI-gestützten Content-Pipeline gehören zu deinen Aufgaben. Vorausgesetzt wird eine Ausbildung im Bereich Grafik/Medien Design sowie Erfahrung mit der Adobe Creative Suite. Profitiere von k",
    "url": "https://www.karriere.at/jobs/10042880",
    "source": "karriere.at",
    "keyword": "Game Design",
@@ -1618,7 +2204,7 @@
    "posted": "2026-12-21",
    "url": "https://at.linkedin.com/jobs/view/hkls-projekttechniker-mit-fokus-auf-bim-revit-m-w-d-at-efinio-it-engineering-4502863401",
    "source": "linkedin-at",
-   "keyword": "3D Designer",
+   "keyword": "3D Artist",
    "first_seen": "2026-12-21"
   },
   {
@@ -1734,52 +2320,6 @@
    "source": "workwithindies",
    "keyword": "",
    "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Unreal Engine Developer @ Simuverse GmbH",
-   "company": "DEVjobs",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-20",
-   "url": "https://at.linkedin.com/jobs/view/unreal-engine-developer-%40-simuverse-gmbh-at-devjobs-4503397627",
-   "source": "linkedin-at",
-   "keyword": "Technical Artist",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Statiker:in/Bauingenieur:in (m/w/d) als Projektleitung Tragwerksplanung",
-   "company": "ATP architekten ingenieure",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-18",
-   "url": "https://at.linkedin.com/jobs/view/statiker-in-bauingenieur-in-m-w-d-als-projektleitung-tragwerksplanung-at-atp-architects-engineers-4503951724",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Model Mechanical Designer (m/f/d)",
-   "snippet": "Einblicke Videos Model Mechanical Designer (m/f/d) ANDRITZ vor 3 Tagen veröffentlicht Graz Vollzeit Homeoffice ab 3.117,04 € monatlich Konstruktion hydraulischer Modelle und Bauteile für Prüfstände mit 3D-CAD-Systemen sowie Erstellung fertigungsgerechter Zeichnungen und technischer Dokumentation. Vorausgesetzt wird eine abgeschlossene Ausbildung im Bereich Konstruktion oder Maschinenbau sowie Beru",
-   "url": "https://www.karriere.at/jobs/7928573",
-   "source": "karriere.at",
-   "keyword": "3D Designer",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Marketing Artist – Videos Warforge Studio Remote From Anywhere Art and Animation Contract Senior Salary not listed",
-   "snippet": "Marketing Artist – Videos Warforge Studio Remote From Anywhere Art and Animation Contract Senior Salary not listed",
-   "url": "https://remotegamejobs.com/jobs/warforge-studio-marketing-artist-videos-remote-job",
-   "source": "remotegamejobs",
-   "keyword": "",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "title": "Frontend Developer (Data Visualisation) (English and French)",
-   "company": "Intetics 2",
-   "location": "Remote – France",
-   "posted": "2026-12-19",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-   "source": "arbeitnow",
-   "snippet": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Developer (Data Visualisation) to join our ",
-   "first_seen": "2026-12-20"
   }
  ]
 }
