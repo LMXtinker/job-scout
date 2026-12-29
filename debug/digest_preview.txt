@@ -1,50 +1,58 @@
-<b>🎯 Wochenstart · Job-Update · 28.12.</b>
-3 neue passende Stellen (0 × sehr passend 🟢)
-<i>aus 9 neuen Anzeigen</i>
+<b>🎯 Job-Update · 29.12.</b>
+11 neue passende Stellen (0 × sehr passend 🟢)
+<i>aus 36 neuen Anzeigen</i>
 
-💬 <i>Mit deiner vielseitigen Mischung aus Realtime-VFX, Ausstellungs-Erfahrung und Game-Art bringst du enorme Frische in jedes Team. Zeige deine dynamischen Workflows mutig her! 🎬</i>
+💬 <i>Dein technisches Verständnis kombiniert mit gestalterischer Stärke ist im Realtime-Bereich Gold wert. Zeige in Bewerbungen gerne kurze Breakdowns deiner Workflows – das überzeugt Tech- und Art-Leads gleichermaßen! 🛠️</i>
 
-<b>🇦🇹 Österreich</b>  ·  2
+<b>📍 Wien</b>  ·  1
 
-🟡 <b><a href="https://at.linkedin.com/jobs/view/internship-film-production-technical-%2B-postproduction-dept-at-attic-film-4504704609">Internship Film Production (Technical &amp; Postproduction Dept.)</a></b>
-ATTIC Film · Salzburg, Salzburg, Österreich
-<i>Technik &amp; Postproduktion im Film-Bereich in Salzburg passend für VFX-Background.</i>
-
-🟡 <b><a href="https://www.karriere.at/jobs/10043195">Technischer Zeichner für Messestände &amp; Eventflächen</a></b>
-Standout GmbH · Salzburg, Österreich
-<i>3D-Visualisierung und Gestaltung von Event- und Ausstellungsflächen in Salzburg.</i>
+🟡 <b><a href="https://jobs.ams.at/public/emps/jobs/50c0274a-9f0e-31b9-af50-e723a1b7ca8c">Mitarbeiter 3D-Webapplikation</a></b>
+Stadt Wien - MA 41 Stadtvermessung · Wien
+<i>3D-Webapplikation der Stadt Wien – spannende 3D-Praxis direkt vor Ort.</i>
 
 <b>🌍 Remote</b>  ·  1
 
-🟡 <b><a href="https://pl.linkedin.com/jobs/view/playable-ads-creative-producer-at-x-flow-4505989855">Playable Ads Creative Producer</a></b>
-X-FLOW · Warschau, Polen
-<i>Kreative Rolle an der Schnittstelle zu Game-Content und Marketing im Remote-Format.</i>
+🟡 <b><a href="https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278">Illustrator &amp; Grafikdesigner</a></b>
+OODMOO · Berlin
+<i>100 % Remote-Fokus auf Print &amp; Illustration – passt gut zu deinen 2D-Skills.</i>
 
-<b>⭐ Wochenrückblick · noch offen</b>  ·  20
-<i>Die attraktivsten Funde der letzten zwei Wochen, die noch online sind</i>
-🟢 <a href="https://de.linkedin.com/jobs/view/technical-artist-animator-f-d-m-at-hologate-4502520993">Technical Artist / Animator</a> – HOLOGATE · München
-🟢 <a href="https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly">Mid/Sr Environment &amp; 3D Artist (Low Poly)</a> – KrashKurs · Remote (CET ± 3h)
-🟢 <a href="https://www.workwithindies.com/careers/first-bite-games-sprite-artist">Sprite Artist</a> – First Bite Games · Anywhere
-🟢 <a href="https://pt.linkedin.com/jobs/view/junior-3d-artist-%E2%80%94-games-at-dark-cloud-games-4505178648">Junior 3D Artist — Games</a> – Dark Cloud Games · Lissabon (Remote)
-🟡 <a href="https://at.linkedin.com/jobs/view/projektmitarbeiterin-teilzeit-studentin-18-24-wochenstunden-at-architektur-aktuell-4501956843">ProjektmitarbeiterIn (Teilzeit)</a> – architektur.aktuell · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/digital-content-creation-social-media-intern-at-international-cultural-diversity-organization-icdo-4502304795">Digital Content Creation &amp; Social Media Intern</a> – International Cultural Diversity Organization (ICDO) · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/performance-marketing-creative-specialist-m-f-d-at-paper-republic-4502132801">Performance Marketing Creative Specialist</a> – paper republic · Wien
-🟡 <a href="https://www.karriere.at/jobs/10042477">Specialist Graphic Design &amp; Artwork Management</a> – MAM Baby Österreich · Wien
-🟡 <a href="https://at.linkedin.com/jobs/view/artist-consultant-all-genders-at-the-amp-4503106037">Artist Consultant</a> – the amp. · Wien, Österreich
-🟡 <a href="https://www.stepstone.at/stellenangebote--Grafikdesignerin-Design-AI-m-w-d-37-5-WStd-Wien-JAMJAM-C-Schoen-GmbH-Kreativagentur-fuer-Immobilien--1021872-inline.html">Grafikdesigner – Design &amp; AI</a> – JAMJAM – C. Schön GmbH · Wien, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/3d-visualisierer-in-at-comm-ag-4501669248">3D-Visualisierer:in</a> – COMM AG · Innsbruck, Tirol, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/grafik-motion-designer-in-m-w-d-at-comm-ag-4501664324">Grafik- &amp; Motion-Designer:in</a> – COMM AG · Innsbruck, Tirol, Österreich
-🟡 <a href="https://www.karriere.at/jobs/7927151">Marketing Koordinator:in</a> – Raiffeisen · Reutte, Zams, Tirol, Österreich
-🟡 <a href="https://www.karriere.at/jobs/10042488">Mitarbeiter Produktentwicklung &amp; Produktionsbegleitung</a> – Scoot &amp; Ride Vertriebs GmbH · Linz
+<b>✈️ Ausland</b>  ·  9
 
-=====
+🟡 <b><a href="https://cy.linkedin.com/jobs/view/3d-artist-at-volka-4504066703">3D Artist</a></b>
+Volka · Limassol
+<i>Allround-3D-Artist im Games-Bereich, entspricht deinem Profil.</i>
 
-🟡 <a href="https://www.karriere.at/jobs/7932635">Grafikdesigner*in für unsere Kommunikationsabteilung</a> – Caritasverband Salzburg · Salzburg, Österreich
-🟡 <a href="https://at.linkedin.com/jobs/view/junior-professor-genai-workflows-in-video-production-f-m-d-at-ustp-%E2%80%93-university-of-applied-sciences-st-p%C3%B6lten-4504678385">Junior Professor GenAI Workflows in Video Production</a> – USTP – University of Applied Sciences St. Pölten · St. Pölten, Niederösterreich, Österreich
-🟡 <a href="https://www.karriere.at/jobs/7932551">Lehrling Einrichtungsberater</a> – XXXLutz KG · Lauterach, Österreich
-🟡 <a href="https://www.stepstone.at/stellenangebote--Grafikerin-Zirl-hollu-Systemhygiene-GmbH--1021906-inline.html">Grafiker</a> – hollu Systemhygiene GmbH · Zirl, Österreich
-🟡 <a href="https://gamejobsremote.com/jobs/playson-marketing-designer-bc40b62a">Marketing Designer</a> – Playson · Remote (EU)
-🟡 <a href="https://www.linkedin.com/jobs/view/mid-sr-marketing-video-artist-at-goodgame-studios-4500735229">Marketing Video Artist</a> – Goodgame Studios · Europäische Union
+🟡 <b><a href="https://fr.linkedin.com/jobs/view/3d-game-artist-core-puzzle-unit-at-voodoo-4473785460">3D Game Artist - Core</a></b>
+Voodoo · Paris
+<i>3D Game Art für Mobile-Titel, deckt sich mit deinen Modeling-Skills.</i>
+
+🟡 <b><a href="https://de.linkedin.com/jobs/view/3d-modeler-at-plyform-studio-4505847413">3D Modeler</a></b>
+Plyform Studio · Frankfurt
+<i>Fokus auf 3D-Modellierung, gute Schnittstelle zu deinen Asset-Workflows.</i>
+
+🟡 <b><a href="https://es.linkedin.com/jobs/view/animator-at-product-madness-%F0%9F%93%B1%F0%9F%8E%AE-4504437936">Animator</a></b>
+Product Madness · Barcelona
+<i>Spieleanimation im Mobile-Sektor, passt zu deinen Animations-Skills.</i>
+
+🟡 <b><a href="https://it.linkedin.com/jobs/view/associate-concept-artist-at-vexynta-4506113306">Associate Concept Artist</a></b>
+Vexynta · Turin
+<i>Concept Art Einstiegsrolle, passend zu deiner Illustration und Formsprache.</i>
+
+🟡 <b><a href="https://bg.linkedin.com/jobs/view/associate-game-animator-at-light-wonder-igaming-4447022243">Associate Game Animator</a></b>
+Light &amp; Wonder · Sofia
+<i>Associate-Level in Game Animation – ideal für deinen Animations-Bachelor.</i>
+
+🟡 <b><a href="https://nl.linkedin.com/jobs/view/junior-ai-gen-vfx-artist-at-chuck-studios-4504581543">Junior AI Gen &amp; VFX Artist</a></b>
+Chuck Studios · Amsterdam
+<i>Spannende VFX-Rolle auf Junior-Level – perfekt für deinen Master-Background.</i>
+
+🟡 <b><a href="https://lt.linkedin.com/jobs/view/junior-technical-game-designer-at-nordcurrent-4503598348">Junior Technical Game Designer</a></b>
+Nordcurrent · Vilnius
+<i>Schnittstelle Tech &amp; Design für Juniors – matcht deinen Tech-Art-Background.</i>
+
+🟡 <b><a href="https://es.linkedin.com/jobs/view/technical-artist-at-gameloft-barcelona-4505003018">Technical Artist</a></b>
+Gameloft Barcelona · Barcelona
+<i>Gameloft sucht Tech Art – matcht deine Engine- und Pipeline-Erfahrung.</i>
 
 🟢 sehr passend · 🟡 teilweise passend
 
