@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-30T09:29:21+00:00",
- "jobs": 338,
- "new": 14,
- "recent": 244,
+ "generated": "2026-12-31T09:39:38+00:00",
+ "jobs": 419,
+ "new": 54,
+ "recent": 254,
  "sources": {
   "linkedin-at": {
-   "jobs": 59,
-   "errors": 27
+   "jobs": 20,
+   "errors": 30
   },
   "linkedin-remote-eu": {
    "jobs": 10,
    "errors": 35
   },
   "karriere.at": {
-   "jobs": 49,
+   "jobs": 50,
    "errors": 0
   },
   "ams-allejobs": {
@@ -21,7 +21,7 @@
    "errors": 0
   },
   "stepstone": {
-   "jobs": 86,
+   "jobs": 208,
    "errors": 0
   },
   "hitmarker": {
@@ -29,7 +29,7 @@
    "errors": 0
   },
   "gamesindustry.biz": {
-   "jobs": 15,
+   "jobs": 14,
    "errors": 0
   },
   "workwithindies": {
@@ -37,11 +37,11 @@
    "errors": 0
   },
   "remotegamejobs": {
-   "jobs": 11,
+   "jobs": 10,
    "errors": 0
   },
   "gamejobsremote": {
-   "jobs": 2,
+   "jobs": 1,
    "errors": 0
   },
   "remotive": {

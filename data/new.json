@@ -1,128 +1,454 @@
 {
- "generated": "2026-12-30T09:29:21+00:00",
- "count": 14,
+ "generated": "2026-12-31T09:39:38+00:00",
+ "count": 54,
  "jobs": [
   {
-   "title": "Graphic Designer (m/w/d) – Digital & Print",
-   "company": "globe personal services",
-   "location": "Wien, Österreich",
-   "posted": "2026-12-29",
-   "url": "https://at.linkedin.com/jobs/view/graphic-designer-m-w-d-%E2%80%93-digital-print-at-globe-personal-services-4505074877",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "title": "Mitarbeiter:in Online Marketing",
-   "company": "Kronospan",
-   "location": "Wals-Siezenheim, Salzburg, Österreich",
-   "posted": "2026-12-29",
-   "url": "https://at.linkedin.com/jobs/view/mitarbeiter-in-online-marketing-at-kronospan-4507077267",
-   "source": "linkedin-at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "title": "Technische:r Zeichner:in - Mechanik",
-   "company": "Stadler",
-   "location": "Wien, Wien, Österreich",
-   "posted": "2026-12-29",
-   "url": "https://at.linkedin.com/jobs/view/technische-r-zeichner-in-mechanik-at-stadler-4506241083",
-   "source": "linkedin-at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "title": "Generalist Game Artist - Paper.io 2",
-   "company": "Voodoo",
-   "location": "Amsterdam, Nordholland, Niederlande",
-   "posted": "2026-12-27",
-   "url": "https://nl.linkedin.com/jobs/view/generalist-game-artist-paper-io-2-at-voodoo-4446353924",
-   "source": "linkedin-remote-eu",
-   "keyword": "Realtime Artist",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "title": "Generalist Game Artist - Paper.io 2",
-   "company": "Voodoo",
-   "location": "Paris, Île-de-France, Frankreich",
+   "title": "AI Designer",
+   "company": "Eidra",
+   "location": "Stockholm, Provinz Stockholm, Schweden",
    "posted": "2026-12-26",
-   "url": "https://fr.linkedin.com/jobs/view/generalist-game-artist-paper-io-2-at-voodoo-4446363824",
+   "url": "https://se.linkedin.com/jobs/view/ai-designer-at-eidra-4498547964",
    "source": "linkedin-remote-eu",
-   "keyword": "Realtime Artist",
-   "first_seen": "2026-12-30"
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Graphic Designer (m/w/d) – Digital & Print",
-   "snippet": "Graphic Designer (m/w/d) – Digital & Print globe personal service gmbh Gestern veröffentlicht Wien Vollzeit ab 3.800 € monatlich Gestalten von Webdesign, digitalen Kampagnen, Printmedien und Werbemitteln sowie die Sicherung der Produktionsqualität. Vorausgesetzt wird mehrjährige Erfahrung im Grafikdesign. Geboten werden Essensgutscheine und ein Öffi-Ticket. Mehr anzeigen Merken",
-   "url": "https://www.karriere.at/jobs/7933526",
+   "title": "Exterior Designer",
+   "company": "AVATR Global Design Center",
+   "location": "München",
+   "posted": "2026-12-25",
+   "url": "https://de.linkedin.com/jobs/view/exterior-designer-at-avatr-global-design-center-4489966442",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Industriedesigner (m/w/d)",
+   "company": "Sortimo International GmbH",
+   "location": "Zusmarshausen",
+   "posted": "2026-12-21",
+   "url": "https://de.linkedin.com/jobs/view/industriedesigner-m-w-d-at-sortimo-international-gmbh-4502890532",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Diseñador/a Creativo/a – Generative AI Designer | Alicante",
+   "company": "Azurally - Your Martech Innovation Company",
+   "location": "Alicante, Valencia, Spanien",
+   "posted": "2026-12-28",
+   "url": "https://es.linkedin.com/jobs/view/dise%C3%B1ador-a-creativo-a-%E2%80%93-generative-ai-designer-alicante-at-azurally-4505557795",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior Creative Designer",
+   "company": "Taleron",
+   "location": "Athen, Attika, Griechenland",
+   "posted": "2026-12-21",
+   "url": "https://gr.linkedin.com/jobs/view/senior-creative-designer-at-taleron-4504009510",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Creative Designer (m/w/d) - Digital, Media & KI",
+   "company": "Jobware GmbH",
+   "location": "Paderborn",
+   "posted": "2026-12-23",
+   "url": "https://de.linkedin.com/jobs/view/creative-designer-m-w-d-digital-media-ki-at-jobware-gmbh-4503800306",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Créatif·ve Image & Vidéo IA",
+   "company": "ZEINA",
+   "location": "Paris, Île-de-France, Frankreich",
+   "posted": "2026-12-25",
+   "url": "https://fr.linkedin.com/jobs/view/cr%C3%A9atif%C2%B7ve-image-vid%C3%A9o-ia-at-zeina-alliances-4504271433",
+   "source": "linkedin-remote-eu",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "AI Visual Artist - Bild & Video (KI/CGI/3D)(m/w/d)",
+   "snippet": "Einblicke Videos AI Visual Artist - Bild & Video (KI/CGI/3D)(m/w/d) XXXLutz KG Gestern veröffentlicht Wien 3. Bezirk (Landstraße), Wels Vollzeit Homeoffice ab 2.362 € monatlich Erstellung von Bildern und Videos für Kampagnen sowie digitale Kanäle durch Kombination von CGI, Retusche und KI-Generierung. Vorausgesetzt wird Erfahrung in CGI-Produktvisualisierung oder Fotografie. Geboten werden flexibl",
+   "url": "https://www.karriere.at/jobs/7933943",
    "source": "karriere.at",
-   "keyword": "Illustrator",
-   "first_seen": "2026-12-30"
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Tooling Engineer (w/m/d)",
-   "snippet": "Einblicke Tooling Engineer (w/m/d) Schoeller-Bleckmann Precision Technology GmbH Gestern veröffentlicht Ternitz Vollzeit ab 3.591,23 € monatlich Betreuung und Optimierung des Werkzeugsortiments sowie Entwicklung von Sonderwerkzeugen. Vorausgesetzt wird eine technische Ausbildung im Maschinenbau oder der Fertigungstechnik. Geboten wird die Mitarbeit in einem Fachbereich mit enger bereichsübergreife",
-   "url": "https://www.karriere.at/jobs/10043463",
-   "source": "karriere.at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-30"
+   "title": "AI Visual Artist - Bild & Video (KI/CGI/3D)(m/w/d)",
+   "snippet": "AI Visual Artist - Bild & Video (KI/CGI/3D)(m/w/d) XXXLutz KG Wien oder Wels Teilweise Home-Office Die XXXLutz Unternehmensgruppe ist in den 80 Jahren ihres Bestehens stetig gewachsen, betreibt über 400 Einrichtungshäuser in 14 europäischen Ländern und beschäftigt mehr als 27.300 Mitarbeiter. Mit einem Jahresumsatz von 6,4 Milliarden Euro ist die XXXLutz Gruppe einer der drei größten Möbelhändler ",
+   "url": "https://www.stepstone.at/stellenangebote--AI-Visual-Artist-Bild-Video-KI-CGI-3Dm-w-d-Wien-oder-Wels-XXXLutz-KG--1022411-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "CNC-Programmierer:in",
-   "snippet": "Einblicke CNC-Programmierer:in Schoeller-Bleckmann Precision Technology GmbH Gestern veröffentlicht Ternitz Vollzeit ab 3.591,23 € monatlich Erstellung, Optimierung und Verwaltung von CNC-Programmen für Bearbeitungszentren sowie Entwicklung effizienter Fertigungsabläufe. Voraussetzung ist eine abgeschlossene technische Ausbildung in Zerspanungstechnik oder Maschinenbau. Technologische Unterstützun",
-   "url": "https://www.karriere.at/jobs/10043459",
-   "source": "karriere.at",
-   "keyword": "3D Generalist",
-   "first_seen": "2026-12-30"
+   "title": "Grafik- & Motion-Designer:in (m/w/d)",
+   "snippet": "Grafik- & Motion-Designer:in (m/w/d) comm.ag Communication Agency GmbH Innsbruck Schnelle Bewerbung Du denkst in Bildern und bewegten Geschichten? Du liebst gutes Design, experimentierst mit KI und hast Lust, die kreativen Möglichkeiten von morgen schon heute einzusetzen? Wir sind die COMM AG - eine inhabergeführte Marketing-Boutique mit Standorten in Innsbruck und Wien. Wir entwickeln Marken, ges",
+   "url": "https://www.stepstone.at/stellenangebote--Grafik-Motion-Designer-in-m-w-d-Innsbruck-comm-ag-Communication-Agency-GmbH--1022513-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Data Engineer – Business Intelligence (m/w/d)",
-   "snippet": "Data Engineer – Business Intelligence (m/w/d) Umdasch Group AG Amstetten Schnelle Bewerbung What if you worked for a company that shares your ambitions and enables you to unlock your full potential? A place where your boldest ideas become reality, where you can take on visionary challenges, push your limits, and deliver outstanding results. As a 150-year-old family business with over&nb mehr vor 2",
-   "url": "https://www.stepstone.at/stellenangebote--Data-Engineer-Business-Intelligence-m-w-d-Amstetten-Umdasch-Group-AG--1020680-inline.html",
+   "title": "Küchenplanerin (m/w/d)",
+   "snippet": "Küchenplanerin (m/w/d) Küche&Co Austria GmbH 5700 Zell am See Küche&Co ist als Unternehmen der Otto Group mit der Anzahl seinen landesweit vertretenen Küchenstudios eines der größten Franchisesysteme für den Einbauküchenfachhandel in Österreich und Deutschland. Für unser Küchenstudio in Zell am See suchen wir Küchenfachberater (m/w/d) als Verstärkung für u mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Kuechenplanerin-m-w-d-5700-Zell-am-See-KuecheCo-Austria-GmbH--1022614-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Lehre Betriebslogistikkaufmann (m/w/d)",
+   "snippet": "Lehre Betriebslogistikkaufmann (m/w/d) DACHSER-Austria Gesellschaft m.b.H. Stans Job ID: 7482 | Arbeitszeitmodell: Vollzeit | Vertragsart: Unbefristet | Jobkategorie: Lagerhaltung / Kommissionierung „Logistics is People Business\" - dieser Leitsatz macht deutlich, dass die Mitarbeitenden für DACHSER der Schlüsselfaktor für den Unternehmenserfolg sind und im Vordergrund stehe mehr vor 17 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Lehre-Betriebslogistikkaufmann-m-w-d-Stans-DACHSER-Austria-Gesellschaft-m-b-H--1020784-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Technischer Zeichner / Konstrukteur (m/w) (Vollzeit)",
+   "snippet": "Technischer Zeichner / Konstrukteur (m/w) (Vollzeit) Gebr. Haas METALLBAU GMBH Vienna Schnelle Bewerbung Zur Stärkung unseres Teams suchen wir einen technischen Zeichner (m/w) als Unterstützung für unseren Bauleiter in der Planung und Konstruktion in dem Bereich Metallbau / Bauschlosserei. Wir sind ein traditioneller Metallbaubetrieb mit Fertigung und Büro im 21. Bezirk in Wien. mehr vor 14 Stunde",
+   "url": "https://www.stepstone.at/stellenangebote--Technischer-Zeichner-Konstrukteur-m-w-Vollzeit-Vienna-Gebr-Haas-METALLBAU-GMBH--1022557-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Konstrukteur Stahlwasserbau & Druckrohrleitungen (m/w/d)",
+   "snippet": "Konstrukteur Stahlwasserbau & Druckrohrleitungen (m/w/d) TECHNISCHES BÜRO HÖDL GMBH St. Florian Sie konstruieren Stahlwasserbau und Druckrohrleitungen für Wasserkraftanlagen und begleiten Ihre Lösungen vom 3D-Modell bis zur fertigen Anlage. Wels Wir suchen für unseren Kunden mehr vor 2 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Konstrukteur-Stahlwasserbau-Druckrohrleitungen-m-w-d-St-Florian-TECHNISCHES-BUERO-HOEDL-GMBH--1022730-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Projekttechniker (m/w/d)",
+   "snippet": "Projekttechniker (m/w/d) GIS Aqua Austria GmbH Amstetten Deine Fähigkeiten Stellenbeschreibung Wir – die GIS Aqua Austria GmbH – sind ein renommiertes, international agierendes Unternehmen im Anlagen- und Maschinenbau im Bereich der Wasserwirtschaft. Unsere Lösungen reichen vom Wasser/- Abwassersegment bis hin zu Trinkwasseraufbereitungs- und Entsalzungsa mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Projekttechniker-m-w-d-Amstetten-GIS-Aqua-Austria-GmbH--1022587-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Facharbeiterin CNC-Fräsen (m/w/d)",
+   "snippet": "Facharbeiterin CNC-Fräsen (m/w/d) ALPEX Technologies GmbH Mils Du fräst anspruchsvolle Bauteile mit höchster Präzision und willst dein Können dort einbringen, wo Hightech-Lösungen für den Leichtbau von morgen entstehen? Dann bist du bei ALPEX genau richtig. Zur Verstärkung des Fertigungsteams suchen wir dich als engagierte/n Facharbeiter:in CNC-Fräsen (m/w/d). mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Facharbeiterin-CNC-Fraesen-m-w-d-Mils-ALPEX-Technologies-GmbH--1022533-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "(Junior) Technischer Zeichner (w/m/d)",
+   "snippet": "(Junior) Technischer Zeichner (w/m/d) Jobheld e-search GmbH Kematen in Tirol Teilweise Home-Office Uns verbindet die gemeinsame Leidenschaft für intelligente Systeme, erneuerbare Energien und deren sinnvolle Nutzung. Fossile Energieträger gehören für uns der Vergangenheit an. Aktiv stellen wir uns den Herausforderungen des Klimawandels und setzen dort an, wo es besonders effizient ist: am Gebäude ",
+   "url": "https://www.stepstone.at/stellenangebote--Junior-Technischer-Zeichner-w-m-d-Kematen-in-Tirol-Jobheld-e-search-GmbH--1022367-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Bauingenieur Stahlbau / Massivbau (m/w/d)",
+   "snippet": "Bauingenieur Stahlbau / Massivbau (m/w/d) Aviteus Recruiting Wien Teilweise Home-Office Schnelle Bewerbung Aviteus Recruiting unterstützt Unternehmen mit maßgeschneiderter Personalberatung und Rekrutierung im Bereich Fach- und Führungskräfte. Sie suchen nach einer neuen Herausforderung im Bauingenieurwesen? Ihr Steckenpferd ist der Stahlbau bzw. der Massivbau im Anlagenbau? Wenn eine Tätigkeit meh",
+   "url": "https://www.stepstone.at/stellenangebote--Bauingenieur-Stahlbau-Massivbau-m-w-d-Wien-Aviteus-Recruiting--1022399-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Project Lead - Professional Services",
+   "snippet": "Project Lead - Professional Services Innerspace GmbH Innsbruck Schnelle Bewerbung We are looking for a motivated Project Lead to join our Professional Services team. This role is ideal for professionals in Life Sciences or Engineering who want to build a career in project delivery, customer engagement, and process excellence. mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Project-Lead-Professional-Services-Innsbruck-Innerspace-GmbH--1022645-inline.html",
    "source": "stepstone",
    "keyword": "Environment Artist",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Assistant, Technical Documentation (m/w/d)",
-   "snippet": "Assistant, Technical Documentation (m/w/d) MED-EL Medical Electronics Innsbruck MED-EL ist ein führender Hersteller von innovativen medizinischen Geräten zur Behandlung verschiedener Arten von Hörverlust. Unser breites Produktportfolio bietet Kindern und Erwachsenen in mehr als 140 Ländern eine an ihre spezifischen Bedürfnisse optimal angepasste Hörimplantatlösung. Als internat mehr vor 1 Tag",
-   "url": "https://www.stepstone.at/stellenangebote--Assistant-Technical-Documentation-m-w-d-Innsbruck-MED-EL-Medical-Electronics--1022292-inline.html",
+   "title": "Skilled craft talent for glass manufacturing (f/m/x)",
+   "snippet": "Skilled craft talent for glass manufacturing (f/m/x) Anton Paar GmbH Graz Teilweise Home-Office Anton Paar GmbH | Graz - Styria In our in-house glass instrument production, even the smallest glass components for our products are largely made by hand. Precision and exceptional quality are at the heart of this work. As part of our glass manufacturing team, you will use your craftsmanship and ma mehr",
+   "url": "https://www.stepstone.at/stellenangebote--Skilled-craft-talent-for-glass-manufacturing-f-m-x-Graz-Anton-Paar-GmbH--1022418-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Technical Glassblower (f/m/x)",
+   "snippet": "Technical Glassblower (f/m/x) Anton Paar GmbH Graz Anton Paar GmbH | Graz - Styria Anton Paar develops, produces, and distributes highly precise measuring instruments and automation and robotics solutions worldwide. Innovation, combined with craftsmanship and a genuine passion for research, forms the foundation of our success and drives everything mehr vor 20 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Glassblower-f-m-x-Graz-Anton-Paar-GmbH--1022420-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Quality Technician (m/f/x) - Quality Assurance & Complaint Management",
+   "snippet": "Quality Technician (m/f/x) - Quality Assurance & Complaint Management Anton Paar GmbH Graz Anton Paar GmbH | Graz At Anton Paar, quality is no coincidence—it is a key part of our success.That's why we are continuously looking for committed Quality Technicians who combine technical expertise, precision, and a strong quality mindset to help us continuously improve our products. Depending o mehr vor ",
+   "url": "https://www.stepstone.at/stellenangebote--Quality-Technician-m-f-x-Quality-Assurance-Complaint-Management-Graz-Anton-Paar-GmbH--1022421-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Technical Customer Support & Repair (f/m/x)",
+   "snippet": "Technical Customer Support & Repair (f/m/x) Anton Paar GmbH Graz Teilweise Home-Office Anton Paar GmbH | Graz - Styria Our high-quality and reliable products stand for precision and quality. However, technical issues may occasionally arise. As a 2nd-Level Support Representative, you ensure that our global teams are supported quickly and effectively, enabling smooth operations to resu mehr vor 21 S",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Customer-Support-Repair-f-m-x-Graz-Anton-Paar-GmbH--1022415-inline.html",
+   "source": "stepstone",
+   "keyword": "Environment Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Technical Operator || Plant Operations & Maintenance (m/f/d)",
+   "snippet": "Technical Operator || Plant Operations & Maintenance (m/f/d) sequestra FlexCo Attnang-Puchheim Do you want to get hands-on as one of the most promising climate technologies of our time makes the leap into practice? At sequestra, we develop cutting-edge technology to permanently store CO₂ in industrial mineral residues, turning waste into high-value, climate-friendly materials. Our solutions s mehr",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Operator-Plant-Operations-Maintenance-m-f-d-Attnang-Puchheim-sequestra-FlexCo--1022642-inline.html",
    "source": "stepstone",
    "keyword": "Technical Artist",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Friday Sundae is hiring a 3D Unity Environment Artist (Technical) to join their team in GMT ± 2 hours Learn More",
-   "snippet": "Friday Sundae is hiring a 3D Unity Environment Artist (Technical) to join their team in GMT ± 2 hours Learn More",
-   "url": "https://www.workwithindies.com/careers/friday-sundae-3d-unity-environment-artist-technical",
-   "source": "workwithindies",
-   "keyword": "",
-   "first_seen": "2026-12-30"
+   "title": "Technical Buyer - Mechanical Components (f/m/x)",
+   "snippet": "Technical Buyer - Mechanical Components (f/m/x) Anton Paar GmbH Graz Teilweise Home-Office Schnelle Bewerbung Anton Paar GmbH | Graz Anton Paar develops, produces and distributes high-precision measuring instruments as well as automation and robotics solutions worldwide. We are looking for a motivated professional to join our purchasing team, combining technical expertise with commercial thinking.",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Buyer-Mechanical-Components-f-m-x-Graz-Anton-Paar-GmbH--1022429-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Friday Sundae is hiring a Junior Games QA Tester to join their team in GMT ± 2 hours Learn More",
-   "snippet": "Friday Sundae is hiring a Junior Games QA Tester to join their team in GMT ± 2 hours Learn More",
-   "url": "https://www.workwithindies.com/careers/friday-sundae-junior-games-qa-tester",
-   "source": "workwithindies",
-   "keyword": "",
-   "first_seen": "2026-12-30"
+   "title": "Technical Writer Quality Control (m/w/d) - befristet bis 30.11.2028",
+   "snippet": "B Technical Writer Quality Control (m/w/d) - befristet bis 30.11.2028 Boehringer Ingelheim RCV GmbH & Co KG Wien Sie suchen nach einer abwechslungsreichen Rolle? Nutzen Sie die Chance und schauen Sie hinter die Kulissen und Prozesse der Qualitätskontrolle (QC) bei Boehringer Ingelheim und sammeln Sie vielseitige Erfahrungen in der Quality Organisation eines internationalen Pharmakonzerns. mehr vor",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Writer-Quality-Control-m-w-d-befristet-bis-30-11-2028-Wien-Boehringer-Ingelheim-RCV-GmbH-Co-KG--1022675-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Kangy Roo Creative is hiring a Visual Novel Illustrator to join their team in North America Learn More",
-   "snippet": "Kangy Roo Creative is hiring a Visual Novel Illustrator to join their team in North America Learn More",
-   "url": "https://www.workwithindies.com/careers/kangy-roo-creative-visual-novel-illustrator",
-   "source": "workwithindies",
-   "keyword": "",
-   "first_seen": "2026-12-30"
+   "title": "Technical Business Analyst / Product Owner ERP (m/w/d) | Freelance oder Festanstellung | Remote",
+   "snippet": "Technical Business Analyst / Product Owner ERP (m/w/d) | Freelance oder Festanstellung | Remote Specific-Group GmbH Vienna Schnelle Bewerbung Ein Handelskonzern baut sein ERP neu, für fünf Länder und über mehrere Jahre. Für einen der fachlichen Bausteine suchen wir jemanden, der Backlog und Anforderungen in der Hand hat, technisch mitdenkt und Sprint für Sprint mit dem Entwicklungsteam liefert. De",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Business-Analyst-Product-Owner-ERP-m-w-d-Freelance-oder-Festanstellung-Remote-Vienna-Specific-Group-GmbH--1022623-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-31"
   },
   {
-   "title": "Lead Environment Artist – Unreal Engine 5 NEW Outlaw's Vengeance Worldwide Art and Animation Contract Lead / Principal Up to $3,200 USD/month",
-   "snippet": "Lead Environment Artist – Unreal Engine 5 NEW Outlaw's Vengeance Worldwide Art and Animation Contract Lead / Principal Up to $3,200 USD/month",
-   "url": "https://remotegamejobs.com/jobs/outlaw-s-vengeance-lead-environment-artist-unreal-engine-5-remote-job",
-   "source": "remotegamejobs",
-   "keyword": "",
-   "first_seen": "2026-12-30"
+   "title": "Technical Support Engineer (w/m/*) bei CANCOM Austria AG",
+   "snippet": "Technical Support Engineer (w/m/*) bei CANCOM Austria AG CANCOM Austria AG Filiale Leonding Leonding Wir bei CANCOM Austria sind einer der führenden ICT-Serviceprovider und Digitalisierungspartner in Österreich. Als Team CANCOM unterstützen wir unsere Kund:innen ganzheitlich, von Collaboration über Netzwerk und IT-Infrastruktur bis hin zu Managed Services. Wir entwickeln eigene Softwarelösungen, I",
+   "url": "https://www.stepstone.at/stellenangebote--Technical-Support-Engineer-w-m-bei-CANCOM-Austria-AG-Leonding-CANCOM-Austria-AG-Filiale-Leonding--1022553-inline.html",
+   "source": "stepstone",
+   "keyword": "Technical Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Creative Strategist (Freelance, 20 hrs/week)",
+   "snippet": "Creative Strategist (Freelance, 20 hrs/week) Lingvano GmbH Vienna Our mission as a sign language learning platform is to bridge the gap between the Deaf and the hearing by providing easy-to-use sign language courses for real-life situations. Most of our growth comes from paid social, with Meta as our largest channel today, powered by creator-led UGC. We're now exp mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Creative-Strategist-Freelance-20-hrs-week-Vienna-Lingvano-GmbH--1022713-inline.html",
+   "source": "stepstone",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Industrial Engineer (all genders)",
+   "snippet": "Industrial Engineer (all genders) Lam Research Villach At Lam Research, we create equipment that drives technological advancements in the semiconductor industry. Our innovative solutions enable chipmakers to power progress in nearly all aspects of modern life, and it takes each member of our team to make it possible. Across our organization, our employe mehr vor 1 Stunde NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Industrial-Engineer-all-genders-Villach-Lam-Research--1022734-inline.html",
+   "source": "stepstone",
+   "keyword": "Unreal Engine",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Chief Engineer - Electrical Engineering",
+   "snippet": "Chief Engineer - Electrical Engineering Andritz AG Linz Every day, ANDRITZ continues to deliver successful innovative solutions to our customers globally. Why are we so successful? Because we are passionate and love what we do! We are at the forefront of future engineering technologies, with solutions that ensure the success of our clients in key industr mehr vor 19 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Chief-Engineer-Electrical-Engineering-Linz-Andritz-AG--1021919-inline.html",
+   "source": "stepstone",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Mechanical Design Engineer - Willingness to Work Abroad (f/m/x)",
+   "snippet": "Mechanical Design Engineer - Willingness to Work Abroad (f/m/x) Anton Paar GmbH Graz Teilweise Home-Office Schnelle Bewerbung Anton Paar GmbH | Graz Are you passionate about developing innovative measuring instruments and interested in bringing your expertise to an international environment? At our headquarters in Graz, you will create sophisticated mechanical solutions from initial concept to ser",
+   "url": "https://www.stepstone.at/stellenangebote--Mechanical-Design-Engineer-Willingness-to-Work-Abroad-f-m-x-Graz-Anton-Paar-GmbH--1022431-inline.html",
+   "source": "stepstone",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Hardware Design Engineer (f/m/x) - Global Product Development & Expat Opportunity",
+   "snippet": "Hardware Design Engineer (f/m/x) - Global Product Development & Expat Opportunity Anton Paar GmbH Graz Teilweise Home-Office Schnelle Bewerbung Anton Paar GmbH | Graz Take an active role in shaping the future of advanced measurement technology. In this key position, you will develop cutting-edge electronic solutions and support products throughout their entire lifecycle, from the initial concept t",
+   "url": "https://www.stepstone.at/stellenangebote--Hardware-Design-Engineer-f-m-x-Global-Product-Development-Expat-Opportunity-Graz-Anton-Paar-GmbH--1022433-inline.html",
+   "source": "stepstone",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Commis de Rang (m/w/d) - Hotel Arlberg - Arlberg Club House Restaurant - Winter Season - € 2.050 netto - 6 Tage Woche - auch für Paare geeignet",
+   "snippet": "Commis de Rang (m/w/d) - Hotel Arlberg - Arlberg Club House Restaurant - Winter Season - € 2.050 netto - 6 Tage Woche - auch für Paare geeignet Hotel Arlberg*****S Lech am Arlberg Seit Dezember 2024 bietet Lech einen Ort für die nächste Generation von Reisenden: Das Arlberg Club House. Du liebst die Abwechslung und fühlst dich im Service eines exklusiven à la carte Restaurants zuhause? Unser elega",
+   "url": "https://www.stepstone.at/stellenangebote--Commis-de-Rang-m-w-d-Hotel-Arlberg-Arlberg-Club-House-Restaurant-Winter-Season-2-050-netto-6-Tage-Woche-auch-fuer-Paare-geeignet-Lech-am-Arlberg-Hotel-ArlbergS--1022507-inline.html",
+   "source": "stepstone",
+   "keyword": "Concept Artist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Anwendungsberater:in Werbetechnik & Digitaldruck (m/w/d)",
+   "snippet": "Anwendungsberater:in Werbetechnik & Digitaldruck (m/w/d) Alphaset Handelsges.m.b.H. Wien Schnelle Bewerbung Von unserem Standort in 1210 Wien beliefern wir seit über 35 Jahren Werbetechniker:innen und Textildrucker:innen mit hochwertigen Druckmaterialien und modernen Digitaldrucksystemen. Als Premiumpartner von Mimaki in Österreich bieten wir innovative Drucklösungen in den Bereichen Solvent-, UV-",
+   "url": "https://www.stepstone.at/stellenangebote--Anwendungsberater-in-Werbetechnik-Digitaldruck-m-w-d-Wien-Alphaset-Handelsges-m-b-H--1022249-inline.html",
+   "source": "stepstone",
+   "keyword": "Illustrator",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Teamlead Marketing & Communications (d/m/w)",
+   "snippet": "Teamlead Marketing & Communications (d/m/w) R2 Consulting GmbH Salzburg Schnelle Bewerbung Gestalterische Aufgabe mit exzellenten weiteren Entwicklungsmöglichkeiten in einem sehr renommierten, im erweiterten Retail-Segment seit Jahrzehnten bestens etablierten, österreichweit tätigen Unternehmen. Unser Auftraggeber ist das österreichische Tochterunternehmen einer international sehr erfolg mehr vor ",
+   "url": "https://www.stepstone.at/stellenangebote--Teamlead-Marketing-Communications-d-m-w-Salzburg-R2-Consulting-GmbH--1022290-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior Konstrukteur_in im Anlagenbau I Standort: Deutschfeistritz",
+   "snippet": "Senior Konstrukteur_in im Anlagenbau I Standort: Deutschfeistritz APS Group Deutschfeistritz APS Group festigt mit zahlreichen Standorten in ganz Österreich unsere Nähe zu Kunden und Bewerbern. Wir sind dort, wo Sie uns persönlich brauchen und kennen die Eigenheiten des jeweiligen regionalen Arbeitsmarkts. Für uns zählt der Mensch, der gute Arbeit leistet. Und damit hat er sich auch einen g mehr v",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-Konstrukteur-in-im-Anlagenbau-I-Standort-Deutschfeistritz-Deutschfeistritz-APS-Group--1022389-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Projektleiter*in Haustechnik/Gebäudetechnik/HKLS",
+   "snippet": "Projektleiter*in Haustechnik/Gebäudetechnik/HKLS Stadt Wien – Wiener Wohnen Kundenservice GmbH Wien Teilweise Home-Office Schnelle Bewerbung Unser Unternehmen, die Stadt Wien - Wiener Wohnen Kundenservice GmbH ist ein privatrechtlich organisiertes Unternehmen und eine Hundert-Prozent-Tochter der Stadt Wien. Vorrangig unterstützen wir das Leistungsangebot der Stadt Wien - Wiener Wohnen auf vielfält",
+   "url": "https://www.stepstone.at/stellenangebote--Projektleiterin-Haustechnik-Gebaeudetechnik-HKLS-Wien-Stadt-Wien-Wiener-Wohnen-Kundenservice-GmbH--1022302-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Generalist",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Experienced Production Planner (f/m/x)",
+   "snippet": "Experienced Production Planner (f/m/x) Anton Paar GmbH Graz Teilweise Home-Office Schnelle Bewerbung Anton Paar GmbH | Graz - Styria Anton Paar develops, produces and distributes high-precision measuring instruments as well as automation and robotics solutions. Are you able to maintain an overview even in complex manufacturing processes? In our precision machining department, you will play a key r",
+   "url": "https://www.stepstone.at/stellenangebote--Experienced-Production-Planner-f-m-x-Graz-Anton-Paar-GmbH--1022416-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior Production Controller (f/m/d)",
+   "snippet": "Senior Production Controller (f/m/d) Anton Paar GmbH Graz Teilweise Home-Office Anton Paar GmbH | Graz Are you passionate about numbers and interested in the financial aspects of production? Do you enjoy analysing complex data, identifying opportunities for improvement, and using your insights to continuously optimize manufacturing processes? Then join our Controlling team! mehr vor 20 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-Production-Controller-f-m-d-Graz-Anton-Paar-GmbH--1022422-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Team Leader Serial Production - Laser-Flex (f/m/d)",
+   "snippet": "Team Leader Serial Production - Laser-Flex (f/m/d) Anton Paar GmbH Graz Teilweise Home-Office Anton Paar GmbH | Graz - Styria Anton Paar develops, manufactures and distributes high-precision measuring instruments as well as automation and robotics solutions worldwide. Do you have experience in laser processing and want to take on responsibility for a team? As a Team Leader in our Laser-Flex mehr v",
+   "url": "https://www.stepstone.at/stellenangebote--Team-Leader-Serial-Production-Laser-Flex-f-m-d-Graz-Anton-Paar-GmbH--1022419-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Department Manager - Technical Training in Mechanical Production (f/m/x)",
+   "snippet": "Department Manager - Technical Training in Mechanical Production (f/m/x) Anton Paar GmbH Graz Anton Paar GmbH | Graz - Styria For almost 100 years, Anton Paar has been training highly qualified professionals in metalworking – a key foundation of the outstanding quality of our precision manufacturing. We are committed to continuously developing our apprenticeship training programs and mainta mehr v",
+   "url": "https://www.stepstone.at/stellenangebote--Department-Manager-Technical-Training-in-Mechanical-Production-f-m-x-Graz-Anton-Paar-GmbH--1022424-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Werkmeisterin Fertigung im Schalungsbau (m/w/d)",
+   "snippet": "Werkmeisterin Fertigung im Schalungsbau (m/w/d) ÖSTU-STETTIN Hoch- und Tiefbau GmbH 8700 Leoben Deine Fähigkeiten Stellenbeschreibung ÖSTU-STETTIN Hoch- und Tiefbau GmbH ist ein international tätiges Unternehmen mit über 100 Jahren Erfahrung. Dank unserer Kernkompetenzen im Tunnel-, Schacht- und Hochbau helfen wir täglich, mit neuen Technologien die Zukunft zu gestalten. Als Teil der HABAU GRO meh",
+   "url": "https://www.stepstone.at/stellenangebote--Werkmeisterin-Fertigung-im-Schalungsbau-m-w-d-8700-Leoben-OESTU-STETTIN-Hoch-und-Tiefbau-GmbH--1022583-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Produktions- & Anlagenexperte für Serienfertigung/Mechanische Bearbeitung (m/w/d)",
+   "snippet": "Produktions- & Anlagenexperte für Serienfertigung/Mechanische Bearbeitung (m/w/d) TRANSFER Personalmanagement Kalsdorf bei Graz Durch innovative und maßgeschneiderte Personallösungen steigern wir einerseits die Wettbewerbsfähigkeit unserer Kunden und andererseits erhöhen wir die Beschäftigungschancen von arbeitsuchenden Menschen. Wir suchen für unseren Kunden in Kalsdorf bei Graz Produktions- & An",
+   "url": "https://www.stepstone.at/stellenangebote--Produktions-Anlagenexperte-fuer-Serienfertigung-Mechanische-Bearbeitung-m-w-d-Kalsdorf-bei-Graz-TRANSFER-Personalmanagement--1022315-inline.html",
+   "source": "stepstone",
+   "keyword": "Virtual Production",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior QA & Testautomation Engineer (m/w/d)",
+   "snippet": "Senior QA & Testautomation Engineer (m/w/d) ITEC Informationssysteme AG Wien Teilweise Home-Office Für unseren Kunden im Raum Wien suchen wir ab sofort eine:n erfahrene:n Senior QA & Testautomation Engineer (w/m/d) zur Verstärkung des Teams. mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Senior-QA-Testautomation-Engineer-m-w-d-Wien-ITEC-Informationssysteme-AG--1022531-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Lehrausbildung Mechatronik (w/m/d) - Modul Automatisierungstechnik",
+   "snippet": "Lehrausbildung Mechatronik (w/m/d) - Modul Automatisierungstechnik COLOP Stempelerzeugung Skopek GmbH & Co. KG Wels TECHNIK BEGEISTERT DICH? DANN STARTE MIT UNS DURCH! COLOP zählt zu den international führenden Herstellern moderner Stempel- und Markierungslösungen. Bei uns erwartet dich eine spannende Ausbildung mit innovativer Technik und abwechslungsreichen Aufgaben. mehr vor 1 Tag",
+   "url": "https://www.stepstone.at/stellenangebote--Lehrausbildung-Mechatronik-w-m-d-Modul-Automatisierungstechnik-Wels-COLOP-Stempelerzeugung-Skopek-GmbH-Co-KG--1022375-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Automatisierungstechniker_in Gebäudetechnik | Standort: Graz",
+   "snippet": "Automatisierungstechniker_in Gebäudetechnik | Standort: Graz APS Group Graz APS Group festigt mit zahlreichen Standorten in ganz Österreich unsere Nähe zu Kunden und Bewerbern. Wir sind dort, wo Sie uns persönlich brauchen und kennen die Eigenheiten des jeweiligen regionalen Arbeitsmarkts. Für uns zählt der Mensch, der gute Arbeit leistet. Und damit hat er sich auch einen g mehr vor 22 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Automatisierungstechniker-in-Gebaeudetechnik-Standort-Graz-Graz-APS-Group--1022392-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Automatisierungstechniker*in (m/w/d)",
+   "snippet": "Automatisierungstechniker*in (m/w/d) IVM Technical Consultants Wien IVM spezialisiert sich seit 40 Jahren auf die Ziele ihrer Projektpartner*innen und ihrer Kunden im technischen Umfeld. Mit Hilfe unserer technisch affinen Wissensträger*innen schaffen wir jeden Wunsch zu erfüllen. Werden Sie Consultant bei IVM und arbeiten Sie an spannenden Projekten bei den Top Unt mehr vor 1 Woche",
+   "url": "https://www.stepstone.at/stellenangebote--Automatisierungstechnikerin-m-w-d-Wien-IVM-Technical-Consultants--1021761-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "konstrukteur (m/w/d)",
+   "snippet": "konstrukteur (m/w/d) Automationstechnik GmbH langenwang In dieser Schlüsselposition begleiten Sie unsere Projekte von der ersten Konstruktionsidee über die fertigungsgerechte Ausarbeitung bis hin zur lückenlosen technischen Dokumentation.  Kunden- und Fertigungszeichnungen: Lieferantenunterlagen: Blechabwicklungen & CAD-Daten: Neukonstruktion & mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--konstrukteur-m-w-d-langenwang-Automationstechnik-GmbH--1022551-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "CAD-Techniker / Aufmaßtechniker (m/w/d)",
+   "snippet": "CAD-Techniker / Aufmaßtechniker (m/w/d) TRANSFER Personalmanagement Wien Durch innovative und maßgeschneiderte Personallösungen steigern wir einerseits die Wettbewerbsfähigkeit unserer Kunden und andererseits erhöhen wir die Beschäftigungschancen von arbeitsuchenden Menschen. Wir suchen für unseren Kunden in Wien CAD-Techniker / Aufmaßtechniker (m/w/d) zum ehestmöglichen mehr vor 3 Tagen",
+   "url": "https://www.stepstone.at/stellenangebote--CAD-Techniker-Aufmasstechniker-m-w-d-Wien-TRANSFER-Personalmanagement--1018156-inline.html",
+   "source": "stepstone",
+   "keyword": "3D Designer",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Praktikum UX/UI Design (w/m/div.)",
+   "snippet": "Praktikum UX/UI Design (w/m/div.) Bosch-Gruppe Österreich Wien Bei Bosch gestalten wir Zukunft mit hochwertigen Technologien und Dienstleistungen, die Begeisterung wecken und das Leben der Menschen verbessern. Unser Versprechen an unsere Mitarbeitendensteht dabei felsenfest: Wir wachsen gemeinsam, haben Freude an unserer Arbeit und inspirieren uns gegenseitig.W mehr vor 14 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Praktikum-UX-UI-Design-w-m-div-Wien-Bosch-Gruppe-Oesterreich--1022527-inline.html",
+   "source": "stepstone",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Projektleiterin Architektur (m/w/d)",
+   "snippet": "Projektleiterin Architektur (m/w/d) Rehrl + Partner Personalberatung GmbH Salzburg Stadt Für ein exklusives Architekturbüro mit Projekten im „High-End Residential“ Segment besetzen wir aktuell, zur Verstärkung des Teams und zum weiteren Aufbau eines noch jungen Geschäftsfeldes, die Position Projektleiterin Architektur (m/w/d). Im Rahmen der ganzheitlichen Projektsteuerung übernehmen Sie mehr vor 2",
+   "url": "https://www.stepstone.at/stellenangebote--Projektleiterin-Architektur-m-w-d-Salzburg-Stadt-Rehrl-Partner-Personalberatung-GmbH--1021864-inline.html",
+   "source": "stepstone",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Hydraulic Designer (m/f/d)",
+   "snippet": "Hydraulic Designer (m/f/d) Andritz AG Graz Every day, ANDRITZ continues to deliver successful innovative solutions to our customers globally. Because we are passionate and love what we do! We are at the forefront of future engineering tech-nologies, with solutions that ensure the success of our clients in key industries that are shaping the mehr vor 19 Stunden NEU",
+   "url": "https://www.stepstone.at/stellenangebote--Hydraulic-Designer-m-f-d-Graz-Andritz-AG--1021903-inline.html",
+   "source": "stepstone",
+   "keyword": "Game Design",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Graphic Design Intern (Unpaid)- SaaS, Branding & Marketing - fully remote",
+   "company": "IndieKidz GmbH",
+   "location": "Remote – Berlin",
+   "posted": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497",
+   "source": "arbeitnow",
+   "snippet": "Graphic Design Intern – AI & SaaS About Occibo At Occibo , we are bringing creativity and artificial intelligence together to transform the way children’s books are created. Our AI-powered SaaS platform empowers authors, parents, and teachers to create, design, publish, and promote their own childre",
+   "first_seen": "2026-12-31"
   }
  ]
 }
