@@ -30,5 +30,13 @@
   "thoughts": 59593,
   "total": 198440,
   "model": "gemini-3.8-flash"
+ },
+ "2027-01": {
+  "runs": 1,
+  "prompt": 1915,
+  "output": 50,
+  "thoughts": 424,
+  "total": 2389,
+  "model": "gemini-3.8-flash"
  }
 }
