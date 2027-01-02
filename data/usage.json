@@ -32,11 +32,11 @@
   "model": "gemini-3.8-flash"
  },
  "2027-01": {
-  "runs": 1,
-  "prompt": 1915,
-  "output": 50,
-  "thoughts": 424,
-  "total": 2389,
+  "runs": 2,
+  "prompt": 3744,
+  "output": 108,
+  "thoughts": 744,
+  "total": 4596,
   "model": "gemini-3.8-flash"
  }
 }
